@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="58da-24b8-ca3c-2bf4" name="Sucesores Recuperadores" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="10" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="58da-24b8-ca3c-2bf4" name="Hearthkyn Salvagers" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="11" battleScribeVersion="2.03" type="catalogue">
   <forceEntries>
-    <forceEntry name="Comando Sucesores Recuperadores" id="3b00-8c53-49bb-edf1" hidden="false">
+    <forceEntry name="Hearthkyn Salvagers Kill Team" id="3b00-8c53-49bb-edf1" hidden="false">
       <categoryLinks>
         <categoryLink name="Configuration" hidden="false" id="e354-fceb-f4bf-b41b" targetId="874b-0390-e5e2-1daa" />
         <categoryLink name="Reference" hidden="false" id="df45-abc4-7842-cf62" targetId="b318-a8d7-2d38-99a3" />
@@ -16,34 +16,34 @@
     </forceEntry>
   </forceEntries>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="THEYN SUCESOR" hidden="false" id="b737-d90f-310b-04df">
+    <selectionEntry type="model" import="true" name="HEARTHKYN THEYN" hidden="false" id="b737-d90f-310b-04df">
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="948b-6510-ae20-31f5" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="948b-6510-ae20-31f5" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="4137-6894-090a-4754" targetId="a016-36a7-fbed-5668" primary="false" />
         <categoryLink name="Leader" hidden="false" id="5fe6-e7ad-a9b6-f971" targetId="d999-8cad-8145-4efe" primary="true" />
-        <categoryLink name="THEYN SUCESOR" hidden="false" id="23f3-afb8-f171-21d0" targetId="7576-7e96-4361-a480" primary="false" />
+        <categoryLink name="HEARTHKYN THEYN" hidden="false" id="23f3-afb8-f171-21d0" targetId="7576-7e96-4361-a480" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="7e7d-4b31-246e-2fa1" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Ranged weapon" id="7e7d-4b31-246e-2fa1" hidden="false" defaultSelectionEntryId="none">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6ae4-41fd-930f-6e52-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6ae4-41fd-930f-6e52-max" includeChildSelections="false" />
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Pistola bólter modelo Autoch" hidden="false" id="c2d5-5df0-e3b8-c10d" type="selectionEntry" targetId="cd19-e5b2-a558-c64d" />
-            <entryLink import="true" name="Bólter modelo Autoch" hidden="false" id="7e2b-411d-7a0c-eda1" type="selectionEntry" targetId="7326-5315-9187-d145" />
-            <entryLink import="true" name="Rebóltver" hidden="false" id="78d8-66c2-dce9-6321" type="selectionEntry" targetId="c1dc-f232-f790-9f5c" />
-            <entryLink import="true" name="Bláster iónico" hidden="false" id="df86-d484-a52a-5318" type="selectionEntry" targetId="56db-38c7-56c3-807e" />
+            <entryLink import="true" name="Autoch-pattern bolt pistol" hidden="false" id="c2d5-5df0-e3b8-c10d" type="selectionEntry" targetId="cd19-e5b2-a558-c64d" />
+            <entryLink import="true" name="Autoch-pattern bolter" hidden="false" id="7e2b-411d-7a0c-eda1" type="selectionEntry" targetId="7326-5315-9187-d145" />
+            <entryLink import="true" name="Bolt revolver" hidden="false" id="78d8-66c2-dce9-6321" type="selectionEntry" targetId="c1dc-f232-f790-9f5c" />
+            <entryLink import="true" name="Ion blaster" hidden="false" id="df86-d484-a52a-5318" type="selectionEntry" targetId="56db-38c7-56c3-807e" />
           </entryLinks>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Pistola de plasma EtaCarn" hidden="false" id="5d81-ff76-b3b0-8362">
+            <selectionEntry type="upgrade" import="true" name="EtaCarn plasma pistol" hidden="false" id="5d81-ff76-b3b0-8362">
               <profiles>
-                <profile name="⌖ Pistola de plasma EtaCarn" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ed70-7ed0-a119-2622">
+                <profile name="⌖ EtaCarn plasma pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ed70-7ed0-a119-2622">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Penetración 1</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Piercing 1</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -52,14 +52,14 @@
                 <infoLink name="Piercing x" id="9e15-16a3-69aa-3361" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Pistola de iones" hidden="false" id="927f-8d5b-dec8-0d66">
+            <selectionEntry type="upgrade" import="true" name="Ion pistol" hidden="false" id="927f-8d5b-dec8-0d66">
               <profiles>
-                <profile name="⌖ Pistola de iones" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4b1e-0e21-aad9-2a82">
+                <profile name="⌖ Ion pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4b1e-0e21-aad9-2a82">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Críticos de penetración 1</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Piercing Crits 1</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -70,20 +70,20 @@
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Arma cuerpo a cuerpo" id="ba43-aa6d-9d0c-a804" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Melee weapon" id="ba43-aa6d-9d0c-a804" hidden="false" defaultSelectionEntryId="none">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2c08-d170-96c8-51d9-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2c08-d170-96c8-51d9-max" includeChildSelections="false" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Guantelete conmocionador" hidden="false" id="8aac-a62c-1769-3143">
+            <selectionEntry type="upgrade" import="true" name="Concussion gauntlet" hidden="false" id="8aac-a62c-1769-3143">
               <profiles>
-                <profile name="⚔ Guantelete conmocionador" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d8b0-7c44-377b-5aa3">
+                <profile name="⚔ Concussion gauntlet" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d8b0-7c44-377b-5aa3">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/7</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Brutal, Choque</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Brutal, Shock</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -94,12 +94,12 @@
             </selectionEntry>
           </selectionEntries>
           <entryLinks>
-            <entryLink import="true" name="Arma de plasma" hidden="false" id="99d5-6beb-1426-d344" type="selectionEntry" targetId="6359-700b-b0db-8bac" />
+            <entryLink import="true" name="Plasma weapon" hidden="false" id="99d5-6beb-1426-d344" type="selectionEntry" targetId="6359-700b-b0db-8bac" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <profiles>
-        <profile name="THEYN SUCESOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="50c0-143a-9713-d6fa">
+        <profile name="HEARTHKYN THEYN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="50c0-143a-9713-d6fa">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -107,20 +107,14 @@
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">9</characteristic>
           </characteristics>
         </profile>
-        <profile name="Ojo de los ancestros" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="7d42-74a6-d450-9ab6">
+        <profile name="Eye of the Ancestors" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="7d42-74a6-d450-9ab6">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">GAMBITO ESTRATÉGICO si este 
-agente está en la zona de aniquilación. Elige un agente enemigo, 
-o hasta dos agentes enemigos si hay tres o más agentes 
-SUCESOR RECUPERADOR amigos incapacitados. Cada 
-uno de esos agentes enemigos gana una de tus fichas de Agravio.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">STRATEGY PLOY if this operative is in the killzone. Select one enemy operative, or up to two enemy operatives if three or more friendly HEARTHKYN SALVAGER operatives are incapacitated. Each of those enemy operatives gains one of your Grudge tokens.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Cresta de campo entrelazado" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="835e-b513-fa85-eee6">
+        <profile name="Weavefield crest" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="835e-b513-fa85-eee6">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">1 vez por batalla, cuando un dado 
-de ataque inflija Daño normal a este agente, puedes ignorar ese 
-daño infligido.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that damage inflicted.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -137,7 +131,7 @@ daño infligido.</characteristic>
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Dôzr" hidden="false" id="7f23-6a62-b153-075e">
       <entryLinks>
-        <entryLink import="true" name="Pistola bólter modelo Autoch" hidden="false" id="c921-485b-6657-bbd4" type="selectionEntry" targetId="cd19-e5b2-a558-c64d">
+        <entryLink import="true" name="Autoch-pattern bolt pistol" hidden="false" id="c921-485b-6657-bbd4" type="selectionEntry" targetId="cd19-e5b2-a558-c64d">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7138-5270-1ee2-df92-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7138-5270-1ee2-df92-max" includeChildSelections="false" />
@@ -145,18 +139,18 @@ daño infligido.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Nudillos de conmoción" hidden="false" id="3c32-90a6-d4c4-a484">
+        <selectionEntry type="upgrade" import="true" name="Concussion knuckleduster" hidden="false" id="3c32-90a6-d4c4-a484">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="55e4-7409-2bc9-67c4-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="55e4-7409-2bc9-67c4-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⚔ Nudillos de conmoción" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3668-c0ea-75a9-6cec">
+            <profile name="⚔ Concussion knuckleduster" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3668-c0ea-75a9-6cec">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Choque, Incesante, Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Shock, Ceaseless, Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -168,34 +162,21 @@ daño infligido.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <profiles>
-        <profile name="Peleador" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9afc-f94d-29b4-6e19">
+        <profile name="Brawler" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9afc-f94d-29b4-6e19">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente combata 
-o contraataque:
-• Los agentes enemigos no pueden asistir.
-• Si este agente resulta incapacitado, 
-durante esa secuencia puedes golpear 
-al agente enemigo con uno de tus 
-éxitos sin resolver, antes de que sea 
-retirado de la zona de aniquilación.
-• El Daño normal de 4 o más le inflige 1 
-daño menos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is fighting or retaliating:
+• Enemy operatives cannot assist.
+• If this operative is incapacitated during that sequence, you can strike the enemy operative with one of your unresolved successes before it's removed from the killzone.
+• Normal Dmg of 4 or more inflicts 1 less damage on it.</characteristic>
           </characteristics>
         </profile>
-        <profile name="NUDILLAZO BRUTAL (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="115b-4a1e-8d87-f51c">
+        <profile name="BRUTAL KNUCKLE BLOW (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="115b-4a1e-8d87-f51c">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente enemigo en la zona de control de este agente. Puedes mover a 
-ese agente enemigo hasta 3" a una localización donde pueda ser colocado. A 
-continuación inflígele 1D3+1 daños (incluso si no lo has movido); Si el resultado del 
-D3 es un 3, hasta el final de su siguiente activación resta también 1 al atributo LPA 
-del agente enemigo. A continuación este agente puede realizar una acción libre de 
-Cargar (incluso si ya ha realizado la acción de Cargar durante esa activación), 
-pero no puede moverse más de 3" durante esa acción.
- Este agente no puede realizar esta acción a menos que haya un agente enemigo en 
-su zona de control.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one enemy operative within this operative's control range. You can move that enemy operative up to 3" to a location in which it can be placed. Then inflict D3+1 damage on it (even if you didn't move it); if the D3 result is a 3, also subtract 1 from that enemy operative's APL stat until the end of its next activation. This operative can then perform a free Charge action (even if it has already performed the Charge action during that activation), but it cannot move more than 3" during that action.
+ This operative cannot perform this action unless there is an enemy operative within its control range.</characteristic>
           </characteristics>
         </profile>
-        <profile name="SUCESOR BULLDÔZER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="304d-0188-dd95-88b5">
+        <profile name="HEARTHKYN DÔZR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="304d-0188-dd95-88b5">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -205,7 +186,7 @@ su zona de control.</characteristic>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="7043-06f8-406b-2d07" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="7043-06f8-406b-2d07" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="55a1-6e00-a605-86cc" targetId="a016-36a7-fbed-5668" primary="false" />
         <categoryLink name="Dôzr" hidden="false" id="adab-64da-9574-6975" targetId="5d22-1e04-4c55-0eb8" primary="false" />
         <categoryLink name="Operative" hidden="false" id="4daa-c5aa-1d45-129c" targetId="cf83-4496-b58e-ac82" primary="true" />
@@ -221,16 +202,16 @@ su zona de control.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="SUCESOR MÉDICO DE CAMPO" hidden="false" id="dcaf-4c5b-9e58-76ae">
+    <selectionEntry type="model" import="true" name="HEARTHKYN FIELD MEDIC" hidden="false" id="dcaf-4c5b-9e58-76ae">
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="3ace-90e0-7ec3-8f5b" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="3ace-90e0-7ec3-8f5b" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="6b87-8579-a575-3375" targetId="a016-36a7-fbed-5668" primary="false" />
         <categoryLink name="Medic" hidden="false" id="5b3d-4412-ef01-c56c" targetId="8200-47a2-61fb-5137" primary="false" />
-        <categoryLink name="SUCESOR MÉDICO DE CAMPO" hidden="false" id="d86d-e28f-7091-5d87" targetId="1438-b351-6580-a738" primary="false" />
+        <categoryLink name="HEARTHKYN FIELD MEDIC" hidden="false" id="d86d-e28f-7091-5d87" targetId="1438-b351-6580-a738" primary="false" />
         <categoryLink name="Operative" hidden="false" id="29d8-9a40-f5de-e337" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <profiles>
-        <profile name="SUCESOR MÉDICO DE CAMPO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="719e-8960-1813-5302">
+        <profile name="HEARTHKYN FIELD MEDIC" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="719e-8960-1813-5302">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -238,32 +219,20 @@ su zona de control.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="¡Sanitario!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="eb47-5f3a-2b9d-4d1c">
+        <profile name="Medic!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="eb47-5f3a-2b9d-4d1c">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">La primera vez durante cada punto de inflexión que otro agente SUCESOR RECUPERADOR amigo vaya a resultar 
-incapacitado mientras es visible para este agente y se encuentra a 3" o menos de él, puedes usar esta regla, siempre y cuando ni este 
-ni el otro agente se encuentren en la zona de control de un agente enemigo. Si lo haces, ese agente amigo no queda incapacitado, le 
-queda 1 herida, y no puede resultar incapacitado durante el resto de la acción. Después de esa acción, puede realizar una acción libre 
-de Correr, pero debe terminarla dentro de la zona de control de este agente. Resta 1 a los atributos LPA de este y ese agente hasta 
-el final de sus respectivas siguientes activaciones, y si esta regla se usa durante la activación de ese agente amigo, dicha activación 
-finaliza. No puedes usar esta regla si este agente resulta incapacitado, o si es una acción de Disparar y este agente iba a ser el 
-blanco primario o secundario.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The first time during each turning point that another friendly HEARTHKYN SALVAGER operative would be incapacitated while visible to this operative and within 3" of it, you can use this rule, provided neither this nor that other operative is within control range of an enemy operative. If you do, that friendly operative isn't incapacitated, has 1 wound remaining, and cannot be incapacitated for the remainder of the action. After that action, it can perform a free Dash action, but must end it within this operative's control range. Subtract 1 from the APL stats of this and that operative until the end of their respective next activations, and if this rule is used during that friendly operative's activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it's a Shoot action and this operative would be the primary or secondary target.</characteristic>
           </characteristics>
         </profile>
-        <profile name="BOTIQUÍN (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="057e-7f64-ce9b-2416">
+        <profile name="MEDIKIT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="057e-7f64-ce9b-2416">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente SUCESOR RECUPERADOR amigo 
-en la zona de control de este agente para que recupere 
-hasta 2D3 heridas perdidas. No puede ser un agente con el 
-que se haya usado la regla ¡Sanitario! durante este punto 
-de inflexión.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one friendly HEARTHKYN SALVAGER operative within this operative's control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule has been used on during this turning point.
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Rebóltver" hidden="false" id="28af-ade8-b43b-a235" type="selectionEntry" targetId="c1dc-f232-f790-9f5c">
+        <entryLink import="true" name="Bolt revolver" hidden="false" id="28af-ade8-b43b-a235" type="selectionEntry" targetId="c1dc-f232-f790-9f5c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4f07-9900-9914-78c6-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4f07-9900-9914-78c6-max" includeChildSelections="false" />
@@ -271,18 +240,18 @@ la zona de control de un agente enemigo.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Cuchillo de plasma" hidden="false" id="ea20-ca03-ca2c-6406">
+        <selectionEntry type="upgrade" import="true" name="Plasma knife" hidden="false" id="ea20-ca03-ca2c-6406">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f74c-7b91-8c81-a5c6-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f74c-7b91-8c81-a5c6-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⚔ Cuchillo de plasma" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5b85-346a-8606-280a">
+            <profile name="⚔ Plasma knife" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5b85-346a-8606-280a">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -302,7 +271,7 @@ la zona de control de un agente enemigo.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Granadero" hidden="false" id="e25f-7186-9806-07ee">
+    <selectionEntry type="model" import="true" name="Grenadier" hidden="false" id="e25f-7186-9806-07ee">
       <constraints>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="5095-a231-c940-8630" includeChildSelections="false" />
       </constraints>
@@ -314,7 +283,7 @@ la zona de control de un agente enemigo.</characteristic>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="SUCESOR GRANADERO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="e6a9-5eb5-1294-4279">
+        <profile name="HEARTHKYN GRENADIER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="e6a9-5eb5-1294-4279">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -322,43 +291,32 @@ la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Granadero" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="157a-d37f-ae55-073b">
+        <profile name="Grenadier" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="157a-d37f-ae55-073b">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente puede usar granadas frag, perforantes, de humo y aturdidoras (ver equipo universal). Hacer esto no cuenta de 
-cara a los usos limitados que tengas (es decir, si también seleccionas esas granadas como equipo para otros agentes). Cuando este 
-agente usa una granada frag o perforante, mejora en 1 el atributo Impactar de esa arma.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can use frag, krak, smoke and stun grenades (see universal equipment). Doing so doesn't count towards any Limited uses you have (i.e. if you also select those grenades as equipment for other operatives). Whenever this operative uses a frag or krak grenade, improve the Hit stat of that weapon by 1.</characteristic>
           </characteristics>
         </profile>
-        <profile name="GRANADA ESPECIAL VÂYR-3" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="bce7-d69d-15be-eac9">
+        <profile name="VÂYR-3 SPECIAL GRENADE" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="bce7-d69d-15be-eac9">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Coloca uno de tus marcadores de Granada especial a 6" o menos de este agente. 
-Debe ser visible para este agente, o encontrarse en el terreno aventajado de 
-un elemento de terreno que sea visible para este agente. Cuando un agente se 
-encuentre a 3" o menos de ese marcador de Granada especial, el jugador que 
-controla a dicho agente debe gastar 1PA adicional para que ese agente realice la 
-acción de Recoger marcador y las acciones de misión.
- En el paso de Preparación de la siguiente fase de estrategia, tira 1D3. Retira ese 
-marcador de Granada especial tras haber completado un número de activaciones 
-igual al resultado de la tirada, o al final del punto de inflexión (lo que ocurra antes).
- Este agente no puede realizar esta 
-acción si se encuentra en la zona de 
-control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Place one of your Special Grenade markers within 6" of this operative. It must be visible to this operative, or on Vantage terrain of a terrain feature that is visible to this operative. Whenever an operative is within 3" of that Special Grenade marker, the player controlling that operative must spend 1 additional AP for that operative to perform the Pick Up Marker and mission actions.
+ In the Ready step of the next Strategy phase, roll one D3. Remove that Special Grenade marker after a number of activations equal to the result of the roll have been completed, or at the end of the turning point (whichever comes first).
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Carga C8 HX" hidden="false" id="116d-adc6-41b7-1605">
+        <selectionEntry type="upgrade" import="true" name="C8 HX charge" hidden="false" id="116d-adc6-41b7-1605">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4bc7-a574-e307-1729-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4bc7-a574-e307-1729-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Carga C8 HX" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="34f2-7acb-b5be-7893">
+            <profile name="⌖ C8 HX charge" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="34f2-7acb-b5be-7893">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 4", Área 1", Limitada 1, Penetración 1, Pesada (solo Reposicionarse), Saturación</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 4", Blast 1", Limited 1, Piercing 1, Heavy (Reposition only), Saturate</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -373,22 +331,22 @@ control de un agente enemigo.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink import="true" name="Pistola bólter modelo Autoch" hidden="false" id="2bc9-b17b-ca20-d221" type="selectionEntry" targetId="cd19-e5b2-a558-c64d">
+        <entryLink import="true" name="Autoch-pattern bolt pistol" hidden="false" id="2bc9-b17b-ca20-d221" type="selectionEntry" targetId="cd19-e5b2-a558-c64d">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6c9a-0ca2-e970-24eb-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6c9a-0ca2-e970-24eb-max" includeChildSelections="false" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Puños" hidden="false" id="5477-d3bc-db52-1124" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
+        <entryLink import="true" name="Fists" hidden="false" id="5477-d3bc-db52-1124" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
       </entryLinks>
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="c4cf-520a-9412-0b96" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="c4cf-520a-9412-0b96" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="f95c-94da-25a9-3977" targetId="a016-36a7-fbed-5668" primary="false" />
-        <categoryLink name="Granadero" hidden="false" id="b7a3-c2cf-c372-9b9f" targetId="5d6e-a123-7ece-b39a" primary="false" />
+        <categoryLink name="Grenadier" hidden="false" id="b7a3-c2cf-c372-9b9f" targetId="5d6e-a123-7ece-b39a" primary="false" />
         <categoryLink name="Operative" hidden="false" id="0c29-4543-1886-3db6" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Artillero" hidden="false" id="5af1-6b10-eb85-7033">
+    <selectionEntry type="model" import="true" name="Gunner" hidden="false" id="5af1-6b10-eb85-7033">
       <constraints>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="1ecc-aa63-a834-87a1" includeChildSelections="false" />
       </constraints>
@@ -400,16 +358,16 @@ control de un agente enemigo.</characteristic>
         </modifier>
       </modifiers>
       <entryLinks>
-        <entryLink import="true" name="Puños" hidden="false" id="8093-fbe6-4354-00ae" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
+        <entryLink import="true" name="Fists" hidden="false" id="8093-fbe6-4354-00ae" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma" id="04c8-aaad-707f-f6fc" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Weapon" id="04c8-aaad-707f-f6fc" hidden="false" defaultSelectionEntryId="none">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="87f2-e820-02d7-cac2-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="87f2-e820-02d7-cac2-max" includeChildSelections="false" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Haz de plasma EtaCarn" hidden="false" id="e579-542a-e233-223c">
+            <selectionEntry type="upgrade" import="true" name="EtaCarn plasma beamer" hidden="false" id="e579-542a-e233-223c">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="2ac7-261c-f20a-462a" includeChildSelections="true" />
               </constraints>
@@ -421,30 +379,22 @@ control de un agente enemigo.</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Haz de plasma EtaCarn" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6e1f-448d-d42f-49fd">
+                <profile name="⌖ EtaCarn plasma beamer" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6e1f-448d-d42f-49fd">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/6</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1, Haz*</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1, Beam*</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="*Haz" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="68c9-65d7-b433-ca15">
+                <profile name="*Beam" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="68c9-65d7-b433-ca15">
                   <characteristics>
-                    <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente dispare con esta arma, cada éxito 
-crítico guardado inflige inmediatamente 1D3 daños a cada otro 
-agente que se encuentre a lo largo de una (y solo una) línea de 
-haz (tira por separado por cada agente), pero el blanco no resulta 
-afectado. Un agente se encuentra a lo largo de una línea de haz 
-si se puede trazar una línea desde este agente hasta la peana de 
-dicho agente, atravesando la peana del blanco original pero sin 
-atravesar terreno Pesado. 
-En este ejemplo, el agente A es el blanco. Los agentes B y C se 
-encuentran a lo largo de la línea del haz, pero el agente D no.
+                    <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is shooting with this weapon, each retained critical success immediately inflicts D3 damage on each other operative along one (and only one) beam line (roll separately for each operative), but the target isn't affected. An operative is along a beam line if a line can be drawn from this operative to that operative's base, passing through the original target's base but without passing through Heavy terrain.
+In this example, operative A is the target. Operatives B and C are along the beam line, but operative D isn't.
 B
-Línea de haz
-Sucesor 
-Tirador
+Beam line
+Hearthkyn
+Gunner
 A
 D
 C</characteristic>
@@ -455,7 +405,7 @@ C</characteristic>
                 <infoLink name="Piercing x" id="ad4a-ed33-025e-0a7c" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Rifle automático LasMAX" hidden="false" id="42a5-2724-7c51-a90e">
+            <selectionEntry type="upgrade" import="true" name="HYLas auto rifle" hidden="false" id="42a5-2724-7c51-a90e">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="b3b9-f8e2-e3ea-ab21" includeChildSelections="true" />
               </constraints>
@@ -467,12 +417,12 @@ C</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Rifle automático LasMAX" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="25c4-0e20-fa06-6fcf">
+                <profile name="⌖ HYLas auto rifle" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="25c4-0e20-fa06-6fcf">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Incesante, Desgarradora</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Ceaseless, Rending</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -481,7 +431,7 @@ C</characteristic>
                 <infoLink name="Rending" id="11e3-1dc8-2dcb-10cf" hidden="false" type="rule" targetId="b903-6f79-129d-4ec9" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Cañón rotativo LasMAX" hidden="false" id="67c8-ad87-9740-2f61">
+            <selectionEntry type="upgrade" import="true" name="HYLas rotary cannon" hidden="false" id="67c8-ad87-9740-2f61">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="c2f2-f2aa-0772-2447" includeChildSelections="true" />
               </constraints>
@@ -493,20 +443,20 @@ C</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Cañón rotativo LasMAX (barrido)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8a59-88c7-3028-b471">
+                <profile name="⌖ HYLas rotary cannon (sweeping)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8a59-88c7-3028-b471">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Incesante, Pesada (solo Reposicionarse), Saturación, Ráfaga 1"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Ceaseless, Heavy (Reposition only), Saturate, Torrent 1"</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Cañón rotativo LasMAX (concentrado)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="fdbe-7f6a-9dca-77f6">
+                <profile name="⌖ HYLas rotary cannon (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="fdbe-7f6a-9dca-77f6">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Incesante, Pesada (solo Reposicionarse), Saturación</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Ceaseless, Heavy (Reposition only), Saturate</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -517,7 +467,7 @@ C</characteristic>
                 <infoLink name="Saturate" id="4bd3-fdda-c49f-28da" hidden="false" type="rule" targetId="3c10-2d52-d1ac-b0f6" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Lanzamisiles L7" hidden="false" id="b399-6568-7731-4fa8">
+            <selectionEntry type="upgrade" import="true" name="L7 missile launcher" hidden="false" id="b399-6568-7731-4fa8">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="09f4-3a7f-c928-e218" includeChildSelections="true" />
               </constraints>
@@ -529,20 +479,20 @@ C</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Lanzamisiles L7 (área)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="425f-0deb-d594-d8cd">
+                <profile name="⌖ L7 missile launcher (blast)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="425f-0deb-d594-d8cd">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 2"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 2"</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Lanzamisiles L7 (concentrado)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d944-63ed-2c55-aaf6">
+                <profile name="⌖ L7 missile launcher (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d944-63ed-2c55-aaf6">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/6</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -551,7 +501,7 @@ C</characteristic>
                 <infoLink name="Piercing x" id="8673-71e6-763b-ec02" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Fusil lineal magnético" hidden="false" id="c962-dbe0-333e-34b8">
+            <selectionEntry type="upgrade" import="true" name="Magna-rail rifle" hidden="false" id="c962-dbe0-333e-34b8">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="8713-a34e-5990-a0bf" includeChildSelections="true" />
               </constraints>
@@ -563,12 +513,12 @@ C</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Fusil lineal magnético" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3ea5-5c85-0ba5-1dc5">
+                <profile name="⌖ Magna-rail rifle" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3ea5-5c85-0ba5-1dc5">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/2</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 3, Pesada (solo Correr), Penetración 2</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 3, Heavy (Dash only), Piercing 2</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -582,13 +532,13 @@ C</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="29e4-aa78-6891-f214" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="29e4-aa78-6891-f214" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="8d1c-b006-de83-7482" targetId="a016-36a7-fbed-5668" primary="false" />
         <categoryLink name="Gunner" hidden="false" id="2f15-4ccf-96ce-d69a" targetId="3033-7558-d28f-53cf" primary="false" />
         <categoryLink name="Operative" hidden="false" id="129d-f20f-3677-ad11" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <profiles>
-        <profile name="SUCESOR TIRADOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="1b81-c8df-3683-e35d">
+        <profile name="HEARTHKYN GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="1b81-c8df-3683-e35d">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -598,9 +548,9 @@ C</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="SUCESOR CON PROPULSOR DE SALTO" hidden="false" id="e970-6592-143c-0269">
+    <selectionEntry type="model" import="true" name="HEARTHKYN JUMP PACK WARRIOR" hidden="false" id="e970-6592-143c-0269">
       <profiles>
-        <profile name="SUCESOR CON PROPULSOR DE SALTO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="9c57-85a6-ec04-fa03">
+        <profile name="HEARTHKYN JUMP PACK WARRIOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="9c57-85a6-ec04-fa03">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">8"</characteristic>
@@ -608,29 +558,21 @@ C</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Propulsor de salto" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="db2a-e8af-a5c7-53b6">
+        <profile name="Jump pack" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="db2a-e8af-a5c7-53b6">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente realice una acción en la que se mueva, puede VOLAR. 
-Si lo hace, no lo muevas. En lugar de eso, retíralo de la zona de aniquilación y vuelve a colocarlo 
-completamente a una distancia de su localización original igual o menor a su atributo Movimiento 
-(o a 3" o menos si era un movimiento de Correr) en horizontal (en una zona de aniquilación que 
-use Combate cerrado, como Horcacaída, esta distancia no se puede medir sobre o a través de 
-terreno Muro, y ese agente no puede desplegarse al otro lado de un punto de acceso, es decir, no 
-puede volar a través de una escotilla). Ten en cuenta que no gana distancia adicional al realizar la 
-acción Cargar. Debe desplegarse en una localización en la que pueda ser colocado y, a menos que 
-la acción sea Cargar, no puede desplegarse en la zona de control de un agente enemigo. 
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative performs an action in which it moves, it can FLY. If it does, don't move it. Instead, remove it from the killzone and set it back up wholly within a horizontal distance of its original location equal to or less than its Move stat (or within 3" if it was a Dash move) (in a killzone that uses Close Quarters, such as Gallowdark, this distance cannot be measured over or through Wall terrain, and that operative cannot be set up on the other side of an access point, i.e. it cannot fly through a hatchway). Note that it doesn't gain any additional distance when performing the Charge action. It must be set up in a location it can be placed, and unless the action is Charge, it cannot be set up within control range of an enemy operative.
 *</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Pistola bólter modelo Autoch" hidden="false" id="0b6b-7f86-b650-5709" type="selectionEntry" targetId="cd19-e5b2-a558-c64d">
+        <entryLink import="true" name="Autoch-pattern bolt pistol" hidden="false" id="0b6b-7f86-b650-5709" type="selectionEntry" targetId="cd19-e5b2-a558-c64d">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fbf3-9cbe-ed90-7669-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fbf3-9cbe-ed90-7669-max" includeChildSelections="false" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Arma de plasma" hidden="false" id="ae38-7a3f-3fc4-d62a" type="selectionEntry" targetId="6359-700b-b0db-8bac">
+        <entryLink import="true" name="Plasma weapon" hidden="false" id="ae38-7a3f-3fc4-d62a" type="selectionEntry" targetId="6359-700b-b0db-8bac">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2436-e184-c05b-02be-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2436-e184-c05b-02be-max" includeChildSelections="false" />
@@ -648,17 +590,17 @@ la acción sea Cargar, no puede desplegarse en la zona de control de un agente e
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="36cf-080b-fd19-0ecd" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="36cf-080b-fd19-0ecd" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="87a1-3ae8-36be-9a6c" targetId="a016-36a7-fbed-5668" primary="false" />
-        <categoryLink name="SUCESOR CON PROPULSOR DE SALTO" hidden="false" id="c0c7-3f0f-6972-c7d4" targetId="2429-a30b-4e56-1de5" primary="false" />
+        <categoryLink name="HEARTHKYN JUMP PACK WARRIOR" hidden="false" id="c0c7-3f0f-6972-c7d4" targetId="2429-a30b-4e56-1de5" primary="false" />
         <categoryLink name="Operative" hidden="false" id="ed18-4392-b7a9-ca3c" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="SUCESOR RADIOVINCULADO" hidden="false" id="4d93-5710-e73c-e7a3">
+    <selectionEntry type="model" import="true" name="HEARTHKYN KINLYNK" hidden="false" id="4d93-5710-e73c-e7a3">
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="3acd-ffd0-f4cc-74be" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="3acd-ffd0-f4cc-74be" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="c091-b54b-ee3f-44b0" targetId="a016-36a7-fbed-5668" primary="false" />
-        <categoryLink name="SUCESOR RADIOVINCULADO" hidden="false" id="9d8a-e656-90fe-7d54" targetId="f340-360b-8a79-f9fd" primary="false" />
+        <categoryLink name="HEARTHKYN KINLYNK" hidden="false" id="9d8a-e656-90fe-7d54" targetId="f340-360b-8a79-f9fd" primary="false" />
         <categoryLink name="Operative" hidden="false" id="9e8c-07af-6dd0-1e99" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <constraints>
@@ -672,7 +614,7 @@ la acción sea Cargar, no puede desplegarse en la zona de control de un agente e
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="SUCESOR RADIOVINCULADO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="63af-eb5e-f020-eabd">
+        <profile name="HEARTHKYN KINLYNK" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="63af-eb5e-f020-eabd">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -680,39 +622,27 @@ la acción sea Cargar, no puede desplegarse en la zona de control de un agente e
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="SEÑAL (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="6d84-eb40-bb2f-89f6">
+        <profile name="SIGNAL (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="6d84-eb40-bb2f-89f6">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">APOYO. Elige un agente SUCESOR RECUPERADOR 
-amigo distinto que esté en la zona de aniquilación, a 6" o 
-menos de este agente y visible para él. Hasta el final de la 
-siguiente activación de ese agente, suma 1 a su atributo LPA.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">SUPPORT. Select a different friendly HEARTHKYN SALVAGER operative that is in the killzone, within 6" of this operative and visible to it. Until the end of that operative's next activation, add 1 to its APL stat.
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
-        <profile name="INTERFERIR SISTEMAS (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="a77c-5dce-7939-3b13">
+        <profile name="JAM SYSTEMS (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="a77c-5dce-7939-3b13">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente enemigo que sea un blanco válido para 
-este agente y que no tenga una de tus fichas de Interferir 
-sistemas; dicho agente enemigo gana una. Hasta el final de la 
-batalla, mientras un agente enemigo tenga una de tus fichas 
-de Interferir sistemas, no podrá activarse hasta que cada 
-agente enemigo sin una de estas fichas haya quedado usado. 
-Cuando un agente enemigo que tenga una de tus fichas de 
-Interferir sistemas sea activado, retírale esa ficha.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one enemy operative that is a valid target for this operative and doesn't have one of your Jam Systems tokens; that enemy operative gains one. Until the end of the battle, while an enemy operative has one of your Jam Systems tokens, it cannot be activated until every enemy operative without one of those tokens has been expended. When an enemy operative that has one of your Jam Systems tokens is activated, remove that token from it.
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Arma" hidden="false" id="2144-3de2-1b7e-4a2c" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
-        <entryLink import="true" name="Puños" hidden="false" id="bf36-d02a-c6f2-22a6" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
+        <entryLink import="true" name="Weapon" hidden="false" id="2144-3de2-1b7e-4a2c" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
+        <entryLink import="true" name="Fists" hidden="false" id="bf36-d02a-c6f2-22a6" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="SUCESOR ANÂLISTA" hidden="false" id="2c0d-0463-aa54-5f25">
+    <selectionEntry type="model" import="true" name="HEARTHKYN KOGNITÂAR" hidden="false" id="2c0d-0463-aa54-5f25">
       <profiles>
-        <profile name="SUCESOR ANÂLISTA" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6818-c75a-3d75-c836">
+        <profile name="HEARTHKYN KOGNITÂAR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6818-c75a-3d75-c836">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -720,14 +650,11 @@ la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="EVALUACIÓN APRESURADA (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="e4ce-8bd2-a094-30da">
+        <profile name="RAPID ASSESSMENT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="e4ce-8bd2-a094-30da">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Si tu marcador de Ataque o de Defensa está en la zona de 
-aniquilación, retíralo. 
- Coloca tu marcador de Ataque o de Defensa en la zona 
-de aniquilación.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">If your Attack or Defence marker is in the killzone, remove it.
+ Place your Attack or Defence marker in the killzone.
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -742,30 +669,25 @@ la zona de control de un agente enemigo.</characteristic>
         </modifier>
       </modifiers>
       <entryLinks>
-        <entryLink import="true" name="Arma" hidden="false" id="35e2-3b2d-71ae-644b" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
-        <entryLink import="true" name="Puños" hidden="false" id="28ad-2e23-1ea4-9dc6" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
+        <entryLink import="true" name="Weapon" hidden="false" id="35e2-3b2d-71ae-644b" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
+        <entryLink import="true" name="Fists" hidden="false" id="28ad-2e23-1ea4-9dc6" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
       </entryLinks>
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="5edf-2c75-4533-1421" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="5edf-2c75-4533-1421" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="8376-4848-f57a-f92b" targetId="a016-36a7-fbed-5668" primary="false" />
-        <categoryLink name="SUCESOR ANÂLISTA" hidden="false" id="a285-5edc-2802-3629" targetId="f0a3-995d-0420-8d3a" primary="false" />
+        <categoryLink name="HEARTHKYN KOGNITÂAR" hidden="false" id="a285-5edc-2802-3629" targetId="f0a3-995d-0420-8d3a" primary="false" />
         <categoryLink name="Operative" hidden="false" id="2aa6-c509-6413-ef10" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Táctico" hidden="false" id="d23a-7b3b-b445-a5ad">
+        <selectionEntry type="upgrade" import="true" name="Tactician" hidden="false" id="d23a-7b3b-b445-a5ad">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="66a9-a7c0-bebe-fe3c-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="66a9-a7c0-bebe-fe3c-max" />
           </constraints>
           <profiles>
-            <profile name="Táctico" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="e5e4-ea94-39bc-222b">
+            <profile name="Tactician" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="e5e4-ea94-39bc-222b">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">GAMBITO ESTRATÉGICO si este agente está en la zona de aniquilación. Coloca o bien tu marcador de Ataque o bien 
-tu marcador de Defensa en la zona de aniquilación. Cuando un agente SUCESOR RECUPERADOR amigo dispare, combata o 
-contraataque contra un agente enemigo que se encuentre a 3" o menos de tu marcador de Ataque, las armas de ese agente amigo 
-tienen la regla de arma Equilibrada. Cuando un agente enemigo dispare contra un agente SUCESOR RECUPERADOR amigo 
-que se encuentre a 3" o menos de tu marcador de Defensa, puedes repetir la tirada de uno de tus dados de Defensa. En el paso de 
-Preparación de la siguiente fase de estrategia, retira ese marcador.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">STRATEGY PLOY if this operative is in the killzone. Place either your Attack marker or your Defence marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting, fighting or retaliating against an enemy operative that is within 3" of your Attack marker, that friendly operative's weapons have the Balanced weapon rule. Whenever an enemy operative is shooting a friendly HEARTHKYN SALVAGER operative that is within 3" of your Defence marker, you can re-roll one of your defence dice. In the Ready step of the next Strategy phase, remove that marker.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -775,9 +697,9 @@ Preparación de la siguiente fase de estrategia, retira ese marcador.</character
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="SUCESOR LOCÂLIZADOR" hidden="false" id="9c51-33c2-34f5-2ff4">
+    <selectionEntry type="model" import="true" name="HEARTHKYN LOKÂTR" hidden="false" id="9c51-33c2-34f5-2ff4">
       <profiles>
-        <profile name="SUCESOR LOCÂLIZADOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="2300-9d0b-0b37-f461">
+        <profile name="HEARTHKYN LOKÂTR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="2300-9d0b-0b37-f461">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -785,31 +707,18 @@ Preparación de la siguiente fase de estrategia, retira ese marcador.</character
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="AVISTAR (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4a59-e082-788c-2c5f">
+        <profile name="SPOT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4a59-e082-788c-2c5f">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">APOYO. Elige un agente enemigo visible para este agente. 
-Hasta el final del punto de inflexión, cuando un agente 
-SUCESOR RECUPERADOR amigo a 3" o menos 
-de este agente dispare contra el agente enemigo elegido, 
-puedes usar este efecto. Si lo haces:
-• Las armas a distancia de este agente amigo tienen la regla 
-de armas Buscadora (ligera).
-• Ese agente enemigo no puede estar ofuscado.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly HEARTHKYN SALVAGER operative within 3" of this operative is shooting the selected enemy operative, you can use this effect. If you do:
+• That friendly operative's ranged weapons have the Seek (Light) weapon rule.
+• That enemy operative cannot be obscured.
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
-        <profile name="ESCANEO PANESPECTRAL (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="fe36-a092-4f6d-35f8">
+        <profile name="PAN-SPECTRAL SCAN (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="fe36-a092-4f6d-35f8">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Coloca tu marcador de Escaneo panespectral en la 
-zona de aniquilación. Cuando un agente SUCESOR 
-RECUPERADOR amigo dispare contra un agente 
-enemigo a 3" o menos de ese marcador, las armas a 
-distancia de ese agente amigo tienen la regla de armas 
-Saturación. En el paso de Preparación de la siguiente fase 
-de estrategia, retira ese marcador. 
- Este agente no puede realizar esta acción si se encuentra 
-en la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Place your Pan-spectral Scan marker in the killzone. Whenever a friendly HEARTHKYN SALVAGER operative is shooting an enemy operative within 3" of that marker, that friendly operative's ranged weapons have the Saturate weapon rule. In the Ready step of the next Strategy phase, remove that marker.
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -824,29 +733,29 @@ en la zona de control de un agente enemigo.</characteristic>
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="eb6f-d245-d4f0-79c7" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="eb6f-d245-d4f0-79c7" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="7a39-2018-9de2-e75a" targetId="a016-36a7-fbed-5668" primary="false" />
-        <categoryLink name="SUCESOR LOCÂLIZADOR" hidden="false" id="42cb-aa44-0a1f-b98a" targetId="245a-adbd-2342-8a51" primary="false" />
+        <categoryLink name="HEARTHKYN LOKÂTR" hidden="false" id="42cb-aa44-0a1f-b98a" targetId="245a-adbd-2342-8a51" primary="false" />
         <categoryLink name="Operative" hidden="false" id="2d43-277c-2810-15ac" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Puños" hidden="false" id="ca10-5394-9891-f2ac" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
-        <entryLink import="true" name="Arma" hidden="false" id="e8e2-dcb7-eb95-880e" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
+        <entryLink import="true" name="Fists" hidden="false" id="ca10-5394-9891-f2ac" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
+        <entryLink import="true" name="Weapon" hidden="false" id="e8e2-dcb7-eb95-880e" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="SUCESOR SHERPA" hidden="false" id="5a9a-9b26-6bf6-0f73">
+    <selectionEntry type="model" import="true" name="HEARTHKYN SHERPA" hidden="false" id="5a9a-9b26-6bf6-0f73">
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="9a70-f045-4256-7f09" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="9a70-f045-4256-7f09" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="50b4-ecc1-370f-95ff" targetId="a016-36a7-fbed-5668" primary="false" />
-        <categoryLink name="SUCESOR SHERPA" hidden="false" id="9de2-f4b0-33d6-e330" targetId="b889-f368-bc16-4b53" primary="false" />
+        <categoryLink name="HEARTHKYN SHERPA" hidden="false" id="9de2-f4b0-33d6-e330" targetId="b889-f368-bc16-4b53" primary="false" />
         <categoryLink name="Operative" hidden="false" id="7715-7118-ae31-82dc" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Puños" hidden="false" id="8c00-e351-e6f2-91c0" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
-        <entryLink import="true" name="Arma" hidden="false" id="2d69-6743-ef7d-0f1e" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
+        <entryLink import="true" name="Fists" hidden="false" id="8c00-e351-e6f2-91c0" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
+        <entryLink import="true" name="Weapon" hidden="false" id="2d69-6743-ef7d-0f1e" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
       </entryLinks>
       <profiles>
-        <profile name="SUCESOR SHERPA" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="21b1-a976-a0af-cc19">
+        <profile name="HEARTHKYN SHERPA" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="21b1-a976-a0af-cc19">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -854,17 +763,14 @@ en la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Buenos suministros" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="5f01-3719-6e51-baad">
+        <profile name="Well Supplied" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="5f01-3719-6e51-baad">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Puedes seleccionar una opción de equipo 
-adicional, y en el Paso de preparación de a primera fase de 
-estrategia, obtienes 1 PM adicional.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">You can select one additional equipment option, and in the Ready step of the first Strategy phase, you gain 1 additional CP.</characteristic>
           </characteristics>
         </profile>
-        <profile name="¡Yo me encargo!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0080-a6dd-88a3-91bc">
+        <profile name="I'll Handle It!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0080-a6dd-88a3-91bc">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por activación de este agente, puede 
-realizar una acción de misión por 1 PA menos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per activation of this operative, it can perform a mission action for 1 less AP.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -879,9 +785,9 @@ realizar una acción de misión por 1 PA menos.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="SUCESOR COMBATIENTE" hidden="false" id="3fcf-f1a7-f98b-a516">
+    <selectionEntry type="model" import="true" name="HEARTHKYN WARRIOR" hidden="false" id="3fcf-f1a7-f98b-a516">
       <categoryLinks>
-        <categoryLink name="Sucesores Recuperadores" hidden="false" id="2ace-2d52-eb0f-b857" targetId="fe71-c335-8feb-bb5c" primary="false" />
+        <categoryLink name="Hearthkyn Salvagers" hidden="false" id="2ace-2d52-eb0f-b857" targetId="fe71-c335-8feb-bb5c" primary="false" />
         <categoryLink name="Leagues of Votann" hidden="false" id="f4be-23bb-95a0-f2cb" targetId="a016-36a7-fbed-5668" primary="false" />
         <categoryLink name="Warrior" hidden="false" id="76b5-3ea3-2e3d-14bd" targetId="2b69-f2aa-bd5c-70b2" primary="false" />
         <categoryLink name="Operative" hidden="false" id="713a-1a39-cecb-c39a" targetId="cf83-4496-b58e-ac82" primary="true" />
@@ -897,7 +803,7 @@ realizar una acción de misión por 1 PA menos.</characteristic>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="SUCESOR COMBATIENTE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="9482-2a22-decf-ec17">
+        <profile name="HEARTHKYN WARRIOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="9482-2a22-decf-ec17">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -905,43 +811,39 @@ realizar una acción de misión por 1 PA menos.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Asegurar restos" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ea66-c90a-22b0-c8e6">
+        <profile name="Secure Salvage" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ea66-c90a-22b0-c8e6">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que un agente enemigo dispare, 
-combata o contraataque contra este agente, si este agente 
-disputa un marcador de objetivo o uno de tus marcadores de 
-misión, en el paso de Resolver dados de ataque puedes restar 1 
-al daño infligido a ese agente debido a uno de los éxitos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an enemy operative is shooting, fighting or retaliating against this operative, if this operative is contesting an objective marker or one of your mission markers, in the Resolve Attack Dice step you can subtract 1 from the damage inflicted on that operative from one of the successes.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Puños" hidden="false" id="5378-0a7c-1366-0a14" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
-        <entryLink import="true" name="Arma" hidden="false" id="1f32-1ec7-3dcf-0017" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
+        <entryLink import="true" name="Fists" hidden="false" id="5378-0a7c-1366-0a14" type="selectionEntry" targetId="02cc-7e37-21d0-bdc5" />
+        <entryLink import="true" name="Weapon" hidden="false" id="1f32-1ec7-3dcf-0017" type="selectionEntryGroup" targetId="9ca1-690f-6015-100f" />
       </entryLinks>
     </selectionEntry>
   </selectionEntries>
   <categoryEntries>
-    <categoryEntry name="Sucesores Recuperadores" id="fe71-c335-8feb-bb5c" hidden="false" />
-    <categoryEntry name="THEYN SUCESOR" id="7576-7e96-4361-a480" hidden="false" />
+    <categoryEntry name="Hearthkyn Salvagers" id="fe71-c335-8feb-bb5c" hidden="false" />
+    <categoryEntry name="HEARTHKYN THEYN" id="7576-7e96-4361-a480" hidden="false" />
     <categoryEntry name="Dôzr" id="5d22-1e04-4c55-0eb8" hidden="false" />
-    <categoryEntry name="SUCESOR MÉDICO DE CAMPO" id="1438-b351-6580-a738" hidden="false" />
-    <categoryEntry name="Granadero" id="5d6e-a123-7ece-b39a" hidden="false" />
-    <categoryEntry name="SUCESOR CON PROPULSOR DE SALTO" id="2429-a30b-4e56-1de5" hidden="false" />
-    <categoryEntry name="SUCESOR RADIOVINCULADO" id="f340-360b-8a79-f9fd" hidden="false" />
-    <categoryEntry name="SUCESOR ANÂLISTA" id="f0a3-995d-0420-8d3a" hidden="false" />
-    <categoryEntry name="SUCESOR LOCÂLIZADOR" id="245a-adbd-2342-8a51" hidden="false" />
-    <categoryEntry name="SUCESOR SHERPA" id="b889-f368-bc16-4b53" hidden="false" />
+    <categoryEntry name="HEARTHKYN FIELD MEDIC" id="1438-b351-6580-a738" hidden="false" />
+    <categoryEntry name="Grenadier" id="5d6e-a123-7ece-b39a" hidden="false" />
+    <categoryEntry name="HEARTHKYN JUMP PACK WARRIOR" id="2429-a30b-4e56-1de5" hidden="false" />
+    <categoryEntry name="HEARTHKYN KINLYNK" id="f340-360b-8a79-f9fd" hidden="false" />
+    <categoryEntry name="HEARTHKYN KOGNITÂAR" id="f0a3-995d-0420-8d3a" hidden="false" />
+    <categoryEntry name="HEARTHKYN LOKÂTR" id="245a-adbd-2342-8a51" hidden="false" />
+    <categoryEntry name="HEARTHKYN SHERPA" id="b889-f368-bc16-4b53" hidden="false" />
   </categoryEntries>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Arma de plasma" hidden="false" id="6359-700b-b0db-8bac">
+    <selectionEntry type="upgrade" import="true" name="Plasma weapon" hidden="false" id="6359-700b-b0db-8bac">
       <profiles>
-        <profile name="⚔ Arma de plasma" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="39e0-0895-50bc-e9ad">
+        <profile name="⚔ Plasma weapon" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="39e0-0895-50bc-e9ad">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="Lethal 5+, Force Impact*" field="05b8-00a1-69af-14b6" join=" ,">
@@ -951,14 +853,9 @@ al daño infligido a ese agente debido a uno de los éxitos.</characteristic>
             </modifier>
           </modifiers>
         </profile>
-        <profile name="*Impacto brutal" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d583-90cb-a240-65bd">
+        <profile name="*Force Impact" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d583-90cb-a240-65bd">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando 
-este agente combata con 
-esta arma, si ha realizado la 
-acción de Cargar durante la 
-activación, esta arma tiene la 
-regla de armas Brutal.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is fighting with this weapon, if it has performed the Charge action during the activation, this weapon has the Brutal weapon rule.</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="true" field="hidden">
@@ -973,14 +870,14 @@ regla de armas Brutal.</characteristic>
         <infoLink name="Lethal x+" id="bf38-62e6-4e4e-e961" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Pistola bólter modelo Autoch" hidden="false" id="cd19-e5b2-a558-c64d">
+    <selectionEntry type="upgrade" import="true" name="Autoch-pattern bolt pistol" hidden="false" id="cd19-e5b2-a558-c64d">
       <profiles>
-        <profile name="⌖ Pistola bólter modelo Autoch" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8f48-04fa-beb6-1664">
+        <profile name="⌖ Autoch-pattern bolt pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8f48-04fa-beb6-1664">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Certera 1</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Accurate 1</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="3+" field="8044-2517-4ef7-33de">
@@ -996,14 +893,14 @@ regla de armas Brutal.</characteristic>
         <infoLink name="Accurate x" id="3287-7a92-41ec-10d2" hidden="false" type="rule" targetId="ba48-6452-4bf6-e9fa" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Bólter modelo Autoch" hidden="false" id="7326-5315-9187-d145">
+    <selectionEntry type="upgrade" import="true" name="Autoch-pattern bolter" hidden="false" id="7326-5315-9187-d145">
       <profiles>
-        <profile name="⌖ Bólter modelo Autoch" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="48b7-ff45-3914-b001">
+        <profile name="⌖ Autoch-pattern bolter" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="48b7-ff45-3914-b001">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Certera 1</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Accurate 1</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -1011,14 +908,14 @@ regla de armas Brutal.</characteristic>
         <infoLink name="Accurate x" id="284a-c3ae-df3b-4db3" hidden="false" type="rule" targetId="ba48-6452-4bf6-e9fa" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Rebóltver" hidden="false" id="c1dc-f232-f790-9f5c">
+    <selectionEntry type="upgrade" import="true" name="Bolt revolver" hidden="false" id="c1dc-f232-f790-9f5c">
       <profiles>
-        <profile name="⌖ Rebóltver" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f744-4eaf-df0e-1e27">
+        <profile name="⌖ Bolt revolver" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f744-4eaf-df0e-1e27">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8"</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8"</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="3+" field="8044-2517-4ef7-33de">
@@ -1033,14 +930,14 @@ regla de armas Brutal.</characteristic>
         <infoLink name="Range x" id="fddb-0506-51ba-0f7f" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Bláster iónico" hidden="false" id="56db-38c7-56c3-807e">
+    <selectionEntry type="upgrade" import="true" name="Ion blaster" hidden="false" id="56db-38c7-56c3-807e">
       <profiles>
-        <profile name="⌖ Bláster iónico" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="487d-cdb2-6405-a472">
+        <profile name="⌖ Ion blaster" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="487d-cdb2-6405-a472">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Críticos de penetración 1</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing Crits 1</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -1048,13 +945,13 @@ regla de armas Brutal.</characteristic>
         <infoLink name="Piercing x" id="ad08-6aec-1df2-d0f9" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Puños" hidden="false" id="02cc-7e37-21d0-bdc5">
+    <selectionEntry type="upgrade" import="true" name="Fists" hidden="false" id="02cc-7e37-21d0-bdc5">
       <constraints>
         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3ba2-53ab-758e-dc5b-min" includeChildSelections="false" />
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3ba2-53ab-758e-dc5b-max" includeChildSelections="false" />
       </constraints>
       <profiles>
-        <profile name="⚔ Puños" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e545-d022-e0d9-090c">
+        <profile name="⚔ Fists" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e545-d022-e0d9-090c">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -1068,38 +965,32 @@ regla de armas Brutal.</characteristic>
   <entryLinks>
     <entryLink import="true" name="Equipment Reference" hidden="false" id="b762-6158-a9e4-1e1e" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Equipo de facción" id="e6f7-d2f0-d451-c5ca" hidden="false">
+        <selectionEntryGroup name="Faction Equipment" id="e6f7-d2f0-d451-c5ca" hidden="false">
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="CUCHILLOS DE PLASMA" hidden="false" id="a979-1a24-82a6-c6e1">
+            <selectionEntry type="upgrade" import="true" name="PLASMA KNIVES" hidden="false" id="a979-1a24-82a6-c6e1">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="34e6-5863-b8d1-6296" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="CUCHILLOS DE PLASMA" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="c884-1a2c-b1c5-17d0">
+                <profile name="PLASMA KNIVES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="c884-1a2c-b1c5-17d0">
                   <characteristics>
-                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">SUCESOR RECUPERADOR
-EQUIPO DE FACCIÓN
-CUCHILLOS DE PLASMA
-El filo supercaliente de un cuchillo de plasma puede
-atravesar varios centímetros de metal sólido. Ni la
-armadura, ni la carne ni el hueso son rivales para él.
-Los agentes SUCESOR RECUPERADOR amigos
-tienen la siguiente arma de combate. Ten en
-cuenta que el agente MÉDICO DE CAMPO ya tiene
-esta arma pero con mejores atributos; en ese
-caso, usa la mejor versión.
-NOMBRE ATAQ. IMP. DAÑO
-Cuchillo de plasma 3 4+ 3/5
-REGLAS DE ARMAS
-Letal 5+</characteristic>
+                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">HEARTHKYN SALVAGER
+FACTION EQUIPMENT
+PLASMA KNIVES
+The superheated edge of a plasma knife can cut through several centimetres of solid metal. Neither armour, flesh nor bone are any match for it.
+Friendly HEARTHKYN SALVAGER operatives have the following melee weapon. Note that the FIELD MEDIC operative already has this weapon but with better stats; in that instance, use the better version.
+NAME ATK HIT DMG
+Plasma knife 3 4+ 3/5
+WEAPON RULES
+Lethal 5+</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="Cuchillo de plasma" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="64c2-0097-018e-171f">
+                <profile name="Plasma knife" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="64c2-0097-018e-171f">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -1107,71 +998,49 @@ Letal 5+</characteristic>
                 <infoLink name="Lethal x+" id="5add-3e67-b77c-ffbe" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="ANCLAJES" hidden="false" id="07ef-cdf0-46b6-da68">
+            <selectionEntry type="upgrade" import="true" name="CLIMBING ANCHORS" hidden="false" id="07ef-cdf0-46b6-da68">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f03c-6104-8c47-f2c7" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="ANCLAJES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="77e9-7360-2782-7c66">
+                <profile name="CLIMBING ANCHORS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="77e9-7360-2782-7c66">
                   <characteristics>
-                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">SUCESOR RECUPERADOR
-EQUIPO DE FACCIÓN
-ANCLAJES
-Este equipo de escalada permite a los pioneros
-Sucesores Recuperadores atravesar el terreno difícil
-que encuentren durante su avance.
-Durante la activación de cada agente SUCESOR
-RECUPERADOR amigo, puedes hacer una de
-las siguientes cosas:
-• Cuando ese agente trepe, puedes tratar
-la distancia vertical como si fuera 2" (sin
-importar cuánto mueva en vertical el
-agente realmente).
-• Cuando ese agente se deja caer, ignora la
-distancia vertical.</characteristic>
+                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">HEARTHKYN SALVAGER
+FACTION EQUIPMENT
+CLIMBING ANCHORS
+This climbing equipment allows pioneering Hearthkyn Salvagers to traverse the difficult terrain they encounter during their advance.
+During each friendly HEARTHKYN SALVAGER operative's activation, you can do one of the following:
+• Whenever that operative is climbing, you can treat the vertical distance as 2" (regardless of how far the operative actually moves vertically).
+• Whenever that operative is dropping, ignore the vertical distance.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="HERRAMIENTAS DE EXCAVACIÓN" hidden="false" id="0a68-c73e-5e26-21a0">
+            <selectionEntry type="upgrade" import="true" name="EXCAVATION TOOLS" hidden="false" id="0a68-c73e-5e26-21a0">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cafd-de2b-9376-07da" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="HERRAMIENTAS DE EXCAVACIÓN" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="140d-a25f-077a-0708">
+                <profile name="EXCAVATION TOOLS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="140d-a25f-077a-0708">
                   <characteristics>
-                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">SUCESOR RECUPERADOR
-EQUIPO DE FACCIÓN
-HERRAMIENTAS DE EXCAVACIÓN
-Los picos de energía, los sopletes de plasma y los
-taladros neumáticos son piezas de equipo que permiten
-a los Sucesores Recuperadores extraer tesoros
-profundamente enterrados.
-Los agentes SUCESOR RECUPERADOR amigos
-pueden realizar la acción Recoger marcador
-por 1PA menos, y no tienen que controlar
-el marcador para hacer esto (lo cual tiene
-preferencia sobre las condiciones de esa acción
-– solo necesitan disputar el marcador).</characteristic>
+                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">HEARTHKYN SALVAGER
+FACTION EQUIPMENT
+EXCAVATION TOOLS
+Power picks, plasma torches and pneumatic drills are pieces of equipment that allow Hearthkyn Salvagers to extract deeply buried treasures.
+Friendly HEARTHKYN SALVAGER operatives can perform the Pick Up Marker action for 1 less AP, and don't have to control the marker to do so (this takes precedence over that action's conditions – they only need to contest the marker).</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="MANDATO DE RECLAMACIÓN" hidden="false" id="5f22-fc23-c208-d9b7">
+            <selectionEntry type="upgrade" import="true" name="CLAIM MANDATE" hidden="false" id="5f22-fc23-c208-d9b7">
               <profiles>
-                <profile name="MANDATO DE RECLAMACIÓN" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="a6ec-baf2-0744-efd5">
+                <profile name="CLAIM MANDATE" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="a6ec-baf2-0744-efd5">
                   <characteristics>
-                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">SUCESOR RECUPERADOR
-EQUIPO DE FACCIÓN
-MANDATO DE RECLAMACIÓN
-Una vez que los Recuperadores de una Liga hayan
-fijado sus reclamaciones, las defenderán con una
-determinación total.
-Una vez por batalla, si los agentes SUCESOR
-RECUPERADOR amigos disputan dos o más
-marcadores de objetivo, tras desempatar para
-determinar la iniciativa, puedes usar esta regla. Si
-lo haces, puedes repetir tu tirada.</characteristic>
+                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">HEARTHKYN SALVAGER
+FACTION EQUIPMENT
+CLAIM MANDATE
+Once a League's Salvagers have staked their claims, they will defend them with total determination.
+Once per battle, if friendly HEARTHKYN SALVAGER operatives are contesting two or more objective markers, after rolling off to determine initiative, you can use this rule. If you do, you can re-roll your dice.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -1185,37 +1054,22 @@ lo haces, puedes repetir tu tirada.</characteristic>
     </entryLink>
   </entryLinks>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Arma" id="9ca1-690f-6015-100f" hidden="false" defaultSelectionEntryId="none">
+    <selectionEntryGroup name="Weapon" id="9ca1-690f-6015-100f" hidden="false" defaultSelectionEntryId="none">
       <constraints>
         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4ba8-40f7-1a95-8a31-min" includeChildSelections="false" />
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4ba8-40f7-1a95-8a31-max" includeChildSelections="false" />
       </constraints>
       <entryLinks>
-        <entryLink import="true" name="Bólter modelo Autoch" hidden="false" id="f681-8db8-da57-5725" type="selectionEntry" targetId="7326-5315-9187-d145" />
-        <entryLink import="true" name="Bláster iónico" hidden="false" id="f165-50f0-670c-7cfe" type="selectionEntry" targetId="56db-38c7-56c3-807e" />
+        <entryLink import="true" name="Autoch-pattern bolter" hidden="false" id="f681-8db8-da57-5725" type="selectionEntry" targetId="7326-5315-9187-d145" />
+        <entryLink import="true" name="Ion blaster" hidden="false" id="f165-50f0-670c-7cfe" type="selectionEntry" targetId="56db-38c7-56c3-807e" />
       </entryLinks>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <rules>
-    <rule name="AGRAVIO" id="561b-4528-0dc8-9748" hidden="false">
-      <description>Si un enemigo en particular avergüenza o insulta de 
-gravedad a la Familia, se convertirá en el sujeto de 
-un Agravio. La Familia llegará hasta donde haga falta 
-para destruir a tan odiado oponente, aunque sea en su 
-propio detrimento.
-Cuando un agente enemigo incapacite a un 
-agente SUCESOR RECUPERADOR amigo, 
-dicho agente enemigo gana una de tus fichas de 
-Agravio para esa batalla.
-Cuando un agente SUCESOR RECUPERADOR 
-amigo dispare, combata o contraataque contra 
-un agente enemigo, por cada una de tus fichas de 
-Agravio que tenga ese agente enemigo, puedes 
-guardar uno de tus éxitos normales como éxito 
-crítico en su lugar (incluyendo cualquier éxito 
-normal ya guardado debido a la regla de arma 
-Precisión). Ten en cuenta que las fichas de 
-Agravio no se retiran cuando haces esto.</description>
+    <rule name="GRUDGE" id="561b-4528-0dc8-9748" hidden="false">
+      <description>If a particular enemy shames or gravely insults the Kin, they will become the subject of a Grudge. The Kin will go to whatever lengths necessary to destroy such a hated foe, even to their own detriment.
+Whenever an enemy operative incapacitates a friendly HEARTHKYN SALVAGER operative, that enemy operative gains one of your Grudge tokens for that battle.
+Whenever a friendly HEARTHKYN SALVAGER operative is shooting, fighting or retaliating against an enemy operative, for each of your Grudge tokens that enemy operative has, you can retain one of your normal successes as a critical success instead (including any normal success already retained due to the Precise weapon rule). Note that Grudge tokens are not removed when you do this.</description>
     </rule>
   </rules>
   <comment>January '26</comment>

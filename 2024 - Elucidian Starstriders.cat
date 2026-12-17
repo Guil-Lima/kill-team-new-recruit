@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="702b-b6d8-a1e3-82e5" name="Recorrestrellas Elucidianos" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="5" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="702b-b6d8-a1e3-82e5" name="Elucidian Starstriders" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="6" battleScribeVersion="2.03" type="catalogue">
   <forceEntries>
-    <forceEntry name="Kill Team — Español" id="463e-b2b7-d172-bd34" hidden="false">
+    <forceEntry name="Kill Team" id="463e-b2b7-d172-bd34" hidden="false">
       <categoryLinks>
         <categoryLink name="Configuration" hidden="false" id="47b2-56fa-92ea-3c5b" targetId="874b-0390-e5e2-1daa" />
         <categoryLink name="Reference" hidden="false" id="fb52-6831-2f99-739f" targetId="b318-a8d7-2d38-99a3" />
@@ -25,53 +25,40 @@
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Campo disruptor" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="8797-1fb8-dc49-bf86">
+        <profile name="Disruption field" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="8797-1fb8-dc49-bf86">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando un agente dispare contra esta agente, 
-ignora la regla de arma Penetración.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an operative is shooting this operative, ignore the Piercing weapon rule.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Láseres digitales" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="df4c-c2c7-1741-3979">
+        <profile name="Digital lasers" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="df4c-c2c7-1741-3979">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que esta agente realiza una acción de 
-Combatir, al inicio del paso de tirar dados de ataque, puedes 
-usar esta regla. Si lo haces, inflige 1 daño al agente enemigo en 
-esa secuencia.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative performs a Fight action, at the start of the Roll Attack Dice step, you can use this rule. If you do, inflict 1 damage on the enemy operative in that sequence.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Despiadada" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="13d5-1b4f-a3ae-954d">
+        <profile name="Ruthless" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="13d5-1b4f-a3ae-954d">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que esta agente dispara, combate o 
-contraataca contra un agente enemigo que ya estaba herido 
-cuando empezó la acción, las armas de esta agente tienen la 
-regla de armas Equilibrada; si el arma tiene ya esa regla de arma, 
-tiene la regla de arma Incesante en lugar de Equilibrada.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is shooting, fighting or retaliating against an enemy operative that was already wounded when the action started, this operative's weapons have the Balanced weapon rule; if the weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Reputación que mantener" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b4a8-48fd-1845-b39b">
+        <profile name="Reputation to Maintain" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b4a8-48fd-1845-b39b">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">La primera vez que esta agente 
-incapacita a un agente enemigo durante la batalla, puedes 
-o bien obtener 1 PM adicional, o usar una regla PATENTE 
-COMERCIAL adicional (hasta cuatro usos por batalla, en lugar 
-de tres). Ten en cuenta que sigues sin poder usar una misma 
-regla PATENTE COMERCIAL más de una vez por batalla.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The first time this operative incapacitates an enemy operative during the battle, you can either gain 1 additional CP, or use one additional WARRANT OF TRADE rule (up to four uses per battle, instead of three). Note that you still cannot use the same WARRANT OF TRADE rule more than once per battle.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Pistola reliquia heredada" hidden="false" id="636b-4d97-3278-8ee4">
+        <selectionEntry type="upgrade" import="true" name="Heirloom relic pistol" hidden="false" id="636b-4d97-3278-8ee4">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ec21-7e3b-a728-c973-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ec21-7e3b-a728-c973-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Pistola reliquia heredada" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="eacd-431b-f7ab-2c24">
+            <profile name="⌖ Heirloom relic pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="eacd-431b-f7ab-2c24">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Buscadora (Ligero), Críticos de penetración 1</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Seek Light, Piercing Crits 1</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -81,18 +68,18 @@ regla PATENTE COMERCIAL más de una vez por batalla.</characteristic>
             <infoLink name="Seek" id="847f-17a8-43f4-d155" hidden="false" type="rule" targetId="a33d-4e90-5794-6e20" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Bastón estoque monomolecular" hidden="false" id="b575-94be-de23-2b13">
+        <selectionEntry type="upgrade" import="true" name="Monomolecular cane-rapier" hidden="false" id="b575-94be-de23-2b13">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="192b-ca8d-bb7f-3744-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="192b-ca8d-bb7f-3744-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⚔ Bastón estoque monomolecular" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3d88-8bef-cd52-548e">
+            <profile name="⚔ Monomolecular cane-rapier" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3d88-8bef-cd52-548e">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/6</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -102,7 +89,7 @@ regla PATENTE COMERCIAL más de una vez por batalla.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <categoryLinks>
-        <categoryLink name="Recorrestrellas Elucidianos" hidden="false" id="7c2e-2905-9a82-1d6a" targetId="23f9-fdff-a6b6-d643" primary="false" />
+        <categoryLink name="Elucidian Starstriders" hidden="false" id="7c2e-2905-9a82-1d6a" targetId="23f9-fdff-a6b6-d643" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="1e7a-f163-de66-adb4" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Leader" hidden="false" id="339a-b0f8-e76d-5b6a" targetId="d999-8cad-8145-4efe" primary="true" />
         <categoryLink name="ELUCIA VHANE" hidden="false" id="0998-b873-2663-a4e7" targetId="0bb8-9dfc-2495-fe68" primary="false" />
@@ -120,13 +107,13 @@ regla PATENTE COMERCIAL más de una vez por batalla.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="CÁNIDO" hidden="false" id="31bc-26c2-1e5f-b052">
+    <selectionEntry type="model" import="true" name="CANID" hidden="false" id="31bc-26c2-1e5f-b052">
       <constraints>
         <constraint type="min" value="-1" field="selections" scope="force" shared="true" id="6903-6048-b508-4acb-min" includeChildSelections="false" />
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="6903-6048-b508-4acb-max" includeChildSelections="false" />
       </constraints>
       <profiles>
-        <profile name="CÁNIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="1ed7-6751-19c1-dd07">
+        <profile name="CANID" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="1ed7-6751-19c1-dd07">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">8"</characteristic>
@@ -134,54 +121,35 @@ regla PATENTE COMERCIAL más de una vez por batalla.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">7</characteristic>
           </characteristics>
         </profile>
-        <profile name="Bestia" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4a09-5738-d323-c2c7">
+        <profile name="Beast" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4a09-5738-d323-c2c7">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente no puede realizar ninguna acción que no sea 
-Cargar, Correr, Retroceder, Combatir, Traer, Ponerse 
-en guardia, Reposicionarse, Recoger marcador y 
-Colocar marcador. No puede usar ninguna arma que no 
-figure en su tarjeta de datos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Fetch, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren't on its datacard.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Compañero leal" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3bfb-804b-9d62-01ff">
+        <profile name="Loyal Companion" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3bfb-804b-9d62-01ff">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que un agente enemigo realiza la 
-acción de Combatir, si este agente es un agente válido contra 
-el que combatir, puedes obligarle a elegir a este agente para 
-combatir contra él. Siempre que un agente enemigo termina 
-la acción de Cargar en la zona de control de otro agente 
-RECORRESTRELLAS ELUCIDIANO amigo a 3" o menos 
-de este agente, si este agente no se encuentra en la zona de 
-control de algún agente enemigo, este agente puede realizar 
-inmediatamente una acción libre de Cargar, pero debe terminar 
-dicho movimiento en la zona de control de ese agente enemigo.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an enemy operative performs the Fight action, if this operative is a valid operative to fight against, you can force it to select this operative to fight against. Whenever an enemy operative ends the Charge action within control range of another friendly ELUCIDIAN STARSTRIDER operative within 3" of this operative, if this operative isn't within control range of any enemy operatives, this operative can immediately perform a free Charge action, but must end that move within that enemy operative's control range.</characteristic>
           </characteristics>
         </profile>
-        <profile name="TRAER (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="024e-40bf-99dd-a4a0">
+        <profile name="FETCH (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="024e-40bf-99dd-a4a0">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Realiza una acción libre de Correr o Reposicionarse 
-con este agente. Durante ese movimiento, puedesrealizar 
-una acción libre de Recoger marcador o Colocar 
-marcador (puedes determinar el control durante esa 
-acción para ello), y tras hacer tal cosa puede usar la 
-distancia de movimiento que le quedase de la acción de 
-Correr o Reposicionarse.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Perform a free Dash or Reposition action with this operative. During that move, you can perform a free Pick Up Marker or Place Marker action (you can determine control during that action for this), and after doing so it can use any remaining move distance it had from the Dash or Reposition action.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Mordisco feroz" hidden="false" id="565e-1d97-5bb1-ae37">
+        <selectionEntry type="upgrade" import="true" name="Vicious bite" hidden="false" id="565e-1d97-5bb1-ae37">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="db29-1f85-fe8a-50e1-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="db29-1f85-fe8a-50e1-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⚔ Mordisco feroz" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d7f6-c6df-96e4-2dce">
+            <profile name="⚔ Vicious bite" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d7f6-c6df-96e4-2dce">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -191,9 +159,9 @@ Correr o Reposicionarse.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <categoryLinks>
-        <categoryLink name="Recorrestrellas Elucidianos" hidden="false" id="57d8-07dc-39d0-3a28" targetId="23f9-fdff-a6b6-d643" primary="false" />
+        <categoryLink name="Elucidian Starstriders" hidden="false" id="57d8-07dc-39d0-3a28" targetId="23f9-fdff-a6b6-d643" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="b4a5-8233-6edd-4a68" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
-        <categoryLink name="CÁNIDO" hidden="false" id="b28e-8f92-b8cd-da68" targetId="c480-668e-041b-36f4" primary="false" />
+        <categoryLink name="CANID" hidden="false" id="b28e-8f92-b8cd-da68" targetId="c480-668e-041b-36f4" primary="false" />
         <categoryLink name="Operative" hidden="false" id="4e13-2b5b-876a-4a22" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <modifiers>
@@ -209,13 +177,13 @@ Correr o Reposicionarse.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="EJECUTORA DEL CULTO DE LA MUERTE" hidden="false" id="775a-c4fd-95f9-75e2">
+    <selectionEntry type="model" import="true" name="DEATH CULT EXECUTIONER" hidden="false" id="775a-c4fd-95f9-75e2">
       <constraints>
         <constraint type="min" value="-1" field="selections" scope="force" shared="true" id="20ed-7a87-df09-1c19-min" includeChildSelections="false" />
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="20ed-7a87-df09-1c19-max" includeChildSelections="false" />
       </constraints>
       <profiles>
-        <profile name="EJECUTORA DEL CULTO DE LA MUERTE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="92df-97de-305d-af58">
+        <profile name="DEATH CULT EXECUTIONER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="92df-97de-305d-af58">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -223,54 +191,47 @@ Correr o Reposicionarse.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Reflejos rápidos" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="035f-21de-cd48-ca7f">
+        <profile name="Quick Reflexes" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="035f-21de-cd48-ca7f">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando un agente dispare contra esta agente, 
-ignora la regla de arma Penetración.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an operative is shooting this operative, ignore the Piercing weapon rule.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Postura de esgrima" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="f487-525a-00c2-f92d">
+        <profile name="Fencing Stance" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="f487-525a-00c2-f92d">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente combata o contraataque, 
-puedes resolver un impacto con éxito antes del orden normal. Si lo 
-haces, ese impacto con éxito debe usarse para bloquear.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is fighting or retaliating, you can resolve one successful hit before the normal order. If you do, that successful hit must be used to block.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Fanática" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2c03-ad15-ff48-9d24">
+        <profile name="Fanatic" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2c03-ad15-ff48-9d24">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Si esta agente queda incapacitada durante una acción 
-de Combatir, puedes golpear al agente enemigo en esa 
-secuencia con uno de tus éxitos sin resolver antes de que sea 
-retirada de la zona de aniquilación.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">If this operative is incapacitated during a Fight action, you can strike the enemy operative in that sequence with one of your unresolved successes before it is removed from the killzone.</characteristic>
           </characteristics>
         </profile>
-        <profile name="ASESINA ENTRENADA (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="d6a1-81a4-240e-ffb5">
+        <profile name="TRAINED ASSASSIN (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="d6a1-81a4-240e-ffb5">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Cambia la orden de este agente.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Change this operative's order.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink name="Recorrestrellas Elucidianos" hidden="false" id="f526-d4ef-8af1-dd63" targetId="23f9-fdff-a6b6-d643" primary="false" />
+        <categoryLink name="Elucidian Starstriders" hidden="false" id="f526-d4ef-8af1-dd63" targetId="23f9-fdff-a6b6-d643" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="9407-3078-889f-cd19" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
-        <categoryLink name="EJECUTORA DEL CULTO DE LA MUERTE" hidden="false" id="1df1-b65d-df54-b004" targetId="cde0-4dbb-fad3-93b1" primary="false" />
+        <categoryLink name="DEATH CULT EXECUTIONER" hidden="false" id="1df1-b65d-df54-b004" targetId="cde0-4dbb-fad3-93b1" primary="false" />
         <categoryLink name="Operative" hidden="false" id="30e0-760c-0b2d-4a63" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Máscara de dardos" hidden="false" id="efac-2198-8050-48d7">
+        <selectionEntry type="upgrade" import="true" name="Dartmask" hidden="false" id="efac-2198-8050-48d7">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5920-fc13-7567-1f4d-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5920-fc13-7567-1f4d-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Máscara de dardos" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="9205-e12e-3969-9870">
+            <profile name="⌖ Dartmask" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="9205-e12e-3969-9870">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">1/1</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6", Aturdidora, Letal 5+, Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6", Stun, Lethal 5+, Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -281,18 +242,18 @@ la zona de control de un agente enemigo.</characteristic>
             <infoLink name="Stun" id="c77a-99e0-4ea8-480e" hidden="false" type="rule" targetId="5ae2-3f29-8635-fd02" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Arma de energía" hidden="false" id="f3f4-702b-ade9-93ee">
+        <selectionEntry type="upgrade" import="true" name="Power weapon" hidden="false" id="f3f4-702b-ade9-93ee">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5a19-84e3-699c-87bc-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5a19-84e3-699c-87bc-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⚔ Arma de energía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4956-98fe-a25f-1d5b">
+            <profile name="⚔ Power weapon" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4956-98fe-a25f-1d5b">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -314,11 +275,11 @@ la zona de control de un agente enemigo.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LECTRO-MAESTRE" hidden="false" id="f20e-2e6d-30ac-aa3c">
+    <selectionEntry type="model" import="true" name="LECTRO-MAESTER" hidden="false" id="f20e-2e6d-30ac-aa3c">
       <categoryLinks>
-        <categoryLink name="Recorrestrellas Elucidianos" hidden="false" id="cbe1-4cde-b6b4-40f0" targetId="23f9-fdff-a6b6-d643" primary="false" />
+        <categoryLink name="Elucidian Starstriders" hidden="false" id="cbe1-4cde-b6b4-40f0" targetId="23f9-fdff-a6b6-d643" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="c0fd-14ff-ff3f-b2e5" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
-        <categoryLink name="LECTRO-MAESTRE" hidden="false" id="247d-30a7-c1c9-59cd" targetId="d7f2-6cb5-024f-3c32" primary="false" />
+        <categoryLink name="LECTRO-MAESTER" hidden="false" id="247d-30a7-c1c9-59cd" targetId="d7f2-6cb5-024f-3c32" primary="false" />
         <categoryLink name="Operative" hidden="false" id="1e4a-ecc1-44f9-a781" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <constraints>
@@ -326,7 +287,7 @@ la zona de control de un agente enemigo.</characteristic>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="bb6c-0861-049a-8a02-max" includeChildSelections="false" />
       </constraints>
       <profiles>
-        <profile name="LECTRO-MAESTRE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="1b86-7d5f-03d9-3ee7">
+        <profile name="LECTRO-MAESTER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="1b86-7d5f-03d9-3ee7">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -334,51 +295,38 @@ la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Misionero del Credo de Marte" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d367-a592-4304-f29a">
+        <profile name="Missionary of the Creed of Mars" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d367-a592-4304-f29a">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por activación de esta 
-agente, puede realizar una acción de Colocar marcador, 
-Recoger marcador o una acción de misión por 1 PA menos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per activation of this operative, it can perform a Place Marker, Pick Up Marker or mission action for 1 less AP.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Sistema Voltagheist" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3a32-be20-6e8a-2335">
+        <profile name="Voltagheist array" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3a32-be20-6e8a-2335">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que un agente dispare contra un 
-agente RECORRESTRELLAS ELUCIDIANO amigo que 
-esté a 4" o menos de este agente, puedes repetir uno de tus 
-dados de defensa.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an operative is shooting a friendly ELUCIDIAN STARSTRIDER operative that's within 4" of this operative, you can re-roll one of your defence dice.</characteristic>
           </characteristics>
         </profile>
-        <profile name="CALIBRAR VOLTAGHEIST (0PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="c51f-8a6d-66cb-2ab9">
+        <profile name="CALIBRATE VOLTAGHEIST (0AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="c51f-8a6d-66cb-2ab9">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige uno de los siguientes efectos para que esté activo hasta 
-el inicio de la siguiente activación de este agente, hasta que 
-quede incapacitado o hasta que realice de nuevo esta acción 
-(lo que ocurra primero):
-• Carga: La pistola electrizante de este agente tiene la regla de 
-armas Letal 4+.
-• Campo: Siempre que un agente enemigo termina una acción 
-de Cargar, Correr, Reposicionarse o Retroceder a 
-4" o menos de este agente y visible para él, inflige 1D6 daños 
-a dicho agente enemigo.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one of the following effects to be active until the start of this operative's next activation, until it's incapacitated or until it performs this action again (whichever comes first):
+• Charge: This operative's voltaic pistol has the Lethal 4+ weapon rule.
+• Field: Whenever an enemy operative ends a Charge, Dash, Reposition or Fall Back action within 4" of this operative and visible to it, inflict D6 damage on that enemy operative.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Pistola electrizante" hidden="false" id="ee9d-ee02-4ddf-0c9d">
+        <selectionEntry type="upgrade" import="true" name="Voltaic pistol" hidden="false" id="ee9d-ee02-4ddf-0c9d">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="637a-6755-831c-cc52-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="637a-6755-831c-cc52-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Pistola electrizante" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f137-c59e-9392-914d">
+            <profile name="⌖ Voltaic pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f137-c59e-9392-914d">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Desgarradora, 1" Devastadora 1</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Rending, 1" Devastating 1</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -390,7 +338,7 @@ la zona de control de un agente enemigo.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="0c0f-8801-94f7-0a3b" type="selectionEntry" targetId="075b-c148-62d2-6ca4" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="0c0f-8801-94f7-0a3b" type="selectionEntry" targetId="075b-c148-62d2-6ca4" />
       </entryLinks>
       <modifiers>
         <modifier type="set" value="1" field="bb6c-0861-049a-8a02-min">
@@ -405,20 +353,20 @@ la zona de control de un agente enemigo.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ADEPTO REJUVENAT" hidden="false" id="0525-b51f-4823-ad02">
+    <selectionEntry type="model" import="true" name="REJUVENAT ADEPT" hidden="false" id="0525-b51f-4823-ad02">
       <constraints>
         <constraint type="min" value="-1" field="selections" scope="force" shared="true" id="6028-29d6-f407-77e2-min" includeChildSelections="false" />
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="6028-29d6-f407-77e2-max" includeChildSelections="false" />
       </constraints>
       <categoryLinks>
-        <categoryLink name="Recorrestrellas Elucidianos" hidden="false" id="8351-a4a7-5e81-ba73" targetId="23f9-fdff-a6b6-d643" primary="false" />
+        <categoryLink name="Elucidian Starstriders" hidden="false" id="8351-a4a7-5e81-ba73" targetId="23f9-fdff-a6b6-d643" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="acbf-08ca-0fe0-48da" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Medic" hidden="false" id="646c-9712-488e-5feb" targetId="8200-47a2-61fb-5137" primary="false" />
-        <categoryLink name="ADEPTO REJUVENAT" hidden="false" id="38c4-2c9f-694d-3c48" targetId="d3e4-4914-882d-9eed" primary="false" />
+        <categoryLink name="REJUVENAT ADEPT" hidden="false" id="38c4-2c9f-694d-3c48" targetId="d3e4-4914-882d-9eed" primary="false" />
         <categoryLink name="Operative" hidden="false" id="ec97-8c5b-371b-fbaa" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <profiles>
-        <profile name="ADEPTO REJUVENAT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="5ae6-54ed-6736-f743">
+        <profile name="REJUVENAT ADEPT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="5ae6-54ed-6736-f743">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -426,58 +374,36 @@ la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="¡Sanitario!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="bc0e-a133-3f49-5ffe">
+        <profile name="Medic!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="bc0e-a133-3f49-5ffe">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">La primera vez durante cada punto de inflexión 
-que otro agente RECORRESTRELLAS ELUCIDIANO 
-amigo vaya a resultar incapacitado estando a 3” o menos de 
-este agente y visible para él, puedes usar esta regla, siempre 
-que ninguno de los dos agentes amigos implicados estén en 
-la zona de control de algún agente enemigo. Si lo haces, ese 
-agente amigo no resulta incapacitado, le quedan 3 heridas 
-restantes y no puede resultar incapacitado durante el resto 
-de la acción. Después de esa acción, ese agente amigo puede 
-realizar inmediatamente una acción libre de Correr, pero debe 
-terminar ese movimiento en la zona de control de este agente. 
-Si esta regla se usó durante la activación del otro agente amigo, 
-esa activación termina. No puedes usar esta regla si este agente 
-resulta incapacitado , o si es una acción de Disparar y este 
-agente iba a ser el blanco primario o secundario.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The first time during each turning point that another friendly ELUCIDIAN STARSTRIDER operative would be incapacitated while within 3" of this operative and visible to it, you can use this rule, provided neither of the friendly operatives involved is within control range of any enemy operative. If you do, that friendly operative isn't incapacitated, has 3 wounds remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative's control range. If this rule was used during the other friendly operative's activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it's a Shoot action and this operative would be the primary or secondary target.</characteristic>
           </characteristics>
         </profile>
-        <profile name="SUERO CURATIVO (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="7cdc-8336-1c12-4c5c">
+        <profile name="HEALING SERUM (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="7cdc-8336-1c12-4c5c">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente RECORRESTRELLAS ELUCIDIANO
- amigo en la zona de control de este agente para que 
-recupere hasta 1D3+3 heridas perdidas. No puede ser un 
-agente en el que se haya utilizado la regla ¡Sanitario! durante 
-este punto de inflexión.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one friendly ELUCIDIAN STARSTRIDER operative within this operative's control range to regain up to D3+3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Yelmo normalizador" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="1028-9ebc-b017-92fa">
+        <profile name="Normaliser helm" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="1028-9ebc-b017-92fa">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Mientras un agente RECORRESTRE-
-LLAS ELUCIDIANO amigo esté a 6" o menos de este 
-agente, puedes ignorar cualquier cambio a sus atributos por 
-estar lesionado (incluyendo a los atributos de sus armas).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">While a friendly ELUCIDIAN STARSTRIDER operative is within 6" of this operative, you can ignore any changes to its stats from being injured (including its weapons' stats).</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Pistola láser" hidden="false" id="5911-cd2f-f325-347a">
+        <selectionEntry type="upgrade" import="true" name="Laspistol" hidden="false" id="5911-cd2f-f325-347a">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3f93-5f7b-d086-d12e-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3f93-5f7b-d086-d12e-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Pistola láser" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0060-6296-1d02-c522">
+            <profile name="⌖ Laspistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0060-6296-1d02-c522">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">2/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8"</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8"</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -485,18 +411,18 @@ estar lesionado (incluyendo a los atributos de sus armas).</characteristic>
             <infoLink name="Range x" id="804a-ded2-4f6b-9aa9" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Garra escalpelo" hidden="false" id="26a0-5f1f-d1d0-a2ce">
+        <selectionEntry type="upgrade" import="true" name="Scalpel claw" hidden="false" id="26a0-5f1f-d1d0-a2ce">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4e5d-5f48-2cdd-6cf3-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4e5d-5f48-2cdd-6cf3-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⚔ Garra escalpelo" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2baf-7c44-d758-4dd0">
+            <profile name="⚔ Scalpel claw" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2baf-7c44-d758-4dd0">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -518,16 +444,16 @@ estar lesionado (incluyendo a los atributos de sus armas).</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="CONTRAMAESTRE DEL VACÍO" hidden="false" id="69f4-7c32-5e6a-06b8">
+    <selectionEntry type="model" import="true" name="VOIDMASTER" hidden="false" id="69f4-7c32-5e6a-06b8">
       <categoryLinks>
-        <categoryLink name="Recorrestrellas Elucidianos" hidden="false" id="08bf-8aa7-8b3c-a731" targetId="23f9-fdff-a6b6-d643" primary="false" />
+        <categoryLink name="Elucidian Starstriders" hidden="false" id="08bf-8aa7-8b3c-a731" targetId="23f9-fdff-a6b6-d643" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="b0b7-05d2-48a9-9614" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
-        <categoryLink name="CONTRAMAESTRE DEL VACÍO" hidden="false" id="6d87-b1cf-767b-a3fb" targetId="e132-2cfb-7356-f4d8" primary="false" />
+        <categoryLink name="VOIDMASTER" hidden="false" id="6d87-b1cf-767b-a3fb" targetId="e132-2cfb-7356-f4d8" primary="false" />
         <categoryLink name="Operative" hidden="false" id="5e46-5714-e4a8-751e" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Navis" hidden="false" id="0372-fdb9-228a-1202" targetId="c106-38b0-102c-6f66" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="CONTRAMAESTRE DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ce93-ebab-b93c-0846">
+        <profile name="VOIDMASTER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ce93-ebab-b93c-0846">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -535,43 +461,36 @@ estar lesionado (incluyendo a los atributos de sus armas).</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Imponer disciplina" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d3c3-b875-4f36-b2f2">
+        <profile name="Enforce Discipline" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d3c3-b875-4f36-b2f2">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">APOYO. Mientras un agente ARMADA RECORRESTRELLAS ELUCIDIANO amigo distinto esté a 3" o menos de este 
-agente, las armas a distancia de ese agente amigo (salvo armas ACTIVO DE APOYO PRIVADO) tienen la regla de arma Equilibrada; si un arma 
-ya tiene esa regla de arma, tiene la regla de arma Incesante en lugar de Equilibrada.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">SUPPORT. While a different friendly ELUCIDIAN STARSTRIDER ARMADA operative is within 3" of this operative, that friendly operative's ranged weapons (except PRIVATE SUPPORT ASSET weapons) have the Balanced weapon rule; if a weapon already has that weapon rule, it has the Ceaseless weapon rule instead of Balanced.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Robusto" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ccc2-069e-d2a8-e9d1">
+        <profile name="Sturdy" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ccc2-069e-d2a8-e9d1">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por batalla, cuando un dado de ataque inflija Daño normal a este agente, puedes ignorar ese daño infligido.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that damage inflicted.</characteristic>
           </characteristics>
         </profile>
-        <profile name="FUEGO SIN CUARTEL (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="0dea-d076-3de2-2247">
+        <profile name="NO-QUARTER FIRE (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="0dea-d076-3de2-2247">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Realiza dos acciones libres de Disparar con este agente 
-(esto tiene prioridad sobre restricciones de acción). Debes 
-elegir su pistola láser reliquia para una acción y su escopeta 
-de artífice (corto alcance) para la otra (en cualquier orden).
- Este agente no puede realizar esta acción mientras tenga 
-una orden de Ocultarse, o durante una activación en la que 
-realizó la acción de Disparar (o viceversa).</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select its relic laspistol for one action and its artificer shotgun (short range) for the other (in any order).
+This operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Pistola láser reliquia" hidden="false" id="2af2-1990-ae92-f5be">
+        <selectionEntry type="upgrade" import="true" name="Relic laspistol" hidden="false" id="2af2-1990-ae92-f5be">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="847b-adf0-0caf-18ac-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="847b-adf0-0caf-18ac-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Pistola láser reliquia" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d7c3-9b1f-3b7b-9bd4">
+            <profile name="⌖ Relic laspistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d7c3-9b1f-3b7b-9bd4">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">2/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -580,21 +499,21 @@ realizó la acción de Disparar (o viceversa).</characteristic>
             <infoLink name="Lethal x+" id="5a80-aa6d-15ba-716a" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Escopeta de artífice" hidden="false" id="6cf8-8b45-24de-e244">
+        <selectionEntry type="upgrade" import="true" name="Artificer shotgun" hidden="false" id="6cf8-8b45-24de-e244">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5da7-6396-6be8-a2a1-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5da7-6396-6be8-a2a1-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Escopeta de artífice (corto alcance)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8854-c136-2ea8-fe34">
+            <profile name="⌖ Artificer shotgun (short range)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8854-c136-2ea8-fe34">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6"</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6"</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Escopeta de artífice (largo alcance)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2c28-a3a9-b548-05f2">
+            <profile name="⌖ Artificer shotgun (long range)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2c28-a3a9-b548-05f2">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">5+</characteristic>
@@ -609,7 +528,7 @@ realizó la acción de Disparar (o viceversa).</characteristic>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="60c5-a9b5-c440-8fd6" type="selectionEntry" targetId="075b-c148-62d2-6ca4" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="60c5-a9b5-c440-8fd6" type="selectionEntry" targetId="075b-c148-62d2-6ca4" />
       </entryLinks>
       <constraints>
         <constraint type="min" value="-1" field="selections" scope="force" shared="true" id="1700-a027-3fde-64c5-min" includeChildSelections="false" />
@@ -628,23 +547,23 @@ realizó la acción de Disparar (o viceversa).</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Tripulante con rifle láser" hidden="false" id="cb09-4cea-c925-881f">
+    <selectionEntry type="model" import="true" name="Lasgun Voidsman" hidden="false" id="cb09-4cea-c925-881f">
       <constraints>
         <constraint type="min" value="-1" field="selections" scope="force" shared="true" id="9534-5914-41a5-2f0e-min" includeChildSelections="false" />
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="9534-5914-41a5-2f0e-max" includeChildSelections="false" />
       </constraints>
       <infoLinks>
-        <infoLink name="Tripulación" id="507e-d216-baf7-d442" hidden="false" type="profile" targetId="42b3-586d-c976-f0e5" />
-        <infoLink name="INFANTE DEL VACÍO" id="1c2a-08ee-b5e6-b24d" hidden="false" type="profile" targetId="140c-9071-29f9-83f5" />
+        <infoLink name="Crew" id="507e-d216-baf7-d442" hidden="false" type="profile" targetId="42b3-586d-c976-f0e5" />
+        <infoLink name="VOIDSMAN" id="1c2a-08ee-b5e6-b24d" hidden="false" type="profile" targetId="140c-9071-29f9-83f5" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Rifle láser" hidden="false" id="bb2f-cf2d-7fb2-25de">
+        <selectionEntry type="upgrade" import="true" name="Lasgun" hidden="false" id="bb2f-cf2d-7fb2-25de">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1682-9420-00bf-1eea-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1682-9420-00bf-1eea-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Rifle láser" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="94a4-f0ce-c049-c545">
+            <profile name="⌖ Lasgun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="94a4-f0ce-c049-c545">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -656,14 +575,14 @@ realizó la acción de Disparar (o viceversa).</characteristic>
         </selectionEntry>
       </selectionEntries>
       <categoryLinks>
-        <categoryLink name="Recorrestrellas Elucidianos" hidden="false" id="f727-e684-905b-726a" targetId="23f9-fdff-a6b6-d643" primary="false" />
+        <categoryLink name="Elucidian Starstriders" hidden="false" id="f727-e684-905b-726a" targetId="23f9-fdff-a6b6-d643" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="17f4-3d27-d7da-d231" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Navis" hidden="false" id="e0fa-d0c5-86e7-896c" targetId="c106-38b0-102c-6f66" primary="false" />
-        <categoryLink name="INFANTE DEL VACÍO" hidden="false" id="af0a-4a25-e051-d447" targetId="d066-2618-224e-f380" primary="false" />
+        <categoryLink name="VOIDSMAN" hidden="false" id="af0a-4a25-e051-d447" targetId="d066-2618-224e-f380" primary="false" />
         <categoryLink name="Operative" hidden="false" id="6648-cd19-cba2-6204" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="7688-8ae4-b724-eae8" type="selectionEntry" targetId="075b-c148-62d2-6ca4" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="7688-8ae4-b724-eae8" type="selectionEntry" targetId="075b-c148-62d2-6ca4" />
       </entryLinks>
       <modifiers>
         <modifier type="set" value="3" field="9534-5914-41a5-2f0e-min">
@@ -678,36 +597,36 @@ realizó la acción de Disparar (o viceversa).</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Tripulante con cañón rotor" hidden="false" id="d915-bed6-1190-dafa">
+    <selectionEntry type="model" import="true" name="Rotor Cannon Voidsman" hidden="false" id="d915-bed6-1190-dafa">
       <constraints>
         <constraint type="min" value="-1" field="selections" scope="force" shared="true" id="7c1c-2278-3655-dfbc-min" includeChildSelections="false" />
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="7c1c-2278-3655-dfbc-max" includeChildSelections="false" />
       </constraints>
       <infoLinks>
-        <infoLink name="Tripulación" id="3a2c-19c7-ddee-8288" hidden="false" type="profile" targetId="42b3-586d-c976-f0e5" />
-        <infoLink name="INFANTE DEL VACÍO" id="28c7-fda3-861a-5f1b" hidden="false" type="profile" targetId="140c-9071-29f9-83f5" />
+        <infoLink name="Crew" id="3a2c-19c7-ddee-8288" hidden="false" type="profile" targetId="42b3-586d-c976-f0e5" />
+        <infoLink name="VOIDSMAN" id="28c7-fda3-861a-5f1b" hidden="false" type="profile" targetId="140c-9071-29f9-83f5" />
       </infoLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Cañón rotatorio" hidden="false" id="0f62-7e12-348b-701f">
+        <selectionEntry type="upgrade" import="true" name="Rotor cannon" hidden="false" id="0f62-7e12-348b-701f">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="05ad-858b-a5ab-eab5-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="05ad-858b-a5ab-eab5-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Cañón rotatorio (concentrado)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="aded-35c9-9df4-7fa9">
+            <profile name="⌖ Rotor cannon (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="aded-35c9-9df4-7fa9">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora, Pesada (solo Correr)</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending, Heavy (Dash only)</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Cañón rotatorio (barrido)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d681-e07c-6dcb-6fb5">
+            <profile name="⌖ Rotor cannon (sweeping)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d681-e07c-6dcb-6fb5">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora, Pesada (solo Correr), Ráfaga 1"</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending, Heavy (Dash only), Torrent 1"</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -719,14 +638,14 @@ realizó la acción de Disparar (o viceversa).</characteristic>
         </selectionEntry>
       </selectionEntries>
       <categoryLinks>
-        <categoryLink name="Recorrestrellas Elucidianos" hidden="false" id="d636-b4ce-16ac-2bcc" targetId="23f9-fdff-a6b6-d643" primary="false" />
+        <categoryLink name="Elucidian Starstriders" hidden="false" id="d636-b4ce-16ac-2bcc" targetId="23f9-fdff-a6b6-d643" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="67fe-43a0-30fc-91f2" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Navis" hidden="false" id="564f-7938-b4c3-9d25" targetId="c106-38b0-102c-6f66" primary="false" />
-        <categoryLink name="INFANTE DEL VACÍO" hidden="false" id="aa32-42db-f210-4ea7" targetId="d066-2618-224e-f380" primary="false" />
+        <categoryLink name="VOIDSMAN" hidden="false" id="aa32-42db-f210-4ea7" targetId="d066-2618-224e-f380" primary="false" />
         <categoryLink name="Operative" hidden="false" id="445f-f850-d4ee-eb55" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="e4e5-3b15-e758-ec1e" type="selectionEntry" targetId="075b-c148-62d2-6ca4" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="e4e5-3b15-e758-ec1e" type="selectionEntry" targetId="075b-c148-62d2-6ca4" />
       </entryLinks>
       <modifiers>
         <modifier type="set" value="1" field="7c1c-2278-3655-dfbc-min">
@@ -741,7 +660,7 @@ realizó la acción de Disparar (o viceversa).</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="PATENTE COMERCIAL" hidden="false" id="2952-cb0b-431d-c57e">
+    <selectionEntry type="upgrade" import="true" name="WARRANT OF TRADE" hidden="false" id="2952-cb0b-431d-c57e">
       <constraints>
         <constraint type="min" value="-1" field="selections" scope="force" shared="true" id="d934-590b-c200-aae2-min" includeChildSelections="false" />
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="d934-590b-c200-aae2-max" includeChildSelections="false" />
@@ -759,90 +678,61 @@ realizó la acción de Disparar (o viceversa).</characteristic>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="Consideración" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="4062-f70e-4fc4-d09b">
+        <profile name="Consideration" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="4062-f70e-4fc4-d09b">
           <characteristics>
-            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">En el paso de elegir agentes, tras revelar
-tus opciones de equipo.</characteristic>
-            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Selecciona una opción de equipo
-adicional. No puede ser una opción que ya hayas
-elegido.</characteristic>
+            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">In the Select Operatives step, after revealing your equipment options.</characteristic>
+            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Select one additional equipment option. It cannot be an option you have already selected.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Coordinar" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="b3c6-a6f6-2f48-2703">
+        <profile name="Coordinate" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="b3c6-a6f6-2f48-2703">
           <characteristics>
-            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">Al final del paso de elegir agentes.</characteristic>
-            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Obtienes 1 PM adicional.</characteristic>
+            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">At the end of the Select Operatives step.</characteristic>
+            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">You gain 1 additional CP.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Coaccionar" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="7382-96f0-1366-5335">
+        <profile name="Coerce" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="7382-96f0-1366-5335">
           <characteristics>
-            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">Al inicio del paso de elegir agentes.</characteristic>
-            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Tu oponente debe situar todos sus
-agentes antes de que tú sitúes ninguno. Además,
-elige una de las siguientes opciones:
-• Tu oponente debe situar todo su equipo antes
-que tú sitúes ninguno.
-• Puedes situar todo tu equipo antes que tu
-oponente sitúe ninguno.</characteristic>
+            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">At the start of the Select Operatives step.</characteristic>
+            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Your opponent must set up all of their operatives before you set up any. In addition, select one of the following options:
+• Your opponent must set up all of their equipment before you set up any.
+• You can set up all of your equipment before your opponent sets up any.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Explorar" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="2a72-dbe5-b855-ee2d">
+        <profile name="Explore" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="2a72-dbe5-b855-ee2d">
           <characteristics>
-            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">GAMBITO ESTRATÉGICO en el primer
-punto de inflexión.</characteristic>
-            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Realiza una acción libre de Reposicionarse
-con 1D3 agentes RECORRESTRELLAS
-ELUCIDIANO amigos que estén completamente
-en tu zona de descenso. Cada uno debe terminar
-dicha acción completamente a 4" o menos de tu
-zona de descenso.</characteristic>
+            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">STRATEGY PLOY in the first turning point.</characteristic>
+            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Perform a free Reposition action with D3 friendly ELUCIDIAN STARSTRIDER operatives that are wholly within your drop zone. Each must end that action wholly within 4" of your drop zone.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Sobornar" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="e2b8-156e-ab57-435d">
+        <profile name="Bribe" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="e2b8-156e-ab57-435d">
           <characteristics>
-            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">Si es tu turno de activar un agente.</characteristic>
-            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Puedes saltarte esa activación.
-Reclamar
-Cuándo: En la fase de iniciativa, tras desempatar
-para determinar la iniciativa.
-Efecto: Puedes repetir la tirada.</characteristic>
+            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">If it's your turn to activate an operative.</characteristic>
+            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">You can skip that activation.
+Reclaim
+When: In the Initiative phase, after rolling off to determine initiative.
+Effect: You can re-roll the roll-off.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Reclamar" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="77a0-489d-075c-3dbc">
+        <profile name="Reclaim" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="77a0-489d-075c-3dbc">
           <characteristics>
-            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">En la fase de estrategia, tras desempatar para determinar la iniciativa.</characteristic>
-            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Puedes repetir la tirada.</characteristic>
+            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">In the Strategy phase, after rolling off to determine initiative.</characteristic>
+            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">You can re-roll the roll-off.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Términos adaptables (solo Operaciones Aprobadas)" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="3c62-f245-8181-bc13">
+        <profile name="Adaptable Terms (Approved Ops only)" typeId="c849-8357-70b9-db06" typeName="Warrant of Trade" hidden="false" id="3c62-f245-8181-bc13">
           <characteristics>
-            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">Al final del segundo punto de inflexión.</characteristic>
-            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Elige una nueva operación táctica u
-operación primaria. Si seleccionas una nueva
-operación táctica, los puntos obtenidos por la
-anterior operación táctica se pierden.</characteristic>
+            <characteristic name="When" typeId="b5cb-0b13-9f94-2d6f">At the end of the second turning point.</characteristic>
+            <characteristic name="Effect" typeId="4548-c136-46c5-74b7">Select a new tac op or primary op. If you select a new tac op, the points scored for the previous tac op are lost.</characteristic>
           </characteristics>
         </profile>
-        <profile name="PATENTE COMERCIAL" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4dd1-5af1-2906-fd25">
+        <profile name="WARRANT OF TRADE" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4dd1-5af1-2906-fd25">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Las escrituras de un Comerciante Independiente le 
-otorgan un nivel de autoridad asombroso por todo el 
-Imperium. Con más flexibilidad que casi cualquier otro 
-agente del Imperium, negocian, intimidan y “toman 
-prestados” valiosos recursos para tener la ventaja en 
-cualquier situación.
-Hasta cuatro veces por partida puedes usar una 
-regla PATENTE COMERCIAL (ver abajo). Cada una 
-indica cuándo puede usarse, y no puedes usar la 
-misma regla PATENTE COMERCIAL más de una 
-vez por batalla.
-Consideración
-Cuándo: En el paso de elegir agentes, tras revelar 
-tus opciones de equipo.
-Efecto: Selecciona una opción de equipo 
-adicional. No puede ser una opción que ya hayas 
-elegido.
-CONTINÚA EN EL REVERSO</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">A Rogue Trader's writs grant them an astonishing level of authority throughout the Imperium. With more flexibility than almost any other agent of the Imperium, they negotiate, intimidate and "borrow" valuable resources to gain the advantage in any situation.
+Up to four times per game you can use a WARRANT OF TRADE rule (see below). Each specifies when it can be used, and you cannot use the same WARRANT OF TRADE rule more than once per battle.
+Consideration
+When: In the Select Operatives step, after revealing your equipment options.
+Effect: Select one additional equipment option. It cannot be an option you have already selected.
+CONTINUES ON OTHER SIDE</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -850,7 +740,7 @@ CONTINÚA EN EL REVERSO</characteristic>
         <categoryLink name="Reference" hidden="false" id="fa30-7b35-f8b1-049c" targetId="b318-a8d7-2d38-99a3" primary="true" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="ACTIVOS DE APOYO PRIVADOS" hidden="false" id="cfb4-63c7-6cc6-6547">
+    <selectionEntry type="upgrade" import="true" name="PRIVATE SUPPORT ASSETS" hidden="false" id="cfb4-63c7-6cc6-6547">
       <constraints>
         <constraint type="min" value="-1" field="selections" scope="force" shared="true" id="4b7a-28a6-c837-8ee9-min" includeChildSelections="false" />
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="4b7a-28a6-c837-8ee9-max" includeChildSelections="false" />
@@ -868,43 +758,29 @@ CONTINÚA EN EL REVERSO</characteristic>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="ACTIVOS DE APOYO PRIVADOS" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="78dc-386f-d629-776e">
+        <profile name="PRIVATE SUPPORT ASSETS" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="78dc-386f-d629-776e">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Los Recorrestrellas nunca se alejan demasiado de la Nueva Aurora. Desde lo alto, sus colosales baterías de artillería 
-naval bombardean al enemigo, aportando apoyo aéreo.
-Una vez por fase de tiroteo, cuando un agente AR-
-MADA RECORRESTRELLAS ELUCIDIANO o ELUCIA 
-VHANE RECORRESTRELLAS ELUCIDIANO amigo 
-realice una acción de Disparar, puedes elegir que 
-use una de las siguientes armas a distancia ACTIVO 
-DE APOYO PRIVADO. No puedes usar cada ACTIVO 
-DE APOYO PRIVADO más de una vez por batalla.
-Siempre que un agente RECORRESTRELLAS ELUCI-
-DIANO amigo use un ACTIVO DE APOYO PRIVADO, 
-determina las salvaciones por cobertura de forma 
-distinta. En su lugar, el blanco dispone de salvación 
-por cobertura si alguna parte de su peana está bajo 
-terreno Aventajado. Ten en cuenta que aunque esto 
-pueda afectar a la salvación por cobertura del blanco, debes elegir un blanco válido de forma normal. 
-Es decir, el disparo viene guiado por un agente en la 
-zona de aniquilación, pero cae desde arriba.
-CONTINÚA EN EL REVERSO</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The Starstriders never stray too far from the Novaurora. From on high, its colossal naval artillery batteries bombard the enemy, providing air support.
+Once per Firefight phase, when a friendly ELUCIDIAN STARSTRIDER VOIDSMAN or ELUCIDIAN STARSTRIDER ELUCIA VHANE operative performs a Shoot action, you can select for it to use one of the following PRIVATE SUPPORT ASSET ranged weapons. You cannot use each PRIVATE SUPPORT ASSET more than once per battle.
+Whenever a friendly ELUCIDIAN STARSTRIDER operative uses a PRIVATE SUPPORT ASSET, determine cover saves differently. Instead, the target has a cover save if any part of its base is underneath Vantage terrain. Note that although this can affect the target's cover save, you must select a valid target as normal.
+In other words, the shot is guided by an operative in the killzone, but falls from above.
+CONTINUES ON OTHER SIDE</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Bomba de racimo" hidden="false" id="64c1-0fca-552e-d444">
+        <selectionEntry type="upgrade" import="true" name="Cluster bomb" hidden="false" id="64c1-0fca-552e-d444">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="472d-0bfe-eca5-771d-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="472d-0bfe-eca5-771d-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Bomba de racimo" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8092-d6da-4010-35db">
+            <profile name="⌖ Cluster bomb" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8092-d6da-4010-35db">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">2/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 3", Pesada (solo Reposicionarse), Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 3", Heavy (Reposition only), Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -914,18 +790,18 @@ CONTINÚA EN EL REVERSO</characteristic>
             <infoLink name="Blast x" id="44e5-952a-babf-9d65" hidden="false" type="rule" targetId="0d74-0977-b481-bd13" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Macrocañón" hidden="false" id="607d-758a-8041-7875">
+        <selectionEntry type="upgrade" import="true" name="Macrocannon" hidden="false" id="607d-758a-8041-7875">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cd34-34eb-2869-4e34-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cd34-34eb-2869-4e34-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Macrocañón" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a3a3-8eee-034e-654c">
+            <profile name="⌖ Macrocannon" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a3a3-8eee-034e-654c">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Críticos de penetración 1, Pesada (solo Reposicionarse), Ráfaga 2", Saturación, Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing Crits 1, Heavy (Reposition only), Torrent 2", Saturate, Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -937,18 +813,18 @@ CONTINÚA EN EL REVERSO</characteristic>
             <infoLink name="Torrent x" id="bec5-f3da-4448-d067" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Batería de plasma" hidden="false" id="5803-bb45-f420-7d38">
+        <selectionEntry type="upgrade" import="true" name="Plasma battery" hidden="false" id="5803-bb45-f420-7d38">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="dea1-a9d5-3c47-346b-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="dea1-a9d5-3c47-346b-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Batería de plasma" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7fc1-8840-f9a1-8c57">
+            <profile name="⌖ Plasma battery" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7fc1-8840-f9a1-8c57">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/6</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+, Penetración 1, Pesada (solo Reposicionarse), Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+, Piercing 1, Heavy (Reposition only), Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -959,18 +835,18 @@ CONTINÚA EN EL REVERSO</characteristic>
             <infoLink name="Piercing x" id="4fe9-c263-51ad-341f" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Rayo arqueotecnológico" hidden="false" id="e944-b1fe-0848-1b28">
+        <selectionEntry type="upgrade" import="true" name="Archeotech beam" hidden="false" id="e944-b1fe-0848-1b28">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5f75-6aa2-db65-e0b5-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5f75-6aa2-db65-e0b5-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Rayo arqueotecnológico" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="924b-50f2-9213-7e7b">
+            <profile name="⌖ Archeotech beam" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="924b-50f2-9213-7e7b">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">6/7</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 2, Pesada (solo Reposicionarse), Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 2, Heavy (Reposition only), Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -980,18 +856,18 @@ CONTINÚA EN EL REVERSO</characteristic>
             <infoLink name="Piercing x" id="8ac3-abb4-1da4-85c4" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Obús guiado" hidden="false" id="5f87-db38-74f8-5694">
+        <selectionEntry type="upgrade" import="true" name="Guided shell" hidden="false" id="5f87-db38-74f8-5694">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f001-169d-ed71-8536-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f001-169d-ed71-8536-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Obús guiado" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="91d1-7931-885f-a689">
+            <profile name="⌖ Guided shell" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="91d1-7931-885f-a689">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 2", Pesada (solo Reposicionarse), Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 2", Heavy (Reposition only), Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1008,24 +884,24 @@ CONTINÚA EN EL REVERSO</characteristic>
     </selectionEntry>
   </selectionEntries>
   <categoryEntries>
-    <categoryEntry name="Recorrestrellas Elucidianos" id="23f9-fdff-a6b6-d643" hidden="false" />
+    <categoryEntry name="Elucidian Starstriders" id="23f9-fdff-a6b6-d643" hidden="false" />
     <categoryEntry name="ELUCIA VHANE" id="0bb8-9dfc-2495-fe68" hidden="false" />
-    <categoryEntry name="CÁNIDO" id="c480-668e-041b-36f4" hidden="false" />
-    <categoryEntry name="EJECUTORA DEL CULTO DE LA MUERTE" id="cde0-4dbb-fad3-93b1" hidden="false" />
-    <categoryEntry name="LECTRO-MAESTRE" id="d7f2-6cb5-024f-3c32" hidden="false" />
-    <categoryEntry name="ADEPTO REJUVENAT" id="d3e4-4914-882d-9eed" hidden="false" />
-    <categoryEntry name="CONTRAMAESTRE DEL VACÍO" id="e132-2cfb-7356-f4d8" hidden="false" />
+    <categoryEntry name="CANID" id="c480-668e-041b-36f4" hidden="false" />
+    <categoryEntry name="DEATH CULT EXECUTIONER" id="cde0-4dbb-fad3-93b1" hidden="false" />
+    <categoryEntry name="LECTRO-MAESTER" id="d7f2-6cb5-024f-3c32" hidden="false" />
+    <categoryEntry name="REJUVENAT ADEPT" id="d3e4-4914-882d-9eed" hidden="false" />
+    <categoryEntry name="VOIDMASTER" id="e132-2cfb-7356-f4d8" hidden="false" />
     <categoryEntry name="Navis" id="c106-38b0-102c-6f66" hidden="false" />
-    <categoryEntry name="INFANTE DEL VACÍO" id="d066-2618-224e-f380" hidden="false" />
+    <categoryEntry name="VOIDSMAN" id="d066-2618-224e-f380" hidden="false" />
   </categoryEntries>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Culata" hidden="false" id="075b-c148-62d2-6ca4">
+    <selectionEntry type="upgrade" import="true" name="Gun butt" hidden="false" id="075b-c148-62d2-6ca4">
       <constraints>
         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="345d-b53b-094a-7045-min" includeChildSelections="false" />
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="345d-b53b-094a-7045-max" includeChildSelections="false" />
       </constraints>
       <profiles>
-        <profile name="⚔ Culata" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2a90-a72a-cacf-ec83">
+        <profile name="⚔ Gun butt" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2a90-a72a-cacf-ec83">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -1037,15 +913,12 @@ CONTINÚA EN EL REVERSO</characteristic>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedProfiles>
-    <profile name="Tripulación" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="42b3-586d-c976-f0e5">
+    <profile name="Crew" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="42b3-586d-c976-f0e5">
       <characteristics>
-        <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por punto de inflexión, cuando fueras a reaccionar, si no has usado un ACTIVO DE APOYO PRIVADO 
-durante este punto de inflexión, puedes usar esta regla. Si lo haces, puedes reaccionar con un agente INFANTE DEL VACÍO 
-RECORRESTRELLAS ELUCIDIANO amigo que tenga una orden de ocultarse, pero durante esa reacción solo puedes realizar 
-acciones de Disparar, y debes usar un ACTIVO DE APOYO PRIVADO para ello.</characteristic>
+        <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, when you would counteract, if you haven't used a PRIVATE SUPPORT ASSET during this turning point, you can use this rule. If you do, you can counteract with a friendly ELUCIDIAN STARSTRIDER VOIDSMAN operative that has a Conceal order, but during that counteraction you can only perform Shoot actions, and you must use a PRIVATE SUPPORT ASSET to do so.</characteristic>
       </characteristics>
     </profile>
-    <profile name="INFANTE DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="140c-9071-29f9-83f5">
+    <profile name="VOIDSMAN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="140c-9071-29f9-83f5">
       <characteristics>
         <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
         <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -1057,101 +930,68 @@ acciones de Disparar, y debes usar un ACTIVO DE APOYO PRIVADO para ello.</charac
   <entryLinks>
     <entryLink import="true" name="Equipment Reference" hidden="false" id="4517-e167-dcd2-b509" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Equipo de facción" id="4f25-1d0c-bcb3-c049" hidden="false">
+        <selectionEntryGroup name="Faction Equipment" id="4f25-1d0c-bcb3-c049" hidden="false">
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="MONO BLINDADO" hidden="false" id="bd9c-997c-c7e4-ed59">
+            <selectionEntry type="upgrade" import="true" name="ARMOURED FATIGUES" hidden="false" id="bd9c-997c-c7e4-ed59">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c162-4647-3a9f-9ec9" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="MONO BLINDADO" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="dbbc-dfed-976c-3b2e">
+                <profile name="ARMOURED FATIGUES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="dbbc-dfed-976c-3b2e">
                   <characteristics>
-                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RECORRESTRELLAS ELUCIDIANO
-EQUIPO DE FACCIÓN
-MONO BLINDADO
-Algunas fatigas navales tienen blindaje ablativo y
-refuerzos de acero entretejidos para aportar una capa
-de protección adicional.
-Siempre que un agente dispare contra un agente
-RECORRESTRELLAS ELUCIDIANO amigo
-que tenga un atributo Salvación de 5+ (salvo
-CÁNIDO), puedes guardar uno de tus dados de
-defensa con un resultado de 4 como un éxito
-normal.</characteristic>
+                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">ELUCIDIAN STARSTRIDER
+FACTION EQUIPMENT
+ARMOURED FATIGUES
+Some naval fatigues have ablative armour and steel reinforcements woven in to provide an additional layer of protection.
+Whenever an operative is shooting a friendly ELUCIDIAN STARSTRIDER operative that has a Save stat of 5+ (excluding CANID), you can retain one of your defence dice results of 4 as a normal success.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="BATERÍAS POTENCIADAS" hidden="false" id="47e9-603a-d6b6-7d9c">
+            <selectionEntry type="upgrade" import="true" name="EMPOWERED BATTERIES" hidden="false" id="47e9-603a-d6b6-7d9c">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cea9-5c10-1420-9644" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="BATERÍAS POTENCIADAS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="35b3-8357-c8f4-2c66">
+                <profile name="EMPOWERED BATTERIES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="35b3-8357-c8f4-2c66">
                   <characteristics>
-                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RECORRESTRELLAS ELUCIDIANO
-EQUIPO DE FACCIÓN
-BATERÍAS POTENCIADAS
-Modificaciones peligrosas pero letales a sus pistolas y
-rifles láser proporcionan a los Recorrestrellas potencia
-asesina adicional, aún a riesgo de resultar heridos.
-Hasta dos veces por punto de inflexión, cuando
-un agente RECORRESTRELLAS ELUCIDIANO
-amigo realiza una acción de Disparar y
-seleccionas una pistola láser, pistola láser reliquia
-o rifle láser, puedes usar esta regla. Si lo haces,
-hasta el final del punto de inflexión, suma 1 a
-ambos atributos daño de esa arma y tiene las
-reglas de armas Sobrecalentamiento y Críticos de
-penetración 1.</characteristic>
+                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">ELUCIDIAN STARSTRIDER
+FACTION EQUIPMENT
+EMPOWERED BATTERIES
+Dangerous but deadly modifications to their laspistols and lasguns give the Starstriders additional killing power, even at the risk of being wounded.
+Up to twice per turning point, when a friendly ELUCIDIAN STARSTRIDER operative performs a Shoot action and you select a laspistol, relic laspistol or lasgun, you can use this rule. If you do, until the end of the turning point, add 1 to both Dmg stats of that weapon and it has the Hot and Piercing Crits 1 weapon rules.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="ENLACE DE COORDENADAS MEJORADO" hidden="false" id="fed6-100a-3427-1342">
+            <selectionEntry type="upgrade" import="true" name="ENHANCED COORDINATE LINK" hidden="false" id="fed6-100a-3427-1342">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="416e-e8fc-f1c4-e198" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="ENLACE DE COORDENADAS MEJORADO" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="27ff-7abe-a65e-0e74">
+                <profile name="ENHANCED COORDINATE LINK" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="27ff-7abe-a65e-0e74">
                   <characteristics>
-                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RECORRESTRELLAS ELUCIDIANO
-EQUIPO DE FACCIÓN
-ENLACE DE COORDENADAS
-MEJORADO
-La triangulación de coordenadas que realizan los
-agentes de la Armada Imperial permite a las baterías
-artilleras de la Nueva Aurora una mayor precisión.
-Siempre que un agente RECORRESTRELLAS
-ELUCIDIANO amigo realiza una acción de
-Disparar con un ACTIVO DE APOYO PRIVADO,
-si el blanco está a 6" o menos de un agente
-ARMADA RECORRESTRELLAS ELUCIDIANO , el
-blanco no puede estar ofuscado y el arma tiene la
-regla de armas Saturación.</characteristic>
+                    <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">ELUCIDIAN STARSTRIDER
+FACTION EQUIPMENT
+ENHANCED COORDINATE LINK
+The coordinate triangulation performed by Imperial Navy operatives allows the Novaurora's artillery batteries greater accuracy.
+Whenever a friendly ELUCIDIAN STARSTRIDER operative performs a Shoot action with a PRIVATE SUPPORT ASSET, if the target is within 6" of an ELUCIDIAN STARSTRIDER ARMADA operative, the target cannot be obscured and the weapon has the Saturate weapon rule.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="ARTILLERÍA RAUDA" hidden="false" id="87e7-c6a1-1c48-2907">
+            <selectionEntry type="upgrade" import="true" name="SWIFT ARTILLERY" hidden="false" id="87e7-c6a1-1c48-2907">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5b8a-787f-4051-b035" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="ARTILLERÍA RAUDA" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ae09-ec0b-59bc-a9a3">
+                <profile name="SWIFT ARTILLERY" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ae09-ec0b-59bc-a9a3">
                   <characteristics>
-                    <characteristic name="Ability" typeId="3467-0678-083e-eb50">RECORRESTRELLAS ELUCIDIANO
-EQUIPO DE FACCIÓN
-ARTILLERÍA RAUDA
-Las colosales baterías de la Nueva Aurora son de
-recarga lenta. Solo las dotaciones artilleras veteranas
-poseen la pericia y coordinación para disparar una
-andanada rápida.
-Una vez por batalla, al elegir un ACTIVO DE
-APOYO PRIVADO, puedes elegir uno que ya
-haya sido usado durante la batalla. Esto tiene
-preferencia sobre las reglas normales de
-ACTIVOS DE APOYO PRIVADOS.</characteristic>
+                    <characteristic name="Ability" typeId="3467-0678-083e-eb50">ELUCIDIAN STARSTRIDER
+FACTION EQUIPMENT
+SWIFT ARTILLERY
+The Novaurora's colossal batteries are slow to reload. Only veteran gun crews possess the expertise and coordination to fire a rapid salvo.
+Once per battle, when selecting a PRIVATE SUPPORT ASSET, you can select one that has already been used during the battle. This takes precedence over the normal PRIVATE SUPPORT ASSETS rules.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>

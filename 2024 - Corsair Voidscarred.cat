@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="0af9-5310-bfda-445d" name="Corsarios del Vacío" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="7" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="0af9-5310-bfda-445d" name="Corsair Voidscarred" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="8" battleScribeVersion="2.03" type="catalogue">
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Rifle shuriken" hidden="false" id="0466-56a8-b1bf-4a93">
+    <selectionEntry type="upgrade" import="true" name="Shuriken rifle" hidden="false" id="0466-56a8-b1bf-4a93">
       <profiles>
-        <profile name="⌖ Rifle shuriken" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0dc2-eee7-b777-ed61">
+        <profile name="⌖ Shuriken rifle" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0dc2-eee7-b777-ed61">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -16,14 +16,14 @@
         <infoLink name="Rending" id="2716-3820-2f64-c866" hidden="false" type="rule" targetId="b903-6f79-129d-4ec9" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Pistola shuriken" hidden="false" id="ead4-5b1a-0172-0716">
+    <selectionEntry type="upgrade" import="true" name="Shuriken pistol" hidden="false" id="ead4-5b1a-0172-0716">
       <profiles>
-        <profile name="⌖ Pistola shuriken" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="48fa-7c89-5e90-b818">
+        <profile name="⌖ Shuriken pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="48fa-7c89-5e90-b818">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Desgarradora</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Rending</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -32,9 +32,9 @@
         <infoLink name="Range x" id="6533-816b-8592-b6c6" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Puños" hidden="false" id="7d9e-4ac8-f41f-18e8">
+    <selectionEntry type="upgrade" import="true" name="Fists" hidden="false" id="7d9e-4ac8-f41f-18e8">
       <profiles>
-        <profile name="⚔ Puños" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="79ba-4e88-13b2-b74f">
+        <profile name="⚔ Fists" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="79ba-4e88-13b2-b74f">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -44,14 +44,14 @@
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Arma de energía" hidden="false" id="33b2-6718-e111-0838">
+    <selectionEntry type="upgrade" import="true" name="Power weapon" hidden="false" id="33b2-6718-e111-0838">
       <profiles>
-        <profile name="⚔ Arma de energía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="af18-0d3b-a7c1-2a2d">
+        <profile name="⚔ Power weapon" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="af18-0d3b-a7c1-2a2d">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -62,60 +62,48 @@
   </sharedSelectionEntries>
   <rules>
     <rule name="RIFLES" id="341d-b298-f114-bb93" hidden="false">
-      <description>Aunque no todos los parias Aeldari han recorrido la 
-Senda del Guerrero, todos son hábiles en el uso de rifles.
-Siempre que un agente CORSARIO DEL VACÍO 
-amigo dispara con un rifle shuriken o un rifle de 
-explorador durante una activación en la que no 
-haya realizado una acción de Cargar, Retroceder 
-o Reposicionarse, esa arma tiene la regla de 
-arma Certera 1. Ten en cuenta que el agente no 
-se ve impedido de realizar esas acciones después 
-de disparar.</description>
+      <description>Although not all Aeldari outcasts have walked the Path of the Warrior, all are skilled in the use of rifles.
+Whenever a friendly CORSAIR VOIDSCARRED operative is shooting with a shuriken rifle or ranger long rifle during an activation in which it hasn't performed the Charge, Fall Back or Reposition action, that weapon has the Accurate 1 weapon rule. Note that the operative isn't prevented from performing those actions after shooting.</description>
     </rule>
-    <rule name="INCURSORES AELDARI" id="3e5c-0a8b-4a95-adab" hidden="false">
-      <description>Los Aeldari son ágiles, gráciles y veloces, y los Corsarios 
-del Vacío aprovechan esas cualidades para maniobrar 
-alrededor de sus enemigos.
-Cada agente CORSARIO DEL VACÍO amigo 
-puede realizar una acción libre de Correr durante 
-su activación.</description>
+    <rule name="AELDARI RAIDERS" id="3e5c-0a8b-4a95-adab" hidden="false">
+      <description>The Aeldari are agile, graceful and swift, and the Corsair Voidscarred exploit those qualities to manoeuvre around their enemies.
+Each friendly CORSAIR VOIDSCARRED operative can perform a free Dash action during its activation.</description>
     </rule>
   </rules>
   <infoLinks>
     <infoLink name="Accurate x" id="44a1-4c05-2e69-92d6" hidden="false" type="rule" targetId="ba48-6452-4bf6-e9fa" />
   </infoLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="FERARCA DEL VACÍO" hidden="false" id="505f-3347-a93a-47d0">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED FELARCH" hidden="false" id="505f-3347-a93a-47d0">
       <categoryLinks>
         <categoryLink name="Leader" hidden="false" id="c7e7-3203-c8ab-e04e" targetId="d999-8cad-8145-4efe" primary="true" />
         <categoryLink name="Aeldari" hidden="false" id="6c45-042b-75b4-afa8" targetId="25a4-f061-4504-4920" primary="false" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="6a28-9328-d9f7-7ccf" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="6a28-9328-d9f7-7ccf" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="25fb-8597-3a3e-90a4" targetId="f746-ec27-f561-57a5" primary="false" />
-        <categoryLink name="FERARCA DEL VACÍO" hidden="false" id="047c-a869-26ca-1547" targetId="ca7f-a5ed-b5e4-2d90" primary="false" />
+        <categoryLink name="VOIDSCARRED FELARCH" hidden="false" id="047c-a869-26ca-1547" targetId="ca7f-a5ed-b5e4-2d90" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armas" id="f6c4-c9d8-e96f-5c43" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Weapons" id="f6c4-c9d8-e96f-5c43" hidden="false" defaultSelectionEntryId="none">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b5c1-0eee-09d6-3abd-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b5c1-0eee-09d6-3abd-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Rifle shuriken; Pistola shuriken; Arma de energía" hidden="false" id="60e5-13f6-e584-dc5f">
+            <selectionEntry type="upgrade" import="true" name="Shuriken rifle; Shuriken pistol; Power weapon" hidden="false" id="60e5-13f6-e584-dc5f">
               <entryLinks>
-                <entryLink import="true" name="Rifle shuriken" hidden="false" id="d199-adac-04af-b2c3" type="selectionEntry" targetId="0466-56a8-b1bf-4a93">
+                <entryLink import="true" name="Shuriken rifle" hidden="false" id="d199-adac-04af-b2c3" type="selectionEntry" targetId="0466-56a8-b1bf-4a93">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a9d9-8d4d-a5b0-069a-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a9d9-8d4d-a5b0-069a-max" />
                   </constraints>
                 </entryLink>
-                <entryLink import="true" name="Pistola shuriken" hidden="false" id="7950-1e59-0a21-e2d3" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+                <entryLink import="true" name="Shuriken pistol" hidden="false" id="7950-1e59-0a21-e2d3" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7917-02e5-d2ff-aff4-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7917-02e5-d2ff-aff4-max" />
                   </constraints>
                 </entryLink>
-                <entryLink import="true" name="Arma de energía" hidden="false" id="ea89-7a88-c443-c98c" type="selectionEntry" targetId="33b2-6718-e111-0838">
+                <entryLink import="true" name="Power weapon" hidden="false" id="ea89-7a88-c443-c98c" type="selectionEntry" targetId="33b2-6718-e111-0838">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e846-0d0d-59c7-5a5b-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e846-0d0d-59c7-5a5b-max" />
@@ -123,9 +111,9 @@ su activación.</description>
                 </entryLink>
               </entryLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Neurodisruptor; Arma de energía" hidden="false" id="a07f-3f60-ac03-0e3d">
+            <selectionEntry type="upgrade" import="true" name="Neuro disruptor; Power weapon" hidden="false" id="a07f-3f60-ac03-0e3d">
               <entryLinks>
-                <entryLink import="true" name="Arma de energía" hidden="false" id="c5b4-f38a-1060-e2ae" type="selectionEntry" targetId="33b2-6718-e111-0838">
+                <entryLink import="true" name="Power weapon" hidden="false" id="c5b4-f38a-1060-e2ae" type="selectionEntry" targetId="33b2-6718-e111-0838">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b23b-0232-c281-4b7e-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b23b-0232-c281-4b7e-max" />
@@ -133,18 +121,18 @@ su activación.</description>
                 </entryLink>
               </entryLinks>
               <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Neurodisruptor" hidden="false" id="e230-982c-158c-59be">
+                <selectionEntry type="upgrade" import="true" name="Neuro disruptor" hidden="false" id="e230-982c-158c-59be">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3ea8-ae2f-6c2f-0115-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3ea8-ae2f-6c2f-0115-max" />
                   </constraints>
                   <profiles>
-                    <profile name="⌖ Neurodisruptor" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3707-47d9-6e89-434a">
+                    <profile name="⌖ Neuro disruptor" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3707-47d9-6e89-434a">
                       <characteristics>
                         <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                         <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                         <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Aturdidora, Penetración 1</characteristic>
+                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Stun, Piercing 1</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -160,7 +148,7 @@ su activación.</description>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <profiles>
-        <profile name="FERARCA DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="c2d7-5bbc-b630-8bac">
+        <profile name="VOIDSCARRED FELARCH" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="c2d7-5bbc-b630-8bac">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -168,39 +156,34 @@ su activación.</description>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">9</characteristic>
           </characteristics>
         </profile>
-        <profile name="Incursor veterano" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b030-efc7-84ac-2d22">
+        <profile name="Veteran Raider" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b030-efc7-84ac-2d22">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente puede realizar una acción de 1PA como acción libre durante su activación gracias a la regla Incursores 
-Aeldari (en lugar de solo la acción de Correr).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can perform a 1AP action as a free action during its activation thanks to the Aeldari Raiders rule (instead of only the Dash action).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Un paso por delante" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="7d41-0dda-da22-6609">
+        <profile name="One Step Ahead" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="7d41-0dda-da22-6609">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por batalla, después de que un agente enemigo realice una acción, si este agente está apostado puedes 
-usar esta regla. Si lo haces, tira 1D6: Si el resultado es mayor que el atributo LPA del agente enemigo, puedes interrumpir y realizar 
-inmediatamente una acción libre de Disparar o de Combatir con este agente, pero no puedes tomar a otros agentes enemigos como 
-blancos ni combatir contra ellos durante dicha acción (aunque se seguirán pudiendo elegir como blancos secundarios de la regla de 
-arma Área). Tras realizar la acción, resta 1 al atributo LPA de este agente hasta el final de su siguiente activación.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per battle, after an enemy operative performs an action, if this operative is ready you can use this rule. If you do, roll one D6: if the result is higher than the enemy operative's APL stat, you can interrupt and immediately perform a free Shoot or Fight action with this operative, but you cannot target or fight against other enemy operatives during that action (although they can still be selected as secondary targets of the Blast weapon rule). After performing the action, subtract 1 from this operative's APL stat until the end of its next activation.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="REPARTEDESTINOS DEL VACÍO" hidden="false" id="2059-b98e-2ab2-90e1">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED FATE DEALER" hidden="false" id="2059-b98e-2ab2-90e1">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="b3e4-f450-9c81-6785" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="cbc4-49e7-d03e-7874" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="cbc4-49e7-d03e-7874" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Aeldari" hidden="false" id="5824-cb91-febb-a4aa" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="9f34-a30d-9aa8-1968" targetId="f746-ec27-f561-57a5" primary="false" />
-        <categoryLink name="REPARTEDESTINOS DEL VACÍO" hidden="false" id="27fb-1491-4a08-171f" targetId="4aec-afb9-ea5f-4e31" primary="false" />
+        <categoryLink name="VOIDSCARRED FATE DEALER" hidden="false" id="27fb-1491-4a08-171f" targetId="4aec-afb9-ea5f-4e31" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Puños" hidden="false" id="cf05-43b6-b778-3c31" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
+        <entryLink import="true" name="Fists" hidden="false" id="cf05-43b6-b778-3c31" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1fec-0d1c-d45a-2ea9-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1fec-0d1c-d45a-2ea9-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Pistola shuriken" hidden="false" id="60ff-9dfd-01a3-4f8b" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+        <entryLink import="true" name="Shuriken pistol" hidden="false" id="60ff-9dfd-01a3-4f8b" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bbe4-22fd-2e7b-d996-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bbe4-22fd-2e7b-d996-max" />
@@ -208,13 +191,13 @@ arma Área). Tras realizar la acción, resta 1 al atributo LPA de este agente ha
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Rifle de explorador" hidden="false" id="b892-7387-1c1c-30a3">
+        <selectionEntry type="upgrade" import="true" name="Ranger long rifle" hidden="false" id="b892-7387-1c1c-30a3">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a907-5806-8a76-5a6e-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a907-5806-8a76-5a6e-max" />
           </constraints>
           <profiles>
-            <profile name="⌖ Rifle de explorador (móvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="bea7-0cfc-6125-06ea">
+            <profile name="⌖ Ranger long rifle (mobile)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="bea7-0cfc-6125-06ea">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -222,12 +205,12 @@ arma Área). Tras realizar la acción, resta 1 al atributo LPA de este agente ha
                 <characteristic name="WR" typeId="05b8-00a1-69af-14b6">-</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Rifle de explorador (inmóvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="04a4-cefe-fb51-7fc5">
+            <profile name="⌖ Ranger long rifle (stationary)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="04a4-cefe-fb51-7fc5">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 3, Pesada, Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 3, Heavy, Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -239,7 +222,7 @@ arma Área). Tras realizar la acción, resta 1 al atributo LPA de este agente ha
         </selectionEntry>
       </selectionEntries>
       <profiles>
-        <profile name="REPARTEDESTINOS DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="67fc-c624-4c3a-84c5">
+        <profile name="VOIDSCARRED FATE DEALER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="67fc-c624-4c3a-84c5">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -247,42 +230,38 @@ arma Área). Tras realizar la acción, resta 1 al atributo LPA de este agente ha
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Capa de camuflaje" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="55ef-82cb-d452-c24d">
+        <profile name="Camo cloak" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="55ef-82cb-d452-c24d">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando un agente dispara contra este agente:
-• Ignora la regla de arma Saturación.
-• Si puedes guardar alguna salvación por cobertura, puedes 
-guardar una salvación por cobertura adicional, o en su lugar 
-puedes guardar una salvación por cobertura como éxito 
-crítico. Esto no se acumula con las salvaciones por cobertura 
-mejoradas debido a terreno Aventajado.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an operative is shooting this operative:
+• Ignore the Saturate weapon rule.
+• If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn't cumulative with improved cover saves from Vantage terrain.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="TIRADOR DEL VACÍO" hidden="false" id="d3b8-082b-6075-830e">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED GUNNER" hidden="false" id="d3b8-082b-6075-830e">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="ae89-be9e-2381-a94a" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="d1e7-ac64-6898-eb81" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="d1e7-ac64-6898-eb81" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Aeldari" hidden="false" id="069c-1676-624c-7eb0" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="957f-a578-15e2-6fcd" targetId="f746-ec27-f561-57a5" primary="false" />
         <categoryLink name="Gunner" hidden="false" id="8b76-59b7-0d60-51ca" targetId="3033-7558-d28f-53cf" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma" id="b256-eab3-b1bb-ad69" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Weapon" id="b256-eab3-b1bb-ad69" hidden="false" defaultSelectionEntryId="none">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fbfb-76da-f100-243c-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fbfb-76da-f100-243c-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Bláster" hidden="false" id="fd7c-ab82-e779-8998">
+            <selectionEntry type="upgrade" import="true" name="Blaster" hidden="false" id="fd7c-ab82-e779-8998">
               <profiles>
-                <profile name="⌖ Bláster" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="9d83-4b82-d65f-5df9">
+                <profile name="⌖ Blaster" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="9d83-4b82-d65f-5df9">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 2</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 2</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -305,14 +284,14 @@ mejoradas debido a terreno Aventajado.</characteristic>
                 </modifier>
               </modifiers>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Desgarrador" hidden="false" id="8a39-4e75-868f-8f8f">
+            <selectionEntry type="upgrade" import="true" name="Shredder" hidden="false" id="8a39-4e75-868f-8f8f">
               <profiles>
-                <profile name="⌖ Desgarrador" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6240-1f02-98d5-c8a1">
+                <profile name="⌖ Shredder" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6240-1f02-98d5-c8a1">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora, Ráfaga 2"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending, Torrent 2"</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -325,13 +304,13 @@ mejoradas debido a terreno Aventajado.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink import="true" name="Pistola shuriken" hidden="false" id="09ac-dfd5-c120-bb59" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+        <entryLink import="true" name="Shuriken pistol" hidden="false" id="09ac-dfd5-c120-bb59" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2869-1693-6ec3-12ee-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2869-1693-6ec3-12ee-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Puños" hidden="false" id="2cbe-fc6d-ba44-4ce8" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
+        <entryLink import="true" name="Fists" hidden="false" id="2cbe-fc6d-ba44-4ce8" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="aa43-5528-b74d-8f27-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa43-5528-b74d-8f27-max" />
@@ -339,7 +318,7 @@ mejoradas debido a terreno Aventajado.</characteristic>
         </entryLink>
       </entryLinks>
       <profiles>
-        <profile name="TIRADOR DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ed7d-4044-cc02-db33">
+        <profile name="VOIDSCARRED GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ed7d-4044-cc02-db33">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -349,22 +328,22 @@ mejoradas debido a terreno Aventajado.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="TIRADOR PESADO DEL VACÍO" hidden="false" id="4e2f-2b72-d40a-205b">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED HEAVY GUNNER" hidden="false" id="4e2f-2b72-d40a-205b">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="d7c3-e62b-13e2-b3d7" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="7ca1-b9d4-bc5f-0511" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="7ca1-b9d4-bc5f-0511" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Aeldari" hidden="false" id="c6d9-b289-9c19-5b8e" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="62b9-e4c4-4fea-8a98" targetId="f746-ec27-f561-57a5" primary="false" />
         <categoryLink name="Heavy Gunner" hidden="false" id="cf5b-2b47-dcff-ebc1" targetId="73b9-55cd-a334-d65c" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Puños" hidden="false" id="4f6c-ac1f-32ab-ca4f" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
+        <entryLink import="true" name="Fists" hidden="false" id="4f6c-ac1f-32ab-ca4f" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2eb6-804a-6688-fcde-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2eb6-804a-6688-fcde-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Pistola shuriken" hidden="false" id="264c-a6b9-da18-2111" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+        <entryLink import="true" name="Shuriken pistol" hidden="false" id="264c-a6b9-da18-2111" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fc33-c706-29c5-0292-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fc33-c706-29c5-0292-max" />
@@ -372,28 +351,28 @@ mejoradas debido a terreno Aventajado.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma" id="944b-10da-7b1d-6c26" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Weapon" id="944b-10da-7b1d-6c26" hidden="false" defaultSelectionEntryId="none">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d9b5-24e7-d576-37f5-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d9b5-24e7-d576-37f5-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Cañón shuriken" hidden="false" id="d00e-c4ae-56d9-1fc0">
+            <selectionEntry type="upgrade" import="true" name="Shuriken cannon" hidden="false" id="d00e-c4ae-56d9-1fc0">
               <profiles>
-                <profile name="⌖ Cañón shuriken (concentrado)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="92b6-553c-0aa8-be4e">
+                <profile name="⌖ Shuriken cannon (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="92b6-553c-0aa8-be4e">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora, Pesada (solo Correr)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending, Heavy (Dash only)</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Cañón shuriken (barrido)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a1e7-33ed-7188-dfcd">
+                <profile name="⌖ Shuriken cannon (sweeping)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a1e7-33ed-7188-dfcd">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora, Pesada (solo Correr), Ráfaga 1"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending, Heavy (Dash only), Torrent 1"</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -403,14 +382,14 @@ mejoradas debido a terreno Aventajado.</characteristic>
                 <infoLink name="Torrent x" id="0ac8-b79b-7de0-88bc" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Cañón espectral" hidden="false" id="1a52-b970-476b-9f33">
+            <selectionEntry type="upgrade" import="true" name="Wraithcannon" hidden="false" id="1a52-b970-476b-9f33">
               <profiles>
-                <profile name="⌖ Cañón espectral" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="af37-ae35-c49b-2b69">
+                <profile name="⌖ Wraithcannon" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="af37-ae35-c49b-2b69">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">6/3</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 4, Penetración 2, Pesada (solo Correr)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 4, Piercing 2, Heavy (Dash only)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -439,7 +418,7 @@ mejoradas debido a terreno Aventajado.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <profiles>
-        <profile name="TIRADOR PESADO DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d420-f52b-677a-191b">
+        <profile name="VOIDSCARRED HEAVY GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d420-f52b-677a-191b">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -449,16 +428,16 @@ mejoradas debido a terreno Aventajado.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="KURNATHI DEL VACÍO" hidden="false" id="8d36-fdca-b72f-7193">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED KURNATHI" hidden="false" id="8d36-fdca-b72f-7193">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="b5b3-e676-869d-f675" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Aeldari" hidden="false" id="325e-5bf3-9b9c-e7f4" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="9fe0-27b0-25a4-9402" targetId="f746-ec27-f561-57a5" primary="false" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="5591-5b78-a49d-3925" targetId="c05d-6f66-0321-9150" primary="false" />
-        <categoryLink name="KURNATHI DEL VACÍO" hidden="false" id="909b-da34-88e5-aaf1" targetId="6771-17c3-6252-da81" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="5591-5b78-a49d-3925" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="VOIDSCARRED KURNATHI" hidden="false" id="909b-da34-88e5-aaf1" targetId="6771-17c3-6252-da81" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="KURNATHI DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="da3c-e772-e497-8faa">
+        <profile name="VOIDSCARRED KURNATHI" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="da3c-e772-e497-8faa">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -466,25 +445,19 @@ mejoradas debido a terreno Aventajado.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Maestro espadachín" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0cc2-44c5-2a74-6bf0">
+        <profile name="Master Swordsman" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0cc2-44c5-2a74-6bf0">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente puede realizar una acción 
-de Correr durante una activación en la que haya realizado 
-una acción de Cargar, pero solo puede usar la distancia de 
-movimiento que le quedase de esa acción de Cargar (hasta un 
-máximo de 3").</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can perform the Dash action during an activation in which it performed the Charge action, but can only use the remaining move distance it had from that Charge action (to a maximum of 3").</characteristic>
           </characteristics>
         </profile>
-        <profile name="Postura de esgrima" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="818c-3601-37f0-2840">
+        <profile name="Fencing Stance" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="818c-3601-37f0-2840">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente combate o contraataca, 
-puedes resolver uno de tus éxitos antes del orden normal. Si lo 
-haces, ese éxito debe usarse para bloquear.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is fighting or retaliating, you can resolve one of your successes before the normal order. If you do, that success must be used to block.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Pistola shuriken" hidden="false" id="fc9e-8ac8-c773-f12c" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+        <entryLink import="true" name="Shuriken pistol" hidden="false" id="fc9e-8ac8-c773-f12c" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c8e9-8c38-0323-8afe-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c8e9-8c38-0323-8afe-max" />
@@ -492,18 +465,18 @@ haces, ese éxito debe usarse para bloquear.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Armas de energía dobles" hidden="false" id="557c-22a3-6b85-ccaf">
+        <selectionEntry type="upgrade" import="true" name="Dual power weapons" hidden="false" id="557c-22a3-6b85-ccaf">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3157-5557-f2bc-616e-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3157-5557-f2bc-616e-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Armas de energía dobles" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="cfaf-98bc-ca0c-929b">
+            <profile name="⚔ Dual power weapons" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="cfaf-98bc-ca0c-929b">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Incesante, Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Ceaseless, Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -514,16 +487,16 @@ haces, ese éxito debe usarse para bloquear.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="CAZADOR KURNITA DEL VACÍO" hidden="false" id="bfc6-38af-8f94-87b0">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED KURNITE HUNTER" hidden="false" id="bfc6-38af-8f94-87b0">
       <categoryLinks>
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="07cc-27ab-b466-4fcd" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="07cc-27ab-b466-4fcd" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Operative" hidden="false" id="aa65-1151-1568-f567" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Aeldari" hidden="false" id="00de-7163-1b88-7e3c" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="2117-1a3f-562e-a1ec" targetId="f746-ec27-f561-57a5" primary="false" />
-        <categoryLink name="CAZADOR KURNITA DEL VACÍO" hidden="false" id="5e6d-b543-b40c-9015" targetId="b80d-a76e-012c-b34a" primary="false" />
+        <categoryLink name="VOIDSCARRED KURNITE HUNTER" hidden="false" id="5e6d-b543-b40c-9015" targetId="b80d-a76e-012c-b34a" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="CAZADOR KURNITA DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="3c81-5d7a-54d2-ecf0">
+        <profile name="VOIDSCARRED KURNITE HUNTER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="3c81-5d7a-54d2-ecf0">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -531,30 +504,25 @@ haces, ese éxito debe usarse para bloquear.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Vínculo del Faolchú" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a6c4-0a6d-df73-f9c9">
+        <profile name="Faolchú Bond" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a6c4-0a6d-df73-f9c9">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">La primera vez durante cada punto de inflexión que este agente contraataque, si está apostado, en el paso de Resolver dados de ataque de esa secuencia eres tú quien resuelve el primer dado de ataque (es decir, el defensor en lugar del atacante).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The first time during each turning point that this operative is retaliating, if it's ready, in the Resolve Attack Dice step of that sequence you resolve the first attack dice (i.e. the defender instead of the attacker).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Cazador erudito" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ff22-6280-8322-565c">
+        <profile name="Expert Hunter" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ff22-6280-8322-565c">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">GAMBITO ESTRATÉGICO. Elige un agente enemigo a 9" o menos de este agente. Una vez en este punto de inflexión, 
-durante la activación de ese agente enemigo, después de que realice una acción en la que se mueva, puedes interrumpir dicha activación 
-para usar esta regla. Si lo haces, este agente puede realizar de inmediato una acción libre de Reposicionarse (no puede terminarla 
-estando más lejos de lo que estaba de ese agente enemigo), o una acción libre de Cargar (puedes cambiar su orden para hacer esto, y el 
-movimiento de dicha acción debe terminar en la zona de control de ese agente enemigo). En una zona de aniquilación que usa reglas de 
-combate cerrado (p. ej., Zona de aniquilación: Mundo Necrópolis), ignora el terreno Muro cuando determines distancias mayores.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">STRATEGY PLOY. Select one enemy operative within 9" of this operative. Once this turning point, during that enemy operative's activation, after it performs an action in which it moves, you can interrupt that activation to use this rule. If you do, this operative can immediately perform a free Reposition action (it cannot end it further from that enemy operative than it was), or a free Charge action (you can change its order to do so, and the move of that action must end within that enemy operative's control range). In a killzone that uses close quarters rules (e.g. Killzone: Tomb World), ignore Wall terrain when determining greater distances.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Pistola shuriken" hidden="false" id="6359-3b65-df62-61b7" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+        <entryLink import="true" name="Shuriken pistol" hidden="false" id="6359-3b65-df62-61b7" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2a6f-09ad-d66e-6aef-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2a6f-09ad-d66e-6aef-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Arma de energía" hidden="false" id="a1d1-6a03-69e0-2ba7" type="selectionEntry" targetId="33b2-6718-e111-0838">
+        <entryLink import="true" name="Power weapon" hidden="false" id="a1d1-6a03-69e0-2ba7" type="selectionEntry" targetId="33b2-6718-e111-0838">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2e20-12be-447d-7e62-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2e20-12be-447d-7e62-max" />
@@ -573,7 +541,7 @@ combate cerrado (p. ej., Zona de aniquilación: Mundo Necrópolis), ignora el te
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">1/2</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Buscadora (Ligero), Desgarradora, Saturación, Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Seek (Light), Rending, Saturate, Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -586,9 +554,9 @@ combate cerrado (p. ej., Zona de aniquilación: Mundo Necrópolis), ignora el te
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="CORRESOMBRAS DEL VACÍO" hidden="false" id="9f22-bcde-3a03-74f7">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED SHADE RUNNER" hidden="false" id="9f22-bcde-3a03-74f7">
       <profiles>
-        <profile name="CORRESOMBRAS DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="590b-065c-7880-b3c6">
+        <profile name="VOIDSCARRED SHADE RUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="590b-065c-7880-b3c6">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -596,52 +564,30 @@ combate cerrado (p. ej., Zona de aniquilación: Mundo Necrópolis), ignora el te
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Mochila de parpadeo" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0746-a059-96fe-bc4b">
+        <profile name="Blink pack" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0746-a059-96fe-bc4b">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente realice una acción de 
-Cargar, Retroceder o Reposicionarse, puede saltar por 
-la disformidad. Si lo hace, no lo muevas. En su lugar, retíralo de 
-la zona de aniquilación y despliégalo de nuevo completamente 
-a 7" o menos en horizontal de su ubicación original (en una 
-Zona de aniquilación que use la regla de combate cerrado, como 
-Mundo Necrópolis, esta distancia puede medirse a través de 
-terreno Muro). Debe desplegarse en una ubicación en la que 
-pueda colocarse y, a menos que estuviese realizando una acción 
-de Cargar, no puede desplegarse en la zona de control de un 
-agente enemigo.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative performs the Charge, Fall Back or Reposition action, it can warp jump. If it does, don't move it. Instead, remove it from the killzone and set it back up wholly within 7" horizontally of its original location (in a killzone that uses the close quarters rules, such as Tomb World, this distance can be measured through Wall terrain). It must be set up in a location it can be placed and, unless it was performing the Charge action, it cannot be set up within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Ataque tajante" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="dcf9-be23-f96a-6051">
+        <profile name="Slicing Attack" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="dcf9-be23-f96a-6051">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente realice una acción de 
-Reposicionarse con un salto por la disformidad (ver reverso), 
-puedes usar esta regla. Si lo haces, después de que este agente 
-se mueva, traza una línea imaginaria de 1 mm de diámetro y 
-hasta 7" de longitud entre él y su anterior ubicación. No es 
-necesario que sea una línea recta. Inflige 1D3+2 daños a un 
-agente enemigo por el que pase esa línea. No puedes infligir 
-daños a un agente enemigo que no fuera visible para este agente 
-al inicio de esa acción. Se puede colocar temporalmente un 
-marcador redondo de 28 mm bajo este agente antes de moverlo, 
-para ayudar a determinar este efecto.
-Agente enemigo
-Hasta 7"
-Anterior 
-ubicación del 
-Corresombras
-Corresombras</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative performs the Reposition action with a warp jump (see other side), you can use this rule. If you do, after this operative moves, draw an imaginary 1mm-wide line up to 7" long between it and its previous location. It doesn't have to be a straight line. Inflict D3+2 damage on one enemy operative that line passes over. You cannot inflict damage on an enemy operative that wasn't visible to this operative at the start of that action. A 28mm round marker can be temporarily placed under this operative before moving it to help determine this effect.
+Enemy operative
+Up to 7"
+Shade Runner's previous location
+Shade Runner</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="5e45-ac4d-6287-7216" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="caea-294e-e59d-515e" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="caea-294e-e59d-515e" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Aeldari" hidden="false" id="7be3-0e2b-10a7-da7e" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="03f4-414f-651e-83c6" targetId="f746-ec27-f561-57a5" primary="false" />
-        <categoryLink name="CORRESOMBRAS DEL VACÍO" hidden="false" id="f19a-ddcf-6489-3e03" targetId="56dd-31e6-8532-1108" primary="false" />
+        <categoryLink name="VOIDSCARRED SHADE RUNNER" hidden="false" id="f19a-ddcf-6489-3e03" targetId="56dd-31e6-8532-1108" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Pistola shuriken" hidden="false" id="e0bc-373c-08d2-a8db" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+        <entryLink import="true" name="Shuriken pistol" hidden="false" id="e0bc-373c-08d2-a8db" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ea9f-247e-925c-12b4-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ea9f-247e-925c-12b4-max" />
@@ -649,18 +595,18 @@ Corresombras</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Cuchillos arrojadizos" hidden="false" id="2728-e0a0-cc67-e07b">
+        <selectionEntry type="upgrade" import="true" name="Throwing knives" hidden="false" id="2728-e0a0-cc67-e07b">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="002f-aa07-fb46-05bb-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="002f-aa07-fb46-05bb-max" />
           </constraints>
           <profiles>
-            <profile name="⌖ Cuchillos arrojadizos" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e71c-62a6-9501-589f">
+            <profile name="⌖ Throwing knives" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e71c-62a6-9501-589f">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">2/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6", Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6", Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -669,18 +615,18 @@ Corresombras</characteristic>
             <infoLink name="Silent" id="4983-1ff5-098d-790e" hidden="false" type="rule" targetId="1e3c-23c9-c6e2-9f62" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Filos de Hekatarii" hidden="false" id="c550-2d6a-9214-b141">
+        <selectionEntry type="upgrade" import="true" name="Hekatarii blades" hidden="false" id="c550-2d6a-9214-b141">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9402-3980-ece3-dfac-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9402-3980-ece3-dfac-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Filos de Hekatarii" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b92f-f7fc-dee0-c567">
+            <profile name="⚔ Hekatarii blades" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b92f-f7fc-dee0-c567">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Incesante, Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Ceaseless, Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -691,15 +637,15 @@ Corresombras</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="TEJEALMAS DEL VACÍO" hidden="false" id="cd78-ac9d-1a6b-b1aa">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED SOUL WEAVER" hidden="false" id="cd78-ac9d-1a6b-b1aa">
       <entryLinks>
-        <entryLink import="true" name="Pistola shuriken" hidden="false" id="b01b-8b70-5b9b-da15" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+        <entryLink import="true" name="Shuriken pistol" hidden="false" id="b01b-8b70-5b9b-da15" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8080-e63e-d8d6-0935-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8080-e63e-d8d6-0935-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Arma de energía" hidden="false" id="462a-edfc-54f5-0c8e" type="selectionEntry" targetId="33b2-6718-e111-0838">
+        <entryLink import="true" name="Power weapon" hidden="false" id="462a-edfc-54f5-0c8e" type="selectionEntry" targetId="33b2-6718-e111-0838">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="00c7-6568-57f2-72f0-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="00c7-6568-57f2-72f0-max" />
@@ -707,7 +653,7 @@ Corresombras</characteristic>
         </entryLink>
       </entryLinks>
       <profiles>
-        <profile name="TEJEALMAS DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="240b-5f3d-4546-fc91">
+        <profile name="VOIDSCARRED SOUL WEAVER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="240b-5f3d-4546-fc91">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -715,39 +661,32 @@ Corresombras</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="CANALIZACIÓN DE ALMAS (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4f98-c04c-933b-5e79">
+        <profile name="SOUL CHANNELLING (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4f98-c04c-933b-5e79">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">PSÍQUICA. Elige un agente CORSARIO DEL VACÍO 
-amigo distinto, a 6" o menos de este agente y visible para él. 
-Hasta el final de la siguiente activación de ese agente, suma 
-1 a su atributo LPA.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">PSYCHIC. Select one other friendly CORSAIR VOIDSCARRED operative within 6" of and visible to this operative. Until the end of that operative's next activation, add 1 to its APL stat.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
-        <profile name="CURACIÓN DE ALMAS (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="559e-979a-1d65-faac">
+        <profile name="SOUL HEALING (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="559e-979a-1d65-faac">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">PSÍQUICA. Elige a un agente CORSARIO DEL 
-VACÍO amigo a 6" o menos de este agente y visible 
-para él. Dicho agente recupera 2D3 heridas perdidas.
- Este agente no puede realizar esta acción si se encuentra 
-en la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">PSYCHIC. Select one friendly CORSAIR VOIDSCARRED operative within 6" of and visible to this operative. That operative regains 2D3 lost wounds.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="f0cd-5267-069d-a0d0" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="4c1b-a2db-a4a1-9692" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="4c1b-a2db-a4a1-9692" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Aeldari" hidden="false" id="f008-64bc-5e2c-453b" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="3364-7deb-3e55-a31e" targetId="f746-ec27-f561-57a5" primary="false" />
-        <categoryLink name="TEJEALMAS DEL VACÍO" hidden="false" id="f006-f301-d713-da8d" targetId="ac4b-f30f-d3c1-f292" primary="false" />
+        <categoryLink name="VOIDSCARRED SOUL WEAVER" hidden="false" id="f006-f301-d713-da8d" targetId="ac4b-f30f-d3c1-f292" primary="false" />
         <categoryLink name="Psyker" hidden="false" id="0550-008e-9a2c-3f12" targetId="6f95-9b94-d661-3243" primary="false" />
         <categoryLink name="Medic" hidden="false" id="454c-0fea-c9bc-6d9a" targetId="8200-47a2-61fb-5137" primary="false" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="PISTOLERO TORMENTAESTELAR DEL VACÍO" hidden="false" id="8107-43d5-9201-5936">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED STARSTORM DUELLIST" hidden="false" id="8107-43d5-9201-5936">
       <profiles>
-        <profile name="PISTOLERO TORMENTAESTELAR DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="727a-e57e-2e0b-d2f4">
+        <profile name="VOIDSCARRED STARSTORM DUELLIST" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="727a-e57e-2e0b-d2f4">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -755,43 +694,33 @@ en la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Gatillo rápido" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2bd9-5571-73e3-6fd5">
+        <profile name="Quick Draw" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2bd9-5571-73e3-6fd5">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente puede realizar acciones de Disparar 
-aunque se encuentre en la zona de control de un agente 
-enemigo. Si lo hace, al elegir blanco válido solo puedes elegir a 
-un agente enemigo en la zona de control de este agente, pero 
-puedes elegirlo aunque haya otros agentes amigos en la zona de 
-control de dicho agente enemigo.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can perform the Shoot action while within control range of an enemy operative. If it does, when selecting a valid target you can only select an enemy operative within this operative's control range, but you can select it even if other friendly operatives are within that enemy operative's control range.</characteristic>
           </characteristics>
         </profile>
-        <profile name="RÁFAGA CON PISTOLAS (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4a9d-2af4-0b44-2e8b">
+        <profile name="PISTOL BARRAGE (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4a9d-2af4-0b44-2e8b">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Realiza dos acciones libres de Disparar con este agente 
-(esto tiene preferencia sobre las restricciones a las 
-acciones). Debes elegir su pistola fundidora para una acción 
-y su pistola shuriken para la otra (en cualquier orden).
- Este agente no puede realizar esta acción si tiene una orden 
-de ocultarse, o durante una activación en la que realizó la 
-acción de Disparar (o viceversa).</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Perform two free Shoot actions with this operative (this takes precedence over action restrictions). You must select its fusion pistol for one action and its shuriken pistol for the other (in any order).
+This operative cannot perform this action while it has a Conceal order, or during an activation in which it performed the Shoot action (or vice versa).</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="677b-766b-0306-caa4" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="7888-2b14-8847-60b3" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="7888-2b14-8847-60b3" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Aeldari" hidden="false" id="47ee-0b9c-a65e-8c53" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="db7d-9f69-0621-de88" targetId="f746-ec27-f561-57a5" primary="false" />
-        <categoryLink name="PISTOLERO TORMENTAESTELAR DEL VACÍO" hidden="false" id="8012-35a9-746e-2cf3" targetId="60e6-0262-cae7-ae89" primary="false" />
+        <categoryLink name="VOIDSCARRED STARSTORM DUELLIST" hidden="false" id="8012-35a9-746e-2cf3" targetId="60e6-0262-cae7-ae89" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Pistola shuriken" hidden="false" id="0af8-0a75-df87-7769" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+        <entryLink import="true" name="Shuriken pistol" hidden="false" id="0af8-0a75-df87-7769" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="56b1-91de-3d26-57ff-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="56b1-91de-3d26-57ff-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Puños" hidden="false" id="a7fa-ed96-a6a0-3e45" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
+        <entryLink import="true" name="Fists" hidden="false" id="a7fa-ed96-a6a0-3e45" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d120-891e-368e-006a-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d120-891e-368e-006a-max" />
@@ -799,14 +728,14 @@ acción de Disparar (o viceversa).</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Pistola fundidora" hidden="false" id="ab8c-10df-fadb-7e0f">
+        <selectionEntry type="upgrade" import="true" name="Fusion pistol" hidden="false" id="ab8c-10df-fadb-7e0f">
           <profiles>
-            <profile name="⌖ Pistola fundidora" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ca9a-b5b5-8fc2-13b8">
+            <profile name="⌖ Fusion pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ca9a-b5b5-8fc2-13b8">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 3", Devastadora 3, Penetración 2</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 3", Devastating 3, Piercing 2</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -822,16 +751,16 @@ acción de Disparar (o viceversa).</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="COMBATIENTE DEL VACÍO" hidden="false" id="8e69-9371-a3bb-74f5">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED WARRIOR" hidden="false" id="8e69-9371-a3bb-74f5">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="6260-f8d3-75d0-0325" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="5e62-798b-7063-4164" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="5e62-798b-7063-4164" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Aeldari" hidden="false" id="ea8c-9582-a6cc-5d2d" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="37ed-343a-5b76-e1b0" targetId="f746-ec27-f561-57a5" primary="false" />
         <categoryLink name="Warrior" hidden="false" id="5f6f-9647-35fd-ceb4" targetId="2b69-f2aa-bd5c-70b2" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="COMBATIENTE DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="207c-96c3-5156-8311">
+        <profile name="VOIDSCARRED WARRIOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="207c-96c3-5156-8311">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -839,31 +768,28 @@ acción de Disparar (o viceversa).</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Incursores al acecho" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3cd8-04d2-7449-d39a">
+        <profile name="Lurking Raiders" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3cd8-04d2-7449-d39a">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Puedes usar los ardides de tiroteo 
-Huida veleidosa y Dedos largos por 0PM cada uno si el 
-agente CORSARIO DEL VACÍO especificado es un 
-agente COMBATIENTE amigo.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">You can use the Fickle Escape and Long Fingers firefight ploys for 0CP each if the specified CORSAIR VOIDSCARRED operative is a friendly WARRIOR operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armas" id="e091-7946-196e-851f" hidden="false">
+        <selectionEntryGroup name="Weapons" id="e091-7946-196e-851f" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e33e-1266-0352-d14d-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e33e-1266-0352-d14d-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Pistola shuriken; Arma de energía" hidden="false" id="37b9-ec68-3d0d-421b">
+            <selectionEntry type="upgrade" import="true" name="Shuriken pistol; Power weapon" hidden="false" id="37b9-ec68-3d0d-421b">
               <entryLinks>
-                <entryLink import="true" name="Pistola shuriken" hidden="false" id="0cf0-dd0d-cb1c-b480" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+                <entryLink import="true" name="Shuriken pistol" hidden="false" id="0cf0-dd0d-cb1c-b480" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9f57-6249-e945-8930-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9f57-6249-e945-8930-max" />
                   </constraints>
                 </entryLink>
-                <entryLink import="true" name="Arma de energía" hidden="false" id="73cb-4397-d474-6d3b" type="selectionEntry" targetId="33b2-6718-e111-0838">
+                <entryLink import="true" name="Power weapon" hidden="false" id="73cb-4397-d474-6d3b" type="selectionEntry" targetId="33b2-6718-e111-0838">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1e80-2c16-3628-0572-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1e80-2c16-3628-0572-max" />
@@ -871,15 +797,15 @@ agente COMBATIENTE amigo.</characteristic>
                 </entryLink>
               </entryLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Rifle shuriken; Puños" hidden="false" id="d801-19ea-afc8-27c7">
+            <selectionEntry type="upgrade" import="true" name="Shuriken rifle; Fists" hidden="false" id="d801-19ea-afc8-27c7">
               <entryLinks>
-                <entryLink import="true" name="Rifle shuriken" hidden="false" id="8cd5-3d62-9079-144a" type="selectionEntry" targetId="0466-56a8-b1bf-4a93">
+                <entryLink import="true" name="Shuriken rifle" hidden="false" id="8cd5-3d62-9079-144a" type="selectionEntry" targetId="0466-56a8-b1bf-4a93">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4bb2-1079-49ea-36fc-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4bb2-1079-49ea-36fc-max" />
                   </constraints>
                 </entryLink>
-                <entryLink import="true" name="Puños" hidden="false" id="6145-afbc-e096-b7b2" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
+                <entryLink import="true" name="Fists" hidden="false" id="6145-afbc-e096-b7b2" type="selectionEntry" targetId="7d9e-4ac8-f41f-18e8">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fc87-f038-1e3b-1e5c-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fc87-f038-1e3b-1e5c-max" />
@@ -891,17 +817,17 @@ agente COMBATIENTE amigo.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="TRAZACAMINOS DEL VACÍO" hidden="false" id="bca2-8bd0-e4c8-077b">
+    <selectionEntry type="model" import="true" name="VOIDSCARRED WAY SEEKER" hidden="false" id="bca2-8bd0-e4c8-077b">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="a130-b1a8-afc5-08fb" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Corsarios del Vacío" hidden="false" id="00c8-24b6-19a4-693c" targetId="c05d-6f66-0321-9150" primary="false" />
+        <categoryLink name="Corsair Voidscarred" hidden="false" id="00c8-24b6-19a4-693c" targetId="c05d-6f66-0321-9150" primary="false" />
         <categoryLink name="Aeldari" hidden="false" id="385c-4e86-0a58-5a25" targetId="25a4-f061-4504-4920" primary="false" />
         <categoryLink name="Anhrathe" hidden="false" id="7cfd-1ae4-6578-07e6" targetId="f746-ec27-f561-57a5" primary="false" />
         <categoryLink name="Psyker" hidden="false" id="50f5-b428-40c7-343f" targetId="6f95-9b94-d661-3243" primary="false" />
-        <categoryLink name="TRAZACAMINOS DEL VACÍO" hidden="false" id="4de1-cda6-6c3b-4914" targetId="b1c7-3f5d-b63f-7271" primary="false" />
+        <categoryLink name="VOIDSCARRED WAY SEEKER" hidden="false" id="4de1-cda6-6c3b-4914" targetId="b1c7-3f5d-b63f-7271" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="TRAZACAMINOS DEL VACÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="e9fe-f581-979b-4586">
+        <profile name="VOIDSCARRED WAY SEEKER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="e9fe-f581-979b-4586">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">7"</characteristic>
@@ -909,38 +835,21 @@ agente COMBATIENTE amigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="DOBLAR LA DISFORMIDAD (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="1fde-b5ad-20f4-100b">
+        <profile name="BEND THE WARP (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="1fde-b5ad-20f4-100b">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">PSÍQUICA. Elige dos agentes CORSARIO DEL 
-VACÍO amigos a 5" o menos de este agente y visibles 
-para él. Retíralos a ambos de la zona de aniquilación y 
-despliégalos de nuevo a cada uno en la ubicación anterior 
-del otro (o, dicho de otro modo, intercámbialos de lugar). 
-Si uno de los agentes ha realizado una acción de Cargar, 
-Retroceder o Reposicionarse durante este punto de 
-inflexión y el otro agente está apostado, ese otro agente no 
-podrá realizar ninguna de dichas acciones en su activación 
-durante este punto de inflexión.
- Este agente no puede realizar esta acción si está en la zona 
-de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">PSYCHIC. Select two friendly CORSAIR VOIDSCARRED operatives within 5" of and visible to this operative. Remove them both from the killzone and set each of them back up in the other's previous location (in other words, swap their places). If one of the operatives has performed the Charge, Fall Back or Reposition action during this turning point and the other operative is ready, that other operative cannot perform any of those actions during its activation in this turning point.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
-        <profile name="ESCUDO PROTECTOR (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="5411-1b2f-5c5a-203d">
+        <profile name="PROTECTIVE SHIELD (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="5411-1b2f-5c5a-203d">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">PSÍQUICA. Elige un agente CORSARIO DEL VACÍO 
-amigo a 6" o menos de este agente y visible para él. Hasta 
-el inicio de la siguiente activación de este agente, hasta 
-que resulte incapacitado o hasta que realice de nuevo esta 
-acción (lo que ocurra antes), la primera vez que un dado de 
-ataque inflija daño normal a ese agente amigo, ignora ese 
-daño infligido.
- Este agente no puede realizar esta acción si está en la zona 
-de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">PSYCHIC. Select one friendly CORSAIR VOIDSCARRED operative within 6" of and visible to this operative. Until the start of this operative's next activation, until it's incapacitated or until it performs this action again (whichever comes first), the first time an attack dice inflicts normal damage on that friendly operative, ignore that damage inflicted.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Pistola shuriken" hidden="false" id="da5a-af69-5522-d674" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
+        <entryLink import="true" name="Shuriken pistol" hidden="false" id="da5a-af69-5522-d674" type="selectionEntry" targetId="ead4-5b1a-0172-0716">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f921-40ff-741e-03b4-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f921-40ff-741e-03b4-max" />
@@ -948,14 +857,14 @@ de control de un agente enemigo.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Agarre congelante" hidden="false" id="52f1-7909-7635-471c">
+        <selectionEntry type="upgrade" import="true" name="Freezing grasp" hidden="false" id="52f1-7909-7635-471c">
           <profiles>
-            <profile name="⌖ Agarre congelante" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="393a-0e0a-3b8d-0bc2">
+            <profile name="⌖ Freezing grasp" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="393a-0e0a-3b8d-0bc2">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">1/2</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">PSÍQUICA, Aturdidora, Severa, Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">PSYCHIC, Stun, Severe, Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -969,14 +878,14 @@ de control de un agente enemigo.</characteristic>
             <infoLink name="Stun" id="d051-fd1a-d3b1-cb14" hidden="false" type="rule" targetId="5ae2-3f29-8635-fd02" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Impacto de relámpago" hidden="false" id="f56f-53ca-4811-e5c7">
+        <selectionEntry type="upgrade" import="true" name="Lightning strike" hidden="false" id="f56f-53ca-4811-e5c7">
           <profiles>
-            <profile name="⌖ Impacto de relámpago" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="dfde-9bf7-63df-0929">
+            <profile name="⌖ Lightning strike" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="dfde-9bf7-63df-0929">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">PSÍQUICA, 2" Devastadora 2</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">PSYCHIC, 2" Devastating 2</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -988,14 +897,14 @@ de control de un agente enemigo.</characteristic>
             <infoLink name="Devastating x" id="627d-ed5a-f58d-d185" hidden="false" type="rule" targetId="a8ba-6e3a-76b3-f05c" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Báculo brujo" hidden="false" id="3ca2-88c7-7f32-6943">
+        <selectionEntry type="upgrade" import="true" name="Witch staff" hidden="false" id="3ca2-88c7-7f32-6943">
           <profiles>
-            <profile name="⚔ Báculo brujo" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="27be-2cf0-f58c-3285">
+            <profile name="⚔ Witch staff" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="27be-2cf0-f58c-3285">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">PSÍQUICA, Choque</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">PSYCHIC, Shock</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1011,19 +920,19 @@ de control de un agente enemigo.</characteristic>
     </selectionEntry>
   </selectionEntries>
   <categoryEntries>
-    <categoryEntry name="Corsarios del Vacío" id="c05d-6f66-0321-9150" hidden="false" />
+    <categoryEntry name="Corsair Voidscarred" id="c05d-6f66-0321-9150" hidden="false" />
     <categoryEntry name="Anhrathe" id="f746-ec27-f561-57a5" hidden="false" />
-    <categoryEntry name="FERARCA DEL VACÍO" id="ca7f-a5ed-b5e4-2d90" hidden="false" />
-    <categoryEntry name="REPARTEDESTINOS DEL VACÍO" id="4aec-afb9-ea5f-4e31" hidden="false" />
-    <categoryEntry name="KURNATHI DEL VACÍO" id="6771-17c3-6252-da81" hidden="false" />
-    <categoryEntry name="CAZADOR KURNITA DEL VACÍO" id="b80d-a76e-012c-b34a" hidden="false" />
-    <categoryEntry name="CORRESOMBRAS DEL VACÍO" id="56dd-31e6-8532-1108" hidden="false" />
-    <categoryEntry name="TEJEALMAS DEL VACÍO" id="ac4b-f30f-d3c1-f292" hidden="false" />
-    <categoryEntry name="PISTOLERO TORMENTAESTELAR DEL VACÍO" id="60e6-0262-cae7-ae89" hidden="false" />
-    <categoryEntry name="TRAZACAMINOS DEL VACÍO" id="b1c7-3f5d-b63f-7271" hidden="false" />
+    <categoryEntry name="VOIDSCARRED FELARCH" id="ca7f-a5ed-b5e4-2d90" hidden="false" />
+    <categoryEntry name="VOIDSCARRED FATE DEALER" id="4aec-afb9-ea5f-4e31" hidden="false" />
+    <categoryEntry name="VOIDSCARRED KURNATHI" id="6771-17c3-6252-da81" hidden="false" />
+    <categoryEntry name="VOIDSCARRED KURNITE HUNTER" id="b80d-a76e-012c-b34a" hidden="false" />
+    <categoryEntry name="VOIDSCARRED SHADE RUNNER" id="56dd-31e6-8532-1108" hidden="false" />
+    <categoryEntry name="VOIDSCARRED SOUL WEAVER" id="ac4b-f30f-d3c1-f292" hidden="false" />
+    <categoryEntry name="VOIDSCARRED STARSTORM DUELLIST" id="60e6-0262-cae7-ae89" hidden="false" />
+    <categoryEntry name="VOIDSCARRED WAY SEEKER" id="b1c7-3f5d-b63f-7271" hidden="false" />
   </categoryEntries>
   <forceEntries>
-    <forceEntry name="Comando Corsarios del Vacío" id="0a80-1891-368e-c6f4" hidden="false">
+    <forceEntry name="Corsair Voidscarred Kill Team" id="0a80-1891-368e-c6f4" hidden="false">
       <categoryLinks>
         <categoryLink name="Configuration" hidden="false" id="a6d8-1a5e-2059-5d5a" targetId="874b-0390-e5e2-1daa" />
         <categoryLink name="Reference" hidden="false" id="8f30-f457-da8a-0be7" targetId="b318-a8d7-2d38-99a3" />
@@ -1039,7 +948,7 @@ de control de un agente enemigo.</characteristic>
             <constraint type="max" value="8" field="selections" scope="force" shared="true" id="51ff-66ec-d026-0dc7-max" />
           </constraints>
         </categoryLink>
-        <categoryLink name="REPARTEDESTINOS DEL VACÍO" hidden="false" id="fd3c-b227-62a3-d2df" targetId="4aec-afb9-ea5f-4e31">
+        <categoryLink name="VOIDSCARRED FATE DEALER" hidden="false" id="fd3c-b227-62a3-d2df" targetId="4aec-afb9-ea5f-4e31">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="184d-4c2c-2ed3-b43a" />
           </constraints>
@@ -1054,32 +963,32 @@ de control de un agente enemigo.</characteristic>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="5ee8-b711-8f1a-7cbf" />
           </constraints>
         </categoryLink>
-        <categoryLink name="KURNATHI DEL VACÍO" hidden="false" id="323d-06bb-3af4-ad5b" targetId="6771-17c3-6252-da81">
+        <categoryLink name="VOIDSCARRED KURNATHI" hidden="false" id="323d-06bb-3af4-ad5b" targetId="6771-17c3-6252-da81">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="d9d5-c6a6-9df6-8db1" />
           </constraints>
         </categoryLink>
-        <categoryLink name="CAZADOR KURNITA DEL VACÍO" hidden="false" id="22a0-b56e-1d1d-22e0" targetId="b80d-a76e-012c-b34a">
+        <categoryLink name="VOIDSCARRED KURNITE HUNTER" hidden="false" id="22a0-b56e-1d1d-22e0" targetId="b80d-a76e-012c-b34a">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="0369-8b3c-790a-b7ba" />
           </constraints>
         </categoryLink>
-        <categoryLink name="CORRESOMBRAS DEL VACÍO" hidden="false" id="9b77-fa46-c04c-7f64" targetId="56dd-31e6-8532-1108">
+        <categoryLink name="VOIDSCARRED SHADE RUNNER" hidden="false" id="9b77-fa46-c04c-7f64" targetId="56dd-31e6-8532-1108">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="5780-6051-abab-5246" />
           </constraints>
         </categoryLink>
-        <categoryLink name="TEJEALMAS DEL VACÍO" hidden="false" id="e406-1982-1e21-cd51" targetId="ac4b-f30f-d3c1-f292">
+        <categoryLink name="VOIDSCARRED SOUL WEAVER" hidden="false" id="e406-1982-1e21-cd51" targetId="ac4b-f30f-d3c1-f292">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="bae2-87c3-77b8-733c" />
           </constraints>
         </categoryLink>
-        <categoryLink name="PISTOLERO TORMENTAESTELAR DEL VACÍO" hidden="false" id="3a2e-8398-8c23-a743" targetId="60e6-0262-cae7-ae89">
+        <categoryLink name="VOIDSCARRED STARSTORM DUELLIST" hidden="false" id="3a2e-8398-8c23-a743" targetId="60e6-0262-cae7-ae89">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="eae1-f938-3baa-5202" />
           </constraints>
         </categoryLink>
-        <categoryLink name="TRAZACAMINOS DEL VACÍO" hidden="false" id="9d00-865f-e6ce-6f1d" targetId="b1c7-3f5d-b63f-7271">
+        <categoryLink name="VOIDSCARRED WAY SEEKER" hidden="false" id="9d00-865f-e6ce-6f1d" targetId="b1c7-3f5d-b63f-7271">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="7428-0252-f44f-3f0b" />
           </constraints>
@@ -1090,109 +999,73 @@ de control de un agente enemigo.</characteristic>
   <entryLinks>
     <entryLink import="true" name="Equipment Reference" hidden="false" id="50c4-9fc7-d0a0-c772" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
       <entryLinks>
-        <entryLink import="true" name="Equipo de facción" hidden="false" id="bce1-6398-7db8-c0e6" type="selectionEntryGroup" targetId="1714-346d-3a6e-6f0a" />
+        <entryLink import="true" name="Faction Equipment" hidden="false" id="bce1-6398-7db8-c0e6" type="selectionEntryGroup" targetId="1714-346d-3a6e-6f0a" />
       </entryLinks>
     </entryLink>
   </entryLinks>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Equipo de facción" id="1714-346d-3a6e-6f0a" hidden="false" defaultSelectionEntryId="none">
+    <selectionEntryGroup name="Faction Equipment" id="1714-346d-3a6e-6f0a" hidden="false" defaultSelectionEntryId="none">
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="MANTOS DIUTURNOS" hidden="false" id="29fe-5f61-c776-4dd7">
+        <selectionEntry type="upgrade" import="true" name="DIUTURNAL MANTLES" hidden="false" id="29fe-5f61-c776-4dd7">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="23e4-62d5-49f9-6498" />
           </constraints>
           <profiles>
-            <profile name="MANTOS DIUTURNOS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="6609-3107-5d70-900c">
+            <profile name="DIUTURNAL MANTLES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="6609-3107-5d70-900c">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">CORSARIOS DEL VACÍO
-EQUIPO DE FACCIÓN
-MANTOS DIUTURNOS
-Las capas que llevan los agentes Corsarios del
-Vacío están tejidas con material psicoactivo que se
-endurece en respuesta a explosiones y fluctuaciones
-de temperatura.
-Cuando un agente dispara contra un agente
-CORSARIO DEL VACÍO amigo, si el arma a
-distancia en esa secuencia tiene las reglas de
-armas Área o Ráfaga, puedes repetir uno de
-tus dados de defensa. Además, los agentes
-CORSARIO DEL VACÍO amigos no se ven
-afectados por la regla de arma x" Devastadora x
-(es decir, Devastadora con una distancia) a
-menos que sean el blanco en esa secuencia.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">CORSAIR VOIDSCARRED
+FACTION EQUIPMENT
+DIUTURNAL MANTLES
+The cloaks worn by Corsair Voidscarred operatives are woven with psychoactive material that hardens in response to explosions and temperature fluctuations.
+Whenever an operative is shooting a friendly CORSAIR VOIDSCARRED operative, if the ranged weapon in that sequence has the Blast or Torrent weapon rules, you can re-roll one of your defence dice. In addition, friendly CORSAIR VOIDSCARRED operatives aren't affected by the x" Devastating x weapon rule (i.e. Devastating with a distance) unless they are the target in that sequence.</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="CAMPO BRUMOSO" hidden="false" id="458e-b338-b3ce-5d27">
+        <selectionEntry type="upgrade" import="true" name="MIST FIELD" hidden="false" id="458e-b338-b3ce-5d27">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1be1-64d6-1b77-79a5" />
           </constraints>
           <profiles>
-            <profile name="CAMPO BRUMOSO" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="d209-9baf-0c53-928f">
+            <profile name="MIST FIELD" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="d209-9baf-0c53-928f">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">CORSARIOS DEL VACÍO
-EQUIPO DE FACCIÓN
-CAMPO BRUMOSO
-Un campo brumoso proyecta una humedad espesa
-alrededor del portador que no solo oculta su figura, sino
-que también frena las balas, reduciendo su letalidad.
-Una vez por punto de inflexión, cuando un
-agente dispara contra un agente CORSARIO DEL
-VACÍO amigo a más de 3" de él, al inicio del
-paso de Tirar dados de defensa, puedes usar esta
-regla. Si lo haces, empeora en 1 la x de la regla
-de arma Penetración (si la hay) hasta el final de
-esa secuencia. Esto significa que Penetración 1
-se ignoraría.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">CORSAIR VOIDSCARRED
+FACTION EQUIPMENT
+MIST FIELD
+A mist field projects a thick humidity around the bearer that not only obscures its form, but also slows bullets, reducing their lethality.
+Once per turning point, when an operative is shooting a friendly CORSAIR VOIDSCARRED operative more than 3" from it, at the start of the Roll Defence Dice step, you can use this rule. If you do, worsen the x of the Piercing weapon rule by 1 (if any) until the end of that sequence. This means Piercing 1 would be ignored.</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="RUNAS DE GUÍA" hidden="false" id="822a-91f6-eff1-6898">
+        <selectionEntry type="upgrade" import="true" name="RUNES OF GUIDANCE" hidden="false" id="822a-91f6-eff1-6898">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="938f-bf1f-f0ce-6082" />
           </constraints>
           <profiles>
-            <profile name="RUNAS DE GUÍA" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="dbd0-086d-53a8-5c93">
+            <profile name="RUNES OF GUIDANCE" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="dbd0-086d-53a8-5c93">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">CORSARIOS DEL VACÍO
-EQUIPO DE FACCIÓN
-RUNAS DE GUÍA
-Los psíquicos Corsarios emplean poderes disformes con
-una precisión consumada, aportando su presciencia a
-aliados lejanos.
-Una vez por punto de inflexión, cuando un
-agente TRAZACAMINOS CORSARIO DEL VACÍO
-o TEJEALMAS CORSARIO DEL VACÍO amigo
-realice una acción única PSÍQUICA (salvo Doblar
-la disformidad), puedes usar esta regla. Si lo
-haces, hasta el final de esa acción, suma 3" a su
-requisito de distancia. Ten en cuenta que esto
-no tiene efecto en las armas PSÍQUICA (p.ej.,
-el requisito de distancia de Devastadora del
-impacto de relámpago).</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">CORSAIR VOIDSCARRED
+FACTION EQUIPMENT
+RUNES OF GUIDANCE
+Corsair psykers wield warp powers with consummate precision, lending their prescience to distant allies.
+Once per turning point, when a friendly WAY SEEKER CORSAIR VOIDSCARRED or SOUL WEAVER CORSAIR VOIDSCARRED operative performs a PSYCHIC unique action (excluding Bend the Warp), you can use this rule. If you do, until the end of that action, add 3" to its distance requirement. Note that this has no effect on PSYCHIC weapons (e.g. the Devastating distance requirement of the lightning strike).</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="CARTAS ESTELARES" hidden="false" id="6a9d-1619-8bac-368a">
+        <selectionEntry type="upgrade" import="true" name="STAR CHARTS" hidden="false" id="6a9d-1619-8bac-368a">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6886-89ff-fba4-8327" />
           </constraints>
           <profiles>
-            <profile name="CARTAS ESTELARES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="f32e-d6c7-d3ba-3614">
+            <profile name="STAR CHARTS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="f32e-d6c7-d3ba-3614">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">CORSARIOS DEL VACÍO
-EQUIPO DE FACCIÓN
-CARTAS ESTELARES
-Los Corsarios del Vacío emplean su conocimiento sin
-igual del vacío para superar a sus adversarios.
-GAMBITO ESTRATÉGICO. Tira 1D3: si el resultado
-es mayor que el número del punto de inflexión
-actual, ganas 1PM y no puedes volver a usar
-este GAMBITO ESTRATÉGICO durante el resto de
-la batalla.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">CORSAIR VOIDSCARRED
+FACTION EQUIPMENT
+STAR CHARTS
+The Corsair Voidscarred use their unrivalled knowledge of the void to outmanoeuvre their adversaries.
+STRATEGY PLOY. Roll one D3: if the result is higher than the current turning point number, you gain 1CP and cannot use this STRATEGY PLOY again for the rest of the battle.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1201,7 +1074,7 @@ la batalla.</characteristic>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedProfiles>
-    <profile name="Referencia de forma" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="c48d-c10a-0f0a-f38c">
+    <profile name="Shape Reference" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="c48d-c10a-0f0a-f38c">
       <characteristics>
         <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">⌖</characteristic>
         <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">⚔</characteristic>

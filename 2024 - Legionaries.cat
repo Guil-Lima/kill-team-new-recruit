@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="5fa4-88e8-89fb-2e9c" name="Legionarios" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="6" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="5fa4-88e8-89fb-2e9c" name="Legionaries" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="7" battleScribeVersion="2.03" type="catalogue">
   <forceEntries>
-    <forceEntry name="Comando Legionarios" id="dde2-8bc4-3ccd-daf1" hidden="false">
+    <forceEntry name="Legionaries Kill Team" id="dde2-8bc4-3ccd-daf1" hidden="false">
       <categoryLinks>
         <categoryLink name="Reference" hidden="false" id="699d-b68e-d9fc-5733" targetId="b318-a8d7-2d38-99a3" />
         <categoryLink name="Configuration" hidden="false" id="6da5-ca0e-6119-e74a" targetId="874b-0390-e5e2-1daa" />
@@ -16,7 +16,7 @@
     </forceEntry>
   </forceEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="MARCAS DEL CAOS" id="d798-f160-fc6d-f2fd" hidden="false">
+    <selectionEntryGroup name="MARKS OF CHAOS" id="d798-f160-fc6d-f2fd" hidden="false">
       <constraints>
         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5833-e240-e989-aabc-min" />
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5833-e240-e989-aabc-max" />
@@ -24,10 +24,9 @@
       <selectionEntries>
         <selectionEntry type="upgrade" import="true" name="Khorne" hidden="false" id="e3eb-2c8e-368a-cc9e">
           <profiles>
-            <profile name="Acometida iracunda" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="fa20-0f80-87bf-93f2">
+            <profile name="Wrathful Onslaught" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="fa20-0f80-87bf-93f2">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Las armas de combate de este agente tienen la
-regla de armas Severa.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative's melee weapons have the Severe weapon rule.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -45,11 +44,9 @@ regla de armas Severa.</characteristic>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Nurgle" hidden="false" id="dcb2-2e8e-278b-8c94">
           <profiles>
-            <profile name="Vigor repugnante" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="5759-afe0-d739-06e2">
+            <profile name="Repugnant Vigour" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="5759-afe0-d739-06e2">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que se inflija Daño normal de 3 o más
-a este agente, tira 1D6: con 5+, se le inflige 1
-daño menos.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever Normal Dmg of 3 or more is inflicted on this operative, roll one D6: on a 5+, 1 less damage is inflicted on it.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -59,10 +56,9 @@ daño menos.</characteristic>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Tzeentch" hidden="false" id="280e-f509-cbbc-0ec7">
           <profiles>
-            <profile name="Guía empírea" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="47c2-3e16-d6b3-73ef">
+            <profile name="Empyric Guidance" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="47c2-3e16-d6b3-73ef">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Las armas a distancia de este agente tienen la
-regla de armas Severa.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative's ranged weapons have the Severe weapon rule.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -73,14 +69,11 @@ regla de armas Severa.</characteristic>
             <modifier type="add" value="9c89-39b3-cb26-0841" field="category" scope="root-entry" />
           </modifiers>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Absoluto" hidden="false" id="47de-647b-7271-5dd5">
+        <selectionEntry type="upgrade" import="true" name="Undivided" hidden="false" id="47de-647b-7271-5dd5">
           <profiles>
-            <profile name="Incursores feroces" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3a08-e6fd-7f59-ad86">
+            <profile name="Ferocious Raiders" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3a08-e6fd-7f59-ad86">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente dispare, combata o
-contraataque contra un agente enemigo a 6" o
-menos de él, las armas de este agente tienen la
-regla de armas Incesante.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is shooting, fighting or retaliating against an enemy operative within 6" of it, this operative's weapons have the Ceaseless weapon rule.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -93,9 +86,9 @@ regla de armas Incesante.</characteristic>
         </selectionEntry>
         <selectionEntry type="upgrade" import="true" name="Slaanesh" hidden="false" id="80c1-eb96-f95c-c25b">
           <profiles>
-            <profile name="Agilidad antinatural" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="838b-85e2-baf3-7b6a">
+            <profile name="Unnatural Agility" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="838b-85e2-baf3-7b6a">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Suma 1" al atributo Movimiento de este agente.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Add 1" to this operative's Move stat.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -105,22 +98,17 @@ regla de armas Incesante.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Equipo de facción" id="2bf2-d9ce-86c6-865a" hidden="false">
+    <selectionEntryGroup name="Faction Equipment" id="2bf2-d9ce-86c6-865a" hidden="false">
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="ARMADURA CON SALVAGUARDAS" hidden="false" id="4968-3d09-942c-148d">
+        <selectionEntry type="upgrade" import="true" name="WARDED ARMOUR" hidden="false" id="4968-3d09-942c-148d">
           <profiles>
-            <profile name="ARMADURA CON SALVAGUARDAS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="9d86-a106-8993-2066">
+            <profile name="WARDED ARMOUR" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="9d86-a106-8993-2066">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGIONARIOS
-EQUIPO DE FACCIÓN
-ARMADURA CON SALVAGUARDAS
-Adornada con iconos profanos, llena de escrituras
-infernales y bendecida por los Poderes Ruinosos, esta
-servoarmadura posee una resistencia impía.
-GAMBITO ESTRATÉGICO. Elige un agente
-LEGIONARIO amigo. Hasta el paso de
-Preparación de la siguiente fase de estrategia, el
-atributo Salvación de ese agente cambia a 2+.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGIONARIES
+FACTION EQUIPMENT
+WARDED ARMOUR
+Adorned with profane icons, covered in infernal scripture and blessed by the Ruinous Powers, this power armour possesses an unholy resilience.
+STRATEGY PLOY. Select one friendly LEGIONARY operative. Until the Ready step of the next Strategy phase, that operative's Save stat is 2+.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -128,21 +116,15 @@ atributo Salvación de ese agente cambia a 2+.</characteristic>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6566-12c2-e2cc-f73a" />
           </constraints>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="BALAS CORROMPIDAS" hidden="false" id="8144-f270-a7f3-9eff">
+        <selectionEntry type="upgrade" import="true" name="TAINTED ROUNDS" hidden="false" id="8144-f270-a7f3-9eff">
           <profiles>
-            <profile name="BALAS CORROMPIDAS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="9c25-ac5e-078e-6218">
+            <profile name="TAINTED ROUNDS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="9c25-ac5e-078e-6218">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGIONARIOS
-EQUIPO DE FACCIÓN
-BALAS CORROMPIDAS
-Sometidas a rituales viles, estas balas de bólter están
-imbuidas de corrupción.
-Una vez por punto de inflexión, cuando un
-agente LEGIONARIO amigo realice una acción
-de Disparar y elijas un bólter o una pistola bólter,
-puedes usar esta regla. Si lo haces, hasta el final
-de esa acción el arma en cuestión tiene la regla
-de armas Desgarradora.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGIONARIES
+FACTION EQUIPMENT
+TAINTED ROUNDS
+Subjected to vile rituals, these bolt rounds are imbued with corruption.
+Once per turning point, when a friendly LEGIONARY operative is performing a Shoot action and you select a boltgun or bolt pistol, you can use this rule. If you do, until the end of that action, that weapon has the Rending weapon rule.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -153,28 +135,16 @@ de armas Desgarradora.</characteristic>
             <infoLink name="Rending" id="76ea-f127-9485-6564" hidden="false" type="rule" targetId="b903-6f79-129d-4ec9" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="TALISMANES DEL CAOS" hidden="false" id="3479-31bd-f68d-8bec">
+        <selectionEntry type="upgrade" import="true" name="CHAOS TALISMANS" hidden="false" id="3479-31bd-f68d-8bec">
           <profiles>
-            <profile name="TALISMANES DEL CAOS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="7044-1650-769b-9c3e">
+            <profile name="CHAOS TALISMANS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="7044-1650-769b-9c3e">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGIONARIOS
-EQUIPO DE FACCIÓN
-TALISMANES DEL CAOS
-Quienes llevan los talismanes de los Poderes Ruinosos
-pueden recibir grandes dones, pero esto siempre tiene
-un precio.
-GAMBITO ESTRATÉGICO. Elige una clave
-Marcas del Caos. Una vez durante cada una
-de sus activaciones, cuando un agente
-LEGIONARIO amigo que tenga esa clave
-dispare, combata o contraataque y saques dos
-o más fallos, puedes infligir 1D3 daños a ese
-agente amigo para descartar uno de ellos y
-guardar el otro como un éxito normal en su lugar.
-Ten en cuenta que, si era la acción de Disparar
-y ese daño incapacita a ese agente amigo, la
-acción no termina (continúa la secuencia con tus
-dados de ataque exitosos).</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGIONARIES
+FACTION EQUIPMENT
+CHAOS TALISMANS
+Those who carry the talismans of the Ruinous Powers can receive great gifts, but this always comes at a price.
+STRATEGY PLOY. Select one Marks of Chaos keyword. Once during each of its activations, when a friendly LEGIONARY operative that has that keyword is shooting, fighting or retaliating and you roll two or more fails, you can inflict D3 damage on that friendly operative to discard one of them and retain another as a normal success instead.
+Note that if it was the Shoot action and that damage incapacitates that friendly operative, the action doesn't end (continue the sequence with your successful attack dice).</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -182,22 +152,20 @@ dados de ataque exitosos).</characteristic>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bc0b-dde9-c1c0-cedf" />
           </constraints>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="FILOS MALÉFICOS" hidden="false" id="c763-a65e-96d7-c737">
+        <selectionEntry type="upgrade" import="true" name="MALEFIC BLADES" hidden="false" id="c763-a65e-96d7-c737">
           <profiles>
-            <profile name="FILOS MALÉFICOS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="f068-1866-409f-b230">
+            <profile name="MALEFIC BLADES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="f068-1866-409f-b230">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGIONARIOS
-EQUIPO DE FACCIÓN
-FILOS MALÉFICOS
-Estos filos, rebosantes de energía daemónica, están
-sedientos de sangre.
-Los agentes LEGIONARIO amigos tienen la
-siguiente arma de combate:
-NOMBRE ATQ IMP DAÑO
-Filo maléfico 5 3+ 3/4</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGIONARIES
+FACTION EQUIPMENT
+MALEFIC BLADES
+Brimming with daemonic energy, these blades thirst for blood.
+Friendly LEGIONARY operatives have the following melee weapon:
+NAME ATK HIT DMG
+Malefic blade 5 3+ 3/4</characteristic>
               </characteristics>
             </profile>
-            <profile name="⚔ Filo maléfico" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="1d43-c15f-10d6-9e22">
+            <profile name="⚔ Malefic blade" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="1d43-c15f-10d6-9e22">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -215,36 +183,28 @@ Filo maléfico 5 3+ 3/4</characteristic>
   </sharedSelectionEntryGroups>
   <rules>
     <rule name="ASTARTES" id="e38e-e2e0-1717-bfc8" hidden="false">
-      <description>Estos superhumanos modificados genéticamente han 
-sido creados para un único propósito: la guerra.
-Durante la activación de cada agente 
-LEGIONARIO amigo, puede realizar o bien dos 
-acciones de Combatir, o bien dos acciones de 
-Disparar. Si se decide realizar dos acciones de 
-Disparar, debe seleccionarse para al menos una 
-de ellas una pistola bólter, un bólter o una pistola 
-bólter corrompida.
-Cada agente LEGIONARIO amigo puede 
-reaccionar sin importar cuál sea su orden.</description>
+      <description>These genetically modified superhumans were created for a single purpose: war.
+During each friendly LEGIONARY operative's activation, it can perform either two Fight actions or two Shoot actions. If it's two Shoot actions, a bolt pistol, boltgun or tainted bolt pistol must be selected for at least one of them.
+Each friendly LEGIONARY operative can counteract regardless of its order.</description>
     </rule>
   </rules>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Pistola de plasma" hidden="false" id="4152-7e35-de30-0a31">
+    <selectionEntry type="upgrade" import="true" name="Plasma pistol" hidden="false" id="4152-7e35-de30-0a31">
       <profiles>
-        <profile name="⌖ Pistola de plasma (normal)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8b60-aaf4-023f-c126">
+        <profile name="⌖ Plasma pistol (standard)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8b60-aaf4-023f-c126">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Penetración 1</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Piercing 1</characteristic>
           </characteristics>
         </profile>
-        <profile name="⌖ Pistola de plasma (sobrecarga)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b2d4-b036-fc9a-eb04">
+        <profile name="⌖ Plasma pistol (supercharge)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b2d4-b036-fc9a-eb04">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Letal 5+, Penetración 1, Sobrecalentamiento</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Lethal 5+, Piercing 1, Hot</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -255,9 +215,9 @@ reaccionar sin importar cuál sea su orden.</description>
         <infoLink name="Piercing x" id="d4a5-0667-0167-07d9" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Bólter" hidden="false" id="9fc7-87dc-953b-b032">
+    <selectionEntry type="upgrade" import="true" name="Boltgun" hidden="false" id="9fc7-87dc-953b-b032">
       <profiles>
-        <profile name="⌖ Bólter" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="45c1-567d-ec9a-3cec">
+        <profile name="⌖ Boltgun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="45c1-567d-ec9a-3cec">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -267,14 +227,14 @@ reaccionar sin importar cuál sea su orden.</description>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Pistola bólter" hidden="false" id="46e2-ecec-2d84-30e1">
+    <selectionEntry type="upgrade" import="true" name="Bolt pistol" hidden="false" id="46e2-ecec-2d84-30e1">
       <profiles>
-        <profile name="⌖ Pistola bólter" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3d8c-39ec-5f63-06d5">
+        <profile name="⌖ Bolt pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3d8c-39ec-5f63-06d5">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8"</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8"</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -282,9 +242,9 @@ reaccionar sin importar cuál sea su orden.</description>
         <infoLink name="Range x" id="3894-1f0d-c6e0-e81c" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Puños" hidden="false" id="84ef-b6fd-f819-c3a7">
+    <selectionEntry type="upgrade" import="true" name="Fists" hidden="false" id="84ef-b6fd-f819-c3a7">
       <profiles>
-        <profile name="⚔ Puños" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="727d-7172-a727-bd1a">
+        <profile name="⚔ Fists" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="727d-7172-a727-bd1a">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -294,9 +254,9 @@ reaccionar sin importar cuál sea su orden.</description>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Espada sierra" hidden="false" id="dee4-f5fa-dd07-2e2a">
+    <selectionEntry type="upgrade" import="true" name="Chainsword" hidden="false" id="dee4-f5fa-dd07-2e2a">
       <profiles>
-        <profile name="⚔ Espada sierra" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="dede-f1db-0bd7-0578">
+        <profile name="⚔ Chainsword" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="dede-f1db-0bd7-0578">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -306,14 +266,14 @@ reaccionar sin importar cuál sea su orden.</description>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Pistola bólter corrompida" hidden="false" id="b214-d18a-a545-9985">
+    <selectionEntry type="upgrade" import="true" name="Tainted bolt pistol" hidden="false" id="b214-d18a-a545-9985">
       <profiles>
-        <profile name="⌖ Pistola bólter corrompida" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6cbd-09d4-35b9-f972">
+        <profile name="⌖ Tainted bolt pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6cbd-09d4-35b9-f972">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Desgarradora</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Rending</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -324,7 +284,7 @@ reaccionar sin importar cuál sea su orden.</description>
     </selectionEntry>
   </sharedSelectionEntries>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="LEGIONARIO CAMPEÓN ASPIRANTE" hidden="false" id="8ae9-fc9d-2fe7-a5b6">
+    <selectionEntry type="model" import="true" name="LEGIONARY ASPIRING CHAMPION" hidden="false" id="8ae9-fc9d-2fe7-a5b6">
       <constraints>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="bf06-8120-5929-d8aa" includeChildSelections="true" />
       </constraints>
@@ -346,7 +306,7 @@ reaccionar sin importar cuál sea su orden.</description>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="LEGIONARIO CAMPEÓN ASPIRANTE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="b6f5-a993-eca3-1015">
+        <profile name="LEGIONARY ASPIRING CHAMPION" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="b6f5-a993-eca3-1015">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -354,40 +314,39 @@ reaccionar sin importar cuál sea su orden.</description>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">15</characteristic>
           </characteristics>
         </profile>
-        <profile name="A ojos de los dioses" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0aed-2613-6448-dcc0">
+        <profile name="In the Eyes of the Gods" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0aed-2613-6448-dcc0">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez durante cada activación de este agente, si incapacita a un agente enemigo, suma 1 a su atributo LPA 
-hasta el final de esa activación.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once during each of this operative's activations, if it incapacitates an enemy operative, add 1 to its APL stat until the end of that activation.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink name="LEGIONARIO" hidden="false" id="e58e-76f9-f223-da7f" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="e58e-76f9-f223-da7f" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Leader" hidden="false" id="c6b0-8a1a-b624-543f" targetId="d999-8cad-8145-4efe" primary="true" />
         <categoryLink name="Chaos" hidden="false" id="41df-0d21-643e-259b" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="4755-f245-c81e-91ec" targetId="3873-6aee-38ef-34cd" primary="false" />
-        <categoryLink name="LEGIONARIO CAMPEÓN ASPIRANTE" hidden="false" id="e38a-507d-7a6f-c3a1" targetId="2b7f-b6c2-4207-154a" primary="false" />
+        <categoryLink name="LEGIONARY ASPIRING CHAMPION" hidden="false" id="e38a-507d-7a6f-c3a1" targetId="2b7f-b6c2-4207-154a" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="0091-2a72-dd4a-074e" hidden="false">
+        <selectionEntryGroup name="Ranged weapon" id="0091-2a72-dd4a-074e" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Pistola de plasma" hidden="false" id="3c0a-7420-a1f5-140a" type="selectionEntry" targetId="4152-7e35-de30-0a31" />
-            <entryLink import="true" name="Pistola bólter corrompida" hidden="false" id="2245-555f-c6b6-ac5a" type="selectionEntry" targetId="b214-d18a-a545-9985" />
+            <entryLink import="true" name="Plasma pistol" hidden="false" id="3c0a-7420-a1f5-140a" type="selectionEntry" targetId="4152-7e35-de30-0a31" />
+            <entryLink import="true" name="Tainted bolt pistol" hidden="false" id="2245-555f-c6b6-ac5a" type="selectionEntry" targetId="b214-d18a-a545-9985" />
           </entryLinks>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6760-ac00-a18c-5789-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6760-ac00-a18c-5789-max" />
           </constraints>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Arma cuerpo a cuerpo" id="2c39-07eb-993e-a05c" hidden="false">
+        <selectionEntryGroup name="Melee weapon" id="2c39-07eb-993e-a05c" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="69c2-fdbb-ebae-75f8-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="69c2-fdbb-ebae-75f8-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Puño de energía" hidden="false" id="87e2-7ae4-d60b-ccbd">
+            <selectionEntry type="upgrade" import="true" name="Power fist" hidden="false" id="87e2-7ae4-d60b-ccbd">
               <profiles>
-                <profile name="⚔ Puño de energía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="19dc-6650-7ac7-129f">
+                <profile name="⚔ Power fist" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="19dc-6650-7ac7-129f">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -400,14 +359,14 @@ hasta el final de esa activación.</characteristic>
                 <infoLink name="Brutal" id="fa2c-c64c-dee1-4289" hidden="false" type="rule" targetId="5151-5449-ca81-70ed" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Maza de energía" hidden="false" id="35bd-927f-9568-1f61">
+            <selectionEntry type="upgrade" import="true" name="Power maul" hidden="false" id="35bd-927f-9568-1f61">
               <profiles>
-                <profile name="⚔ Maza de energía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b31d-48bb-2d18-704a">
+                <profile name="⚔ Power maul" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b31d-48bb-2d18-704a">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Choque</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Shock</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -415,14 +374,14 @@ hasta el final de esa activación.</characteristic>
                 <infoLink name="Shock" id="bd30-b1dd-c4cd-a099" hidden="false" type="rule" targetId="c544-8d4c-4109-4eec" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Arma de energía" hidden="false" id="044e-0aca-bee2-b51d">
+            <selectionEntry type="upgrade" import="true" name="Power weapon" hidden="false" id="044e-0aca-bee2-b51d">
               <profiles>
-                <profile name="⚔ Arma de energía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="9e1a-63da-dd3e-c399">
+                <profile name="⚔ Power weapon" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="9e1a-63da-dd3e-c399">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -430,14 +389,14 @@ hasta el final de esa activación.</characteristic>
                 <infoLink name="Lethal x+" id="ef15-cd8c-43ab-4933" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Espada sierra corrompida" hidden="false" id="2bdd-c451-3c1b-4108">
+            <selectionEntry type="upgrade" import="true" name="Corrupted chainsword" hidden="false" id="2bdd-c451-3c1b-4108">
               <profiles>
-                <profile name="⚔ Espada sierra corrompida" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b6cc-33d5-1366-1db8">
+                <profile name="⚔ Corrupted chainsword" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b6cc-33d5-1366-1db8">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -449,10 +408,10 @@ hasta el final de esa activación.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="3723-6b68-10be-ccf5" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="3723-6b68-10be-ccf5" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LEGIONARIO ELEGIDO" hidden="false" id="4e27-cebc-49db-c879">
+    <selectionEntry type="model" import="true" name="LEGIONARY CHOSEN" hidden="false" id="4e27-cebc-49db-c879">
       <constraints>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="03d6-1ebe-e5a8-d3b4" includeChildSelections="true" />
       </constraints>
@@ -474,7 +433,7 @@ hasta el final de esa activación.</characteristic>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="LEGIONARIO ELEGIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="911c-1528-70f5-8a87">
+        <profile name="LEGIONARY CHOSEN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="911c-1528-70f5-8a87">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -482,56 +441,49 @@ hasta el final de esa activación.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">15</characteristic>
           </characteristics>
         </profile>
-        <profile name="Aura daemónica" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2e39-05e6-2fbf-b562">
+        <profile name="Daemonic Aura" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2e39-05e6-2fbf-b562">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que un agente enemigo realice una 
-acción de Retroceder estando en la zona de control de este 
-agente, puedes usar esta regla. Si lo haces, tira 1D6: con 3+, 
-ese agente enemigo no puede realizar dicha acción durante esa 
-activación o reacción (los PA gastados en ella se recuperan).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an enemy operative would perform a Fall Back action while within this operative's control range, you can use this rule. If you do, roll one D6: on a 3+, that enemy operative cannot perform that action during that activation or counteraction (any AP spent on it are refunded).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Engullir alma" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0282-5e0e-59dc-bbc0">
+        <profile name="Consume Soul" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0282-5e0e-59dc-bbc0">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Después de que este agente combata o 
-contraataque, si no ha resultado incapacitado pero ha 
-incapacitado a su vez a un agente enemigo durante esa 
-secuencia, recupera hasta 1D3+1 heridas perdidas.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">After this operative fights or retaliates, if it wasn't incapacitated but it incapacitated an enemy operative during that sequence, it regains up to D3+1 lost wounds.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink name="LEGIONARIO" hidden="false" id="55ab-a55e-bd0e-b2a1" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="55ab-a55e-bd0e-b2a1" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Leader" hidden="false" id="bb53-3495-76c8-2946" targetId="d999-8cad-8145-4efe" primary="true" />
         <categoryLink name="Chaos" hidden="false" id="530e-a0af-39d1-afbf" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="e321-88cf-3a22-822b" targetId="3873-6aee-38ef-34cd" primary="false" />
-        <categoryLink name="LEGIONARIO ELEGIDO" hidden="false" id="198c-bda8-f453-17d4" targetId="8320-ce93-a720-54a1" primary="false" />
+        <categoryLink name="LEGIONARY CHOSEN" hidden="false" id="198c-bda8-f453-17d4" targetId="8320-ce93-a720-54a1" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="1871-6556-232c-f1e5" hidden="false">
+        <selectionEntryGroup name="Ranged weapon" id="1871-6556-232c-f1e5" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9d5c-b767-2d3d-3cc2-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9d5c-b767-2d3d-3cc2-max" />
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Pistola de plasma" hidden="false" id="96cb-eaca-e888-411f" type="selectionEntry" targetId="4152-7e35-de30-0a31" />
-            <entryLink import="true" name="Pistola bólter corrompida" hidden="false" id="137b-dede-c131-b3f8" type="selectionEntry" targetId="b214-d18a-a545-9985" />
+            <entryLink import="true" name="Plasma pistol" hidden="false" id="96cb-eaca-e888-411f" type="selectionEntry" targetId="4152-7e35-de30-0a31" />
+            <entryLink import="true" name="Tainted bolt pistol" hidden="false" id="137b-dede-c131-b3f8" type="selectionEntry" targetId="b214-d18a-a545-9985" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Filo daemónico" hidden="false" id="75ec-7165-7505-4c2c">
+        <selectionEntry type="upgrade" import="true" name="Daemon blade" hidden="false" id="75ec-7165-7505-4c2c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4336-8da2-0180-e9c7-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4336-8da2-0180-e9c7-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Filo daemónico" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7928-0c32-d0de-dc55">
+            <profile name="⚔ Daemon blade" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7928-0c32-d0de-dc55">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/7</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -541,16 +493,16 @@ secuencia, recupera hasta 1D3+1 heridas perdidas.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="254c-752f-b750-ad79" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="254c-752f-b750-ad79" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LEGIONARIO UNGIDO" hidden="false" id="3d24-da36-1394-10ca">
+    <selectionEntry type="model" import="true" name="LEGIONARY ANOINTED" hidden="false" id="3d24-da36-1394-10ca">
       <categoryLinks>
-        <categoryLink name="LEGIONARIO" hidden="false" id="5729-d08b-86e2-5b19" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="5729-d08b-86e2-5b19" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Operative" hidden="false" id="c30a-97a5-0297-0147" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Chaos" hidden="false" id="038e-bce8-69cc-da6a" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="4451-ffb6-4bd0-702f" targetId="3873-6aee-38ef-34cd" primary="false" />
-        <categoryLink name="LEGIONARIO UNGIDO" hidden="false" id="1f82-d61e-027f-49d3" targetId="41a6-7d86-9371-2685" primary="false" />
+        <categoryLink name="LEGIONARY ANOINTED" hidden="false" id="1f82-d61e-027f-49d3" targetId="41a6-7d86-9371-2685" primary="false" />
       </categoryLinks>
       <constraints>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="6730-bdb4-a9b3-9486" includeChildSelections="true" />
@@ -563,7 +515,7 @@ secuencia, recupera hasta 1D3+1 heridas perdidas.</characteristic>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="LEGIONARIO UNGIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0cdf-5bba-59f8-5370">
+        <profile name="LEGIONARY ANOINTED" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0cdf-5bba-59f8-5370">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -573,27 +525,27 @@ secuencia, recupera hasta 1D3+1 heridas perdidas.</characteristic>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Pistola bólter" hidden="false" id="53cd-f114-aefd-a7b6" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
+        <entryLink import="true" name="Bolt pistol" hidden="false" id="53cd-f114-aefd-a7b6" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cf64-9adf-71ea-4e8e-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cf64-9adf-71ea-4e8e-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="9be2-41f6-8735-cf13" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="9be2-41f6-8735-cf13" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Garra daemónica" hidden="false" id="0cdc-952b-96bf-e231">
+        <selectionEntry type="upgrade" import="true" name="Daemonic claw" hidden="false" id="0cdc-952b-96bf-e231">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8f3c-bb3c-30f4-604a-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8f3c-bb3c-30f4-604a-max" />
           </constraints>
           <profiles>
-            <profile name="Garra daemónica" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="42fd-f761-07ff-0a65">
+            <profile name="Daemonic claw" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="42fd-f761-07ff-0a65">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -601,23 +553,14 @@ secuencia, recupera hasta 1D3+1 heridas perdidas.</characteristic>
             <infoLink name="Rending" id="bc34-8173-d8cf-b763" hidden="false" type="rule" targetId="b903-6f79-129d-4ec9" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Liberar daemon" hidden="false" id="ea85-c53f-453e-661f">
+        <selectionEntry type="upgrade" import="true" name="Unleash Daemon" hidden="false" id="ea85-c53f-453e-661f">
           <profiles>
-            <profile name="Liberar daemon" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="c477-ad46-247d-6bc5">
+            <profile name="Unleash Daemon" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="c477-ad46-247d-6bc5">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por batalla, cuando este agente sea activado, puedes usar esta regla. Si lo haces, hasta el final de la batalla:
-• Este agente no puede realizar la acción de Recoger 
-marcador o acciones de misión (salvo Operar portillo). 
-Si está llevando un marcador, debe realizar inmediatamente 
-una acción de Colocar marcador por 0PA (esto tiene 
-preferencia sobre todas las demás reglas).
-• Los Daños normales y críticos de 4 o más infligen 1 daño 
-menos a este agente. Si este agente tiene la clave NURGLE, 
-no puedes reducir el daño de un dado de ataque en más de 1. 
-Es decir, no puedes usar ambas reglas para reducir un Daño 
-Normal de 4 o más en 2 puntos.
-• Su garra daemónica tiene las reglas de armas Incesante y 
-Letal 5+.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per battle, when this operative is activated, you can use this rule. If you do, until the end of the battle:
+• This operative cannot perform the Pick Up Marker or mission actions (excluding Operate Hatch). If it's carrying a marker, it must immediately perform a Place Marker action for 0AP (this takes precedence over all other rules).
+• Normal and critical Dmg of 4 or more inflicts 1 less damage on this operative. If this operative has the NURGLE keyword, you cannot reduce the damage of an attack dice by more than 1. In other words, you cannot use both rules to reduce Normal Dmg of 4 or more by 2.
+• Its daemonic claw has the Ceaseless and Lethal 5+ weapon rules.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -632,14 +575,14 @@ Letal 5+.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LEGIONARIO ACÓLITO FUEGOIMPÍO" hidden="false" id="1810-5d8e-f0b6-e4e2">
+    <selectionEntry type="model" import="true" name="LEGIONARY BALEFIRE ACOLYTE" hidden="false" id="1810-5d8e-f0b6-e4e2">
       <categoryLinks>
-        <categoryLink name="LEGIONARIO" hidden="false" id="22da-ac9c-d398-3dd3" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="22da-ac9c-d398-3dd3" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Operative" hidden="false" id="42f0-b548-0e63-87a8" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Chaos" hidden="false" id="ec00-f230-43b4-c766" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="4468-b836-b956-199a" targetId="3873-6aee-38ef-34cd" primary="false" />
         <categoryLink name="Psyker" hidden="false" id="9ee9-db29-384b-fac0" targetId="6f95-9b94-d661-3243" primary="false" />
-        <categoryLink name="LEGIONARIO ACÓLITO FUEGOIMPÍO" hidden="false" id="d50e-1b78-7e2f-64fa" targetId="a90b-caf0-1a9f-0305" primary="false" />
+        <categoryLink name="LEGIONARY BALEFIRE ACOLYTE" hidden="false" id="d50e-1b78-7e2f-64fa" targetId="a90b-caf0-1a9f-0305" primary="false" />
       </categoryLinks>
       <constraints>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="713f-41fc-6b26-8487" includeChildSelections="true" />
@@ -652,7 +595,7 @@ Letal 5+.</characteristic>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="LEGIONARIO ACÓLITO FUEGOIMPÍO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="f0f0-95e0-2d3f-10ab">
+        <profile name="LEGIONARY BALEFIRE ACOLYTE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="f0f0-95e0-2d3f-10ab">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -662,23 +605,23 @@ Letal 5+.</characteristic>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Pistola bólter" hidden="false" id="ac5c-15d0-d6d2-6a32" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
+        <entryLink import="true" name="Bolt pistol" hidden="false" id="ac5c-15d0-d6d2-6a32" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5467-3825-a784-69f7-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5467-3825-a784-69f7-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="af83-c982-7ea2-50f7" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="af83-c982-7ea2-50f7" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Estallido ígneo" hidden="false" id="5fd0-f05d-72d0-7b6e">
+        <selectionEntry type="upgrade" import="true" name="Fireblast" hidden="false" id="5fd0-f05d-72d0-7b6e">
           <profiles>
-            <profile name="⌖ Estallido ígneo" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d87d-66f8-00fc-b29c">
+            <profile name="⌖ Fireblast" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d87d-66f8-00fc-b29c">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 2", 1" Devastadora 1, Saturación, Psíquica</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 2", 1" Devastating 1, Saturate, Psychic</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -692,58 +635,58 @@ Letal 5+.</characteristic>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a519-a10c-bc8e-4d19-max" />
           </constraints>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Drenaje vital" hidden="false" id="6574-d1f6-c7da-0ff6">
+        <selectionEntry type="upgrade" import="true" name="Life drain" hidden="false" id="6574-d1f6-c7da-0ff6">
           <profiles>
-            <profile name="⌖ Drenaje vital" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4bf6-3bce-e5b2-d4a4">
+            <profile name="⌖ Life drain" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4bf6-3bce-e5b2-d4a4">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Saturación, Psíquica, Drenar vida*</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Saturate, Psychic, Drain Life*</characteristic>
               </characteristics>
             </profile>
           </profiles>
           <infoLinks>
             <infoLink name="Saturate" id="a233-5ad4-5802-a67d" hidden="false" type="rule" targetId="3c10-2d52-d1ac-b0f6" />
-            <infoLink name="*Drenar vida" id="59e6-f214-d189-9c45" hidden="false" type="rule" targetId="d75f-6c44-3bd7-287a" />
+            <infoLink name="*Drain Life" id="59e6-f214-d189-9c45" hidden="false" type="rule" targetId="d75f-6c44-3bd7-287a" />
           </infoLinks>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a4f8-477c-0433-cb48-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a4f8-477c-0433-cb48-max" />
           </constraints>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Daga impía" hidden="false" id="5f38-2800-c5da-2361">
+        <selectionEntry type="upgrade" import="true" name="Unholy dagger" hidden="false" id="5f38-2800-c5da-2361">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1f33-9d81-2cf9-fc9f-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f33-9d81-2cf9-fc9f-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Daga impía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3d1c-f17e-af91-3d8e">
+            <profile name="⚔ Unholy dagger" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3d1c-f17e-af91-3d8e">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora, Psíquica, Drenar vida*</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending, Psychic, Drain Life*</characteristic>
               </characteristics>
             </profile>
           </profiles>
           <infoLinks>
             <infoLink name="Rending" id="a57b-0d0e-51f2-cbd3" hidden="false" type="rule" targetId="b903-6f79-129d-4ec9" />
-            <infoLink name="*Drenar vida" id="8768-e2fb-a3ae-aac0" hidden="false" type="rule" targetId="d75f-6c44-3bd7-287a" />
+            <infoLink name="*Drain Life" id="8768-e2fb-a3ae-aac0" hidden="false" type="rule" targetId="d75f-6c44-3bd7-287a" />
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LEGIONARIO CARNICERO" hidden="false" id="6fa8-4df7-5a15-52b7">
+    <selectionEntry type="model" import="true" name="LEGIONARY BUTCHER" hidden="false" id="6fa8-4df7-5a15-52b7">
       <categoryLinks>
-        <categoryLink name="LEGIONARIO" hidden="false" id="3460-7d54-650f-1f3a" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="3460-7d54-650f-1f3a" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Operative" hidden="false" id="d56f-d831-0368-558d" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Chaos" hidden="false" id="3f1b-7505-f80e-fb49" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="53f7-2303-60d0-fa77" targetId="3873-6aee-38ef-34cd" primary="false" />
-        <categoryLink name="LEGIONARIO CARNICERO" hidden="false" id="5f3b-ddc6-d70f-7240" targetId="677e-1d5f-79d9-0acf" primary="false" />
+        <categoryLink name="LEGIONARY BUTCHER" hidden="false" id="5f3b-ddc6-d70f-7240" targetId="677e-1d5f-79d9-0acf" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="LEGIONARIO CARNICERO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="cd1c-548e-cfd2-7529">
+        <profile name="LEGIONARY BUTCHER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="cd1c-548e-cfd2-7529">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -751,32 +694,26 @@ Letal 5+.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">14</characteristic>
           </characteristics>
         </profile>
-        <profile name="Acometida devastadora" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="f97b-ab5e-7c54-b013">
+        <profile name="Devastating Onslaught" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="f97b-ab5e-7c54-b013">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">• Siempre que este agente combata o contraataque, los agentes 
-enemigos no pueden apoyar. 
-• Al final de la activación o reacción de cada agente enemigo, 
-puedes elegir a un agente enemigo a 2" o menos de este 
-agente. Este agente puede realizar una acción libre de Cargar 
-(para ello, puedes cambiar su orden a Trabarse), pero no 
-puede moverse más de 2" y debe terminar dicho movimiento 
-en la zona de control del agente enemigo elegido.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">• Whenever this operative is fighting or retaliating, enemy operatives cannot assist.
+• At the end of each enemy operative's activation or counteraction, you can select one enemy operative within 2" of this operative. This operative can perform a free Charge action (you can change its order to Engage to do so), but it cannot move more than 2" and must end that move within the selected enemy operative's control range.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Pistola bólter" hidden="false" id="aaff-fef4-f920-673c" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
+        <entryLink import="true" name="Bolt pistol" hidden="false" id="aaff-fef4-f920-673c" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0dcd-780b-06ee-e312-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0dcd-780b-06ee-e312-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="ee7a-d0fe-0a78-d84a" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="ee7a-d0fe-0a78-d84a" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Hacha sierra a dos manos" hidden="false" id="23d4-a218-c2a2-c949">
+        <selectionEntry type="upgrade" import="true" name="Double-handed chain axe" hidden="false" id="23d4-a218-c2a2-c949">
           <profiles>
-            <profile name="⚔ Hacha sierra a dos manos" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="edfb-6f76-dcf5-1d0a">
+            <profile name="⚔ Double-handed chain axe" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="edfb-6f76-dcf5-1d0a">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -805,16 +742,16 @@ en la zona de control del agente enemigo elegido.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LEGIONARIO TIRADOR" hidden="false" id="6d6d-5c29-6950-8ee8">
+    <selectionEntry type="model" import="true" name="LEGIONARY GUNNER" hidden="false" id="6d6d-5c29-6950-8ee8">
       <categoryLinks>
-        <categoryLink name="LEGIONARIO" hidden="false" id="4b91-faeb-572d-a8c8" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="4b91-faeb-572d-a8c8" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Operative" hidden="false" id="51fe-5943-1afe-57ce" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Chaos" hidden="false" id="4288-8949-6ce6-c8ce" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="9309-a037-4d51-3479" targetId="3873-6aee-38ef-34cd" primary="false" />
         <categoryLink name="Gunner" hidden="false" id="687a-c09e-5ae4-1c3d" targetId="3033-7558-d28f-53cf" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="LEGIONARIO TIRADOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="77c4-2b29-d766-32c2">
+        <profile name="LEGIONARY GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="77c4-2b29-d766-32c2">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -824,20 +761,20 @@ en la zona de control del agente enemigo elegido.</characteristic>
         </profile>
       </profiles>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma" id="5847-bbea-a7d2-5534" hidden="false">
+        <selectionEntryGroup name="Weapon" id="5847-bbea-a7d2-5534" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c884-f8d1-d8c5-eb22-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c884-f8d1-d8c5-eb22-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Lanzallamas" hidden="false" id="7009-5fa7-3b83-2b8e">
+            <selectionEntry type="upgrade" import="true" name="Flamer" hidden="false" id="7009-5fa7-3b83-2b8e">
               <profiles>
-                <profile name="⌖ Lanzallamas" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="93af-4372-3015-33fe">
+                <profile name="⌖ Flamer" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="93af-4372-3015-33fe">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Ráfaga 2", Saturación</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Torrent 2", Saturate</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -847,14 +784,14 @@ en la zona de control del agente enemigo elegido.</characteristic>
                 <infoLink name="Torrent x" id="087d-5d0d-a454-bf0d" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Rifle de fusión" hidden="false" id="e0d4-f2e0-73cf-9d1e">
+            <selectionEntry type="upgrade" import="true" name="Meltagun" hidden="false" id="e0d4-f2e0-73cf-9d1e">
               <profiles>
-                <profile name="⌖ Rifle de fusión" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0934-a0cf-5678-4799">
+                <profile name="⌖ Meltagun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0934-a0cf-5678-4799">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">6/3</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6", Devastadora 4, Penetración 2</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6", Devastating 4, Piercing 2</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -864,22 +801,22 @@ en la zona de control del agente enemigo elegido.</characteristic>
                 <infoLink name="Range x" id="0274-56de-6ed1-6bc7" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Rifle de plasma" hidden="false" id="7efb-02ad-7a86-49c0">
+            <selectionEntry type="upgrade" import="true" name="Plasma gun" hidden="false" id="7efb-02ad-7a86-49c0">
               <profiles>
-                <profile name="⌖ Rifle de plasma (normal)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="198a-61ea-f82b-ef43">
+                <profile name="⌖ Plasma gun (standard)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="198a-61ea-f82b-ef43">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Rifle de plasma (sobrecarga)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b88f-bbe1-bfd9-6a24">
+                <profile name="⌖ Plasma gun (supercharge)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b88f-bbe1-bfd9-6a24">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/6</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+, Penetración 1, Sobrecalentamiento</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+, Piercing 1, Hot</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -893,19 +830,19 @@ en la zona de control del agente enemigo elegido.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink import="true" name="Pistola bólter" hidden="false" id="fa8f-2383-4cfe-1a39" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
+        <entryLink import="true" name="Bolt pistol" hidden="false" id="fa8f-2383-4cfe-1a39" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f6d6-67f3-defc-311b-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f6d6-67f3-defc-311b-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Puños" hidden="false" id="2829-bdb6-3b60-7728" type="selectionEntry" targetId="84ef-b6fd-f819-c3a7">
+        <entryLink import="true" name="Fists" hidden="false" id="2829-bdb6-3b60-7728" type="selectionEntry" targetId="84ef-b6fd-f819-c3a7">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7852-a114-1569-a919-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7852-a114-1569-a919-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="e80f-e749-52b5-0f57" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="e80f-e749-52b5-0f57" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
       </entryLinks>
       <modifiers>
         <modifier type="set" value="1" field="7bba-d49a-31bf-286d">
@@ -918,16 +855,16 @@ en la zona de control del agente enemigo elegido.</characteristic>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="7bba-d49a-31bf-286d" includeChildSelections="true" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LEGIONARIO TIRADOR PESADO" hidden="false" id="29c6-47a5-8f36-47e0">
+    <selectionEntry type="model" import="true" name="LEGIONARY HEAVY GUNNER" hidden="false" id="29c6-47a5-8f36-47e0">
       <categoryLinks>
-        <categoryLink name="LEGIONARIO" hidden="false" id="c630-b8ca-d4a2-ab02" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="c630-b8ca-d4a2-ab02" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Operative" hidden="false" id="7056-662a-e302-151b" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Chaos" hidden="false" id="1841-83e4-23cb-3963" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="bbac-45b6-ed4a-727f" targetId="3873-6aee-38ef-34cd" primary="false" />
         <categoryLink name="Heavy Gunner" hidden="false" id="5d7f-51ac-bc9f-aa1d" targetId="73b9-55cd-a334-d65c" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="LEGIONARIO TIRADOR PESADO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="5a6d-6d88-5edd-7762">
+        <profile name="LEGIONARY HEAVY GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="5a6d-6d88-5edd-7762">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -937,28 +874,28 @@ en la zona de control del agente enemigo elegido.</characteristic>
         </profile>
       </profiles>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma pesada" id="a916-cfc5-5f78-4f40" hidden="false">
+        <selectionEntryGroup name="Heavy weapon" id="a916-cfc5-5f78-4f40" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="466c-18ea-2b18-33b0-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="466c-18ea-2b18-33b0-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Bólter pesado" hidden="false" id="4a98-34df-527e-e8c7">
+            <selectionEntry type="upgrade" import="true" name="Heavy bolter" hidden="false" id="4a98-34df-527e-e8c7">
               <profiles>
-                <profile name="⌖ Bólter pesado (concentrado)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0640-b3eb-8d9b-7c39">
+                <profile name="⌖ Heavy bolter (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0640-b3eb-8d9b-7c39">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Críticos de penetración 1, Pesada (solo Reposicionarse)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing Crits 1, Heavy (Reposition only)</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Bólter pesado (barrido)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6265-6e19-c6d7-9bf5">
+                <profile name="⌖ Heavy bolter (sweeping)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6265-6e19-c6d7-9bf5">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Críticos de penetración 1, Pesada (solo Reposicionarse), Ráfaga 1"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing Crits 1, Heavy (Reposition only), Torrent 1"</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -968,22 +905,22 @@ en la zona de control del agente enemigo elegido.</characteristic>
                 <infoLink name="Torrent x" id="eabb-6572-239f-35ab" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Lanzamisiles" hidden="false" id="1d95-6a36-cff4-ea42">
+            <selectionEntry type="upgrade" import="true" name="Missile launcher" hidden="false" id="1d95-6a36-cff4-ea42">
               <profiles>
-                <profile name="⌖ Lanzamisiles (frag)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5aa5-bc90-7097-9b25">
+                <profile name="⌖ Missile launcher (frag)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5aa5-bc90-7097-9b25">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 2", Pesada (solo Reposicionarse)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 2", Heavy (Reposition only)</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Lanzamisiles (perforante)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="430a-34c7-5033-7f49">
+                <profile name="⌖ Missile launcher (krak)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="430a-34c7-5033-7f49">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/7</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1, Pesada (solo Reposicionarse)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1, Heavy (Reposition only)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -993,22 +930,22 @@ en la zona de control del agente enemigo elegido.</characteristic>
                 <infoLink name="Piercing x" id="5be7-1ed8-c3d1-281d" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Cañón ametrallador Segador" hidden="false" id="67d9-f20f-15e7-3bed">
+            <selectionEntry type="upgrade" import="true" name="Reaper chaincannon" hidden="false" id="67d9-f20f-15e7-3bed">
               <profiles>
-                <profile name="⌖ Cañón ametrallador Segador (concentrado)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b186-20d6-17bb-e3ea">
+                <profile name="⌖ Reaper chaincannon (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b186-20d6-17bb-e3ea">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Castigadora, Incesante, Pesada (solo Reposicionarse)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Punishing, Ceaseless, Heavy (Reposition only)</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Cañón ametrallador Segador (barrido)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0c72-8f2d-12e6-1293">
+                <profile name="⌖ Reaper chaincannon (sweeping)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0c72-8f2d-12e6-1293">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Castigadora, Incesante, Pesada (solo Reposicionarse), Ráfaga 2</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Punishing, Ceaseless, Heavy (Reposition only), Torrent 2</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -1023,19 +960,19 @@ en la zona de control del agente enemigo elegido.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink import="true" name="Pistola bólter" hidden="false" id="6305-1ee8-4a33-c000" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
+        <entryLink import="true" name="Bolt pistol" hidden="false" id="6305-1ee8-4a33-c000" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="802b-1412-93f6-c1d0-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="802b-1412-93f6-c1d0-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Puños" hidden="false" id="58af-f75d-6659-52b3" type="selectionEntry" targetId="84ef-b6fd-f819-c3a7">
+        <entryLink import="true" name="Fists" hidden="false" id="58af-f75d-6659-52b3" type="selectionEntry" targetId="84ef-b6fd-f819-c3a7">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1e61-c9ff-3c2c-c478-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1e61-c9ff-3c2c-c478-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="fe3d-5dec-b10c-933b" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="fe3d-5dec-b10c-933b" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
       </entryLinks>
       <modifiers>
         <modifier type="set" value="1" field="2e1c-bd27-6ecb-1009">
@@ -1048,16 +985,16 @@ en la zona de control del agente enemigo elegido.</characteristic>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="2e1c-bd27-6ecb-1009" includeChildSelections="true" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LEGIONARIO PORTADOR DEL ICONO" hidden="false" id="74f8-4e7e-8658-961b">
+    <selectionEntry type="model" import="true" name="LEGIONARY ICON BEARER" hidden="false" id="74f8-4e7e-8658-961b">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="1ab6-15ce-df47-141f" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="LEGIONARIO" hidden="false" id="755c-02b2-a079-365d" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="755c-02b2-a079-365d" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Chaos" hidden="false" id="5b6b-51ff-6210-612b" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="b662-5573-0cba-10c5" targetId="3873-6aee-38ef-34cd" primary="false" />
-        <categoryLink name="Portador del icono" hidden="false" id="d9c6-4c53-4c1f-878f" targetId="ec5b-63d1-e375-3cc4" primary="false" />
+        <categoryLink name="Icon Bearer" hidden="false" id="d9c6-4c53-4c1f-878f" targetId="ec5b-63d1-e375-3cc4" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="LEGIONARIO PORTADOR DEL ICONO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0fb1-b62a-f764-310d">
+        <profile name="LEGIONARY ICON BEARER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0fb1-b62a-f764-310d">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -1065,22 +1002,14 @@ en la zona de control del agente enemigo elegido.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">14</characteristic>
           </characteristics>
         </profile>
-        <profile name="Portador del icono" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3ebe-695e-9eb8-3857">
+        <profile name="Icon Bearer" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3ebe-695e-9eb8-3857">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Al determinar el control de un marcador, 
-trata el atributo LPA de este agente como si fuese 1 mayor de lo 
-que es. Ten en cuenta que esto no es un cambio al atributo LPA, 
-por lo que cualquier cambio es acumulativo con esto.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">When determining control of a marker, treat this operative's APL stat as 1 higher than it is. Note that this isn't a change to the APL stat, so any changes are cumulative with this.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Favor de los Dioses Oscuros" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="50f8-7f4f-e5c2-0add">
+        <profile name="Favour of the Dark Gods" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="50f8-7f4f-e5c2-0add">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">En el paso de Preparación de 
-cada fase de estrategia, si este agente controla un marcador de 
-objetivo que no ha sido mancillado, ese marcador se considera 
-mancillado durante la batalla y ganas 1PM. Si algún agente 
-(amigo o enemigo) ha mancillado un marcador de objetivo, no 
-puedes mancillar dicho marcador de objetivo.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">In the Ready step of each Strategy phase, if this operative controls an objective marker that hasn't been desecrated, that marker is desecrated for the battle and you gain 1CP. If any operative (friendly or enemy) has desecrated an objective marker, you cannot desecrate that objective marker.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -1095,24 +1024,24 @@ puedes mancillar dicho marcador de objetivo.</characteristic>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="c0d7-9f0a-127b-9e33" includeChildSelections="true" />
       </constraints>
       <entryLinks>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="9952-a45f-fa3e-622f" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="9952-a45f-fa3e-622f" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armas" id="b93c-a42b-f8b6-8463" hidden="false">
+        <selectionEntryGroup name="Weapons" id="b93c-a42b-f8b6-8463" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="54d4-3ea2-b6a1-634c-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="54d4-3ea2-b6a1-634c-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Bólter; Puños" hidden="false" id="bceb-b887-bbd6-68c0">
+            <selectionEntry type="upgrade" import="true" name="Boltgun; Fists" hidden="false" id="bceb-b887-bbd6-68c0">
               <entryLinks>
-                <entryLink import="true" name="Bólter" hidden="false" id="a776-a470-31c5-3ab2" type="selectionEntry" targetId="9fc7-87dc-953b-b032">
+                <entryLink import="true" name="Boltgun" hidden="false" id="a776-a470-31c5-3ab2" type="selectionEntry" targetId="9fc7-87dc-953b-b032">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0588-d713-bb11-eebb-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0588-d713-bb11-eebb-max" />
                   </constraints>
                 </entryLink>
-                <entryLink import="true" name="Puños" hidden="false" id="5102-de64-4e4a-5717" type="selectionEntry" targetId="84ef-b6fd-f819-c3a7">
+                <entryLink import="true" name="Fists" hidden="false" id="5102-de64-4e4a-5717" type="selectionEntry" targetId="84ef-b6fd-f819-c3a7">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="675a-0349-755d-0770-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="675a-0349-755d-0770-max" />
@@ -1120,15 +1049,15 @@ puedes mancillar dicho marcador de objetivo.</characteristic>
                 </entryLink>
               </entryLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Pistola bólter; Espada sierra" hidden="false" id="5a0e-bed8-f613-52d8">
+            <selectionEntry type="upgrade" import="true" name="Bolt pistol; Chainsword" hidden="false" id="5a0e-bed8-f613-52d8">
               <entryLinks>
-                <entryLink import="true" name="Pistola bólter" hidden="false" id="2aaa-aa2a-ee8d-9825" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
+                <entryLink import="true" name="Bolt pistol" hidden="false" id="2aaa-aa2a-ee8d-9825" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5bff-6e86-4e87-c4d8-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5bff-6e86-4e87-c4d8-max" />
                   </constraints>
                 </entryLink>
-                <entryLink import="true" name="Espada sierra" hidden="false" id="b229-ea77-b264-5c6e" type="selectionEntry" targetId="dee4-f5fa-dd07-2e2a">
+                <entryLink import="true" name="Chainsword" hidden="false" id="b229-ea77-b264-5c6e" type="selectionEntry" targetId="dee4-f5fa-dd07-2e2a">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c1c1-8261-8c1f-ae76-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c1c1-8261-8c1f-ae76-max" />
@@ -1140,17 +1069,17 @@ puedes mancillar dicho marcador de objetivo.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LEGIONARIO LACERADOR" hidden="false" id="4a77-a39e-aa76-ee62">
+    <selectionEntry type="model" import="true" name="LEGIONARY SHRIVETALON" hidden="false" id="4a77-a39e-aa76-ee62">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="9880-0169-7e07-0726" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="LEGIONARIO" hidden="false" id="709b-b2dd-1bb3-bfa3" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="709b-b2dd-1bb3-bfa3" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Chaos" hidden="false" id="d3cc-ac71-e80e-bcf6" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="da47-9948-1543-8f40" targetId="3873-6aee-38ef-34cd" primary="false" />
-        <categoryLink name="LEGIONARIO LACERADOR" hidden="false" id="318b-e114-896d-dfe4" targetId="611f-8cd1-5100-d38f" primary="false" />
+        <categoryLink name="LEGIONARY SHRIVETALON" hidden="false" id="318b-e114-896d-dfe4" targetId="611f-8cd1-5100-d38f" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="ce17-f40a-158d-b911" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
-        <entryLink import="true" name="Pistola bólter" hidden="false" id="b72e-0749-4c50-4313" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="ce17-f40a-158d-b911" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="Bolt pistol" hidden="false" id="b72e-0749-4c50-4313" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ba58-60af-0648-1b38-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ba58-60af-0648-1b38-max" />
@@ -1168,7 +1097,7 @@ puedes mancillar dicho marcador de objetivo.</characteristic>
         </modifier>
       </modifiers>
       <profiles>
-        <profile name="LEGIONARIO LACERADOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="75ed-b1a5-d6b0-b6d7">
+        <profile name="LEGIONARY SHRIVETALON" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="75ed-b1a5-d6b0-b6d7">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -1176,56 +1105,38 @@ puedes mancillar dicho marcador de objetivo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">14</characteristic>
           </characteristics>
         </profile>
-        <profile name="Reflejos feroces" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9823-702e-e90b-7e83">
+        <profile name="Ferocious Reflexes" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9823-702e-e90b-7e83">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que este agente contraataque, tú 
-resuelves el primer dado de ataque (es decir, el defensor antes 
-que el atacante).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is retaliating, you resolve the first attack dice (i.e. defender before attacker).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Desmembramiento horripilante" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="6028-c95a-b1db-149f">
+        <profile name="Horrific Dismemberment" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="6028-c95a-b1db-149f">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que este agente 
-incapacite a un agente enemigo al combatir o contraatacar, 
-elige otro agente enemigo distinto a 3" o menos de él y visible 
-para él, o a 3" o menos del agente enemigo incapacitado. Resta 
-1 al atributo LPA de ese agente enemigo hasta el final de su 
-siguiente activación.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative incapacitates an enemy operative while fighting or retaliating, select one other enemy operative visible to and within 3" of it, or within 3" of the incapacitated enemy operative. Subtract 1 from that enemy operative's APL stat until the end of its next activation.</characteristic>
           </characteristics>
         </profile>
-        <profile name="MARCA MACABRA (2PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="e2ff-6356-2a45-d22b">
+        <profile name="GRIM MARK (2AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="e2ff-6356-2a45-d22b">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Coloca tu marcador Macabro en la zona de control de 
-este agente.
-• Siempre que un agente enemigo se encuentre a 3" o menos de 
-tu marcador Macabro, tu oponente debe gastar 1 PA adicional 
-para que ese agente enemigo realice la acción de Recoger 
-marcador o acciones de misión.
-• Al determinar el control de un marcador, el atributo LPA total 
-de los agentes enemigos que lo disputan se considera como 
-si fuese 1 menos, si al menos uno de esos agentes enemigos 
-se encuentra a 3" o menos de tu marcador Macabro. Ten en 
-cuenta que esto no es un cambio al atributo LPA, por lo que 
-cualquier cambio es acumulativo con esto.
- Este agente solo puede realizar esta acción una vez por 
-batalla, y no puede realizarla si se encuentra en la zona de 
-control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Place your Grim marker within this operative's control range.
+• Whenever an enemy operative is within 3" of your Grim marker, your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker or mission actions.
+• When determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3" of your Grim marker. Note that this isn't a change to the APL stat, so any changes are cumulative with this.
+This operative can only perform this action once per battle, and cannot perform it while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Filos de desollar" hidden="false" id="25c9-c0d8-af72-ae8e">
+        <selectionEntry type="upgrade" import="true" name="Flensing blades" hidden="false" id="25c9-c0d8-af72-ae8e">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a6ac-590a-7b90-1518-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a6ac-590a-7b90-1518-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Filos de desollar" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e801-7cc0-67e1-7962">
+            <profile name="⚔ Flensing blades" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e801-7cc0-67e1-7962">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1235,19 +1146,19 @@ control de un agente enemigo.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LEGIONARIO COMBATIENTE" hidden="false" id="3c72-137f-c8ab-2a63">
+    <selectionEntry type="model" import="true" name="LEGIONARY WARRIOR" hidden="false" id="3c72-137f-c8ab-2a63">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="e806-5ec3-3c1b-fe4b" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="LEGIONARIO" hidden="false" id="6c6a-1fe2-e8a8-fbd3" targetId="2a82-4a92-7bdc-def0" primary="false" />
+        <categoryLink name="LEGIONARY" hidden="false" id="6c6a-1fe2-e8a8-fbd3" targetId="2a82-4a92-7bdc-def0" primary="false" />
         <categoryLink name="Chaos" hidden="false" id="4fcf-1d02-830d-3dcb" targetId="13fe-a54f-f2f2-f034" primary="false" />
         <categoryLink name="Heretic Astartes" hidden="false" id="5907-c54d-1960-5f31" targetId="3873-6aee-38ef-34cd" primary="false" />
         <categoryLink name="Warrior" hidden="false" id="224e-aa28-c9bc-8a49" targetId="2b69-f2aa-bd5c-70b2" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="MARCAS DEL CAOS" hidden="false" id="5ae0-93cf-22b5-d551" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
+        <entryLink import="true" name="MARKS OF CHAOS" hidden="false" id="5ae0-93cf-22b5-d551" type="selectionEntryGroup" targetId="d798-f160-fc6d-f2fd" />
       </entryLinks>
       <profiles>
-        <profile name="LEGIONARIO COMBATIENTE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="85a1-483e-0713-fe4d">
+        <profile name="LEGIONARY WARRIOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="85a1-483e-0713-fe4d">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -1255,30 +1166,28 @@ control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">14</characteristic>
           </characteristics>
         </profile>
-        <profile name="Pacto infernal" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="7eea-f104-0ac3-a69c">
+        <profile name="Infernal Pact" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="7eea-f104-0ac3-a69c">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por batalla, cuando un agente 
-COMBATIENTE LEGIONARIO amigo se active, puedes 
-usar esta regla. Si lo haces, cambia su clave Marcas del Caos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per battle, when a friendly LEGIONARY WARRIOR operative is activated, you can use this rule. If you do, change its Marks of Chaos keyword.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armas" id="7098-41b7-e57d-b259" hidden="false">
+        <selectionEntryGroup name="Weapons" id="7098-41b7-e57d-b259" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4b4c-685f-c298-50d3-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4b4c-685f-c298-50d3-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Bólter; Puños" hidden="false" id="c0b1-91cd-85ee-50c5">
+            <selectionEntry type="upgrade" import="true" name="Boltgun; Fists" hidden="false" id="c0b1-91cd-85ee-50c5">
               <entryLinks>
-                <entryLink import="true" name="Bólter" hidden="false" id="9b7d-113b-c5e0-785a" type="selectionEntry" targetId="9fc7-87dc-953b-b032">
+                <entryLink import="true" name="Boltgun" hidden="false" id="9b7d-113b-c5e0-785a" type="selectionEntry" targetId="9fc7-87dc-953b-b032">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cb4c-131a-57dc-49a0-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb4c-131a-57dc-49a0-max" />
                   </constraints>
                 </entryLink>
-                <entryLink import="true" name="Puños" hidden="false" id="8f07-a617-8633-3150" type="selectionEntry" targetId="84ef-b6fd-f819-c3a7">
+                <entryLink import="true" name="Fists" hidden="false" id="8f07-a617-8633-3150" type="selectionEntry" targetId="84ef-b6fd-f819-c3a7">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="03c5-fb22-596d-3f74-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="03c5-fb22-596d-3f74-max" />
@@ -1286,15 +1195,15 @@ usar esta regla. Si lo haces, cambia su clave Marcas del Caos.</characteristic>
                 </entryLink>
               </entryLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Pistola bólter; Espada sierra" hidden="false" id="4155-a923-6cfe-7541">
+            <selectionEntry type="upgrade" import="true" name="Bolt pistol; Chainsword" hidden="false" id="4155-a923-6cfe-7541">
               <entryLinks>
-                <entryLink import="true" name="Pistola bólter" hidden="false" id="1111-f38d-a052-9a03" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
+                <entryLink import="true" name="Bolt pistol" hidden="false" id="1111-f38d-a052-9a03" type="selectionEntry" targetId="46e2-ecec-2d84-30e1">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c490-cee5-999e-e0c3-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c490-cee5-999e-e0c3-max" />
                   </constraints>
                 </entryLink>
-                <entryLink import="true" name="Espada sierra" hidden="false" id="edcf-447f-bfb8-c0b7" type="selectionEntry" targetId="dee4-f5fa-dd07-2e2a">
+                <entryLink import="true" name="Chainsword" hidden="false" id="edcf-447f-bfb8-c0b7" type="selectionEntry" targetId="dee4-f5fa-dd07-2e2a">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a9fa-4857-0b7e-aec1-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a9fa-4857-0b7e-aec1-max" />
@@ -1308,32 +1217,29 @@ usar esta regla. Si lo haces, cambia su clave Marcas del Caos.</characteristic>
     </selectionEntry>
   </selectionEntries>
   <categoryEntries>
-    <categoryEntry name="LEGIONARIO ELEGIDO" id="8320-ce93-a720-54a1" hidden="false" />
-    <categoryEntry name="LEGIONARIO CAMPEÓN ASPIRANTE" id="2b7f-b6c2-4207-154a" hidden="false" />
-    <categoryEntry name="LEGIONARIO" id="2a82-4a92-7bdc-def0" hidden="false" />
-    <categoryEntry name="LEGIONARIO UNGIDO" id="41a6-7d86-9371-2685" hidden="false" />
-    <categoryEntry name="LEGIONARIO ACÓLITO FUEGOIMPÍO" id="a90b-caf0-1a9f-0305" hidden="false" />
-    <categoryEntry name="Absoluto" id="9209-f27d-73c5-b8ba" hidden="false" />
+    <categoryEntry name="LEGIONARY CHOSEN" id="8320-ce93-a720-54a1" hidden="false" />
+    <categoryEntry name="LEGIONARY ASPIRING CHAMPION" id="2b7f-b6c2-4207-154a" hidden="false" />
+    <categoryEntry name="LEGIONARY" id="2a82-4a92-7bdc-def0" hidden="false" />
+    <categoryEntry name="LEGIONARY ANOINTED" id="41a6-7d86-9371-2685" hidden="false" />
+    <categoryEntry name="LEGIONARY BALEFIRE ACOLYTE" id="a90b-caf0-1a9f-0305" hidden="false" />
+    <categoryEntry name="Undivided" id="9209-f27d-73c5-b8ba" hidden="false" />
     <categoryEntry name="Nurgle" id="5b31-3d9d-d1d0-58a6" hidden="false" />
     <categoryEntry name="Tzeentch" id="9c89-39b3-cb26-0841" hidden="false" />
     <categoryEntry name="Slaanesh" id="b91c-18f3-3e15-2664" hidden="false" />
     <categoryEntry name="Khorne" id="f8e3-9479-f9db-4b24" hidden="false" />
-    <categoryEntry name="LEGIONARIO CARNICERO" id="677e-1d5f-79d9-0acf" hidden="false" />
-    <categoryEntry name="Portador del icono" id="ec5b-63d1-e375-3cc4" hidden="false" />
-    <categoryEntry name="LEGIONARIO LACERADOR" id="611f-8cd1-5100-d38f" hidden="false" />
+    <categoryEntry name="LEGIONARY BUTCHER" id="677e-1d5f-79d9-0acf" hidden="false" />
+    <categoryEntry name="Icon Bearer" id="ec5b-63d1-e375-3cc4" hidden="false" />
+    <categoryEntry name="LEGIONARY SHRIVETALON" id="611f-8cd1-5100-d38f" hidden="false" />
   </categoryEntries>
   <sharedRules>
-    <rule name="*Drenar vida" id="d75f-6c44-3bd7-287a" hidden="false">
-      <description>Cuando elijas esta arma, puedes usar esta regla. Si lo haces, al inicio del paso de Resolver dados de ataque, puedes 
-elegir un agente LEGIONARIO amigo a 6" o menos de este agente y visible para él. Por cada dado de ataque que resuelvas en ese 
-paso e inflija daño, el agente amigo elegido recupera 1 herida perdida, o 1D3 heridas perdidas si era un éxito crítico- No puedes usar 
-esta regla de arma más de una vez por punto de inflexión.</description>
+    <rule name="*Drain Life" id="d75f-6c44-3bd7-287a" hidden="false">
+      <description>When you select this weapon, you can use this rule. If you do, at the start of the Resolve Attack Dice step, you can select one friendly LEGIONARY operative visible to and within 6" of this operative. For each attack dice you resolve in that step that inflicts damage, the selected friendly operative regains 1 lost wound, or D3 lost wounds if it was a critical success. You cannot use this weapon rule more than once per turning point.</description>
     </rule>
   </sharedRules>
   <entryLinks>
     <entryLink import="true" name="Equipment Reference" hidden="false" id="2c00-6eeb-e48b-af5a" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
       <entryLinks>
-        <entryLink import="true" name="Equipo de facción" hidden="false" id="daa4-aa04-f678-1cb2" type="selectionEntryGroup" targetId="2bf2-d9ce-86c6-865a" />
+        <entryLink import="true" name="Faction Equipment" hidden="false" id="daa4-aa04-f678-1cb2" type="selectionEntryGroup" targetId="2bf2-d9ce-86c6-865a" />
       </entryLinks>
     </entryLink>
   </entryLinks>
