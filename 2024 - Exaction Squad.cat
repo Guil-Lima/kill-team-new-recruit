@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="14cd-959e-52b3-cb9b" name="Escuadra de Exacción" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="9" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="14cd-959e-52b3-cb9b" name="Exaction Squad" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="10" battleScribeVersion="2.03" type="catalogue">
   <forceEntries>
-    <forceEntry name="Comando Escuadra de Exacción" id="9cde-12b6-9842-cfa8" hidden="false">
+    <forceEntry name="Exaction Squad Kill Team" id="9cde-12b6-9842-cfa8" hidden="false">
       <categoryLinks>
         <categoryLink name="Configuration" hidden="false" id="0fc1-f090-d915-e03c" targetId="874b-0390-e5e2-1daa" />
         <categoryLink name="Reference" hidden="false" id="ff7c-ded2-9da9-dabe" targetId="b318-a8d7-2d38-99a3" />
@@ -22,37 +22,37 @@
             <constraint type="max" value="2" field="selections" scope="force" shared="true" id="dd36-2b86-b823-e74b" />
           </constraints>
         </categoryLink>
-        <categoryLink name="ARBITES SOJUZGADOR" hidden="false" id="52da-ba91-3786-80ee" targetId="2db7-824e-f890-08dd">
+        <categoryLink name="ARBITES SUBDUCTOR" hidden="false" id="52da-ba91-3786-80ee" targetId="2db7-824e-f890-08dd">
           <constraints>
             <constraint type="max" value="4" field="selections" scope="force" shared="true" id="ed56-3431-1dea-fae7" />
           </constraints>
         </categoryLink>
-        <categoryLink name="ARBITES CASTIGADOR" hidden="false" id="910f-4b22-f437-6f19" targetId="2d6d-cd6c-d9c4-1887">
+        <categoryLink name="ARBITES CASTIGATOR" hidden="false" id="910f-4b22-f437-6f19" targetId="2d6d-cd6c-d9c4-1887">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="7b5e-6ff9-cbd4-6fcb" />
           </constraints>
         </categoryLink>
-        <categoryLink name="ARBITES MARTIRIZADOR" hidden="false" id="0aa0-db68-2318-5072" targetId="0900-46cb-e938-f709">
+        <categoryLink name="ARBITES MALOCATOR" hidden="false" id="0aa0-db68-2318-5072" targetId="0900-46cb-e938-f709">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="02be-ebaf-d9e6-d5f2" />
           </constraints>
         </categoryLink>
-        <categoryLink name="ARBITES AMO ADIESTRADOR" hidden="false" id="499c-5f84-e900-ce93" targetId="9f95-1e2a-eabe-bed4">
+        <categoryLink name="ARBITES LEASHMASTER" hidden="false" id="499c-5f84-e900-ce93" targetId="9f95-1e2a-eabe-bed4">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="af4f-009a-07a4-ec78" />
           </constraints>
         </categoryLink>
-        <categoryLink name="R-VR CIBERMASTÍN" hidden="false" id="ab10-ee84-72c0-ea96" targetId="2202-791a-d2cd-e583">
+        <categoryLink name="R-VR CYBER-MASTIFF" hidden="false" id="ab10-ee84-72c0-ea96" targetId="2202-791a-d2cd-e583">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="c8ce-876f-cccc-3d06" />
           </constraints>
         </categoryLink>
-        <categoryLink name="ARBITES DOCTOFORENSE" hidden="false" id="a805-575a-90ce-981f" targetId="a741-7256-3b72-d243">
+        <categoryLink name="ARBITES CHIRURGANT" hidden="false" id="a805-575a-90ce-981f" targetId="a741-7256-3b72-d243">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="b7a8-cffb-a54d-f9e1" />
           </constraints>
         </categoryLink>
-        <categoryLink name="Tirador selecto" hidden="false" id="fb2d-6ae3-a79e-32c4" targetId="6fad-996b-ab0a-5150">
+        <categoryLink name="Marksman" hidden="false" id="fb2d-6ae3-a79e-32c4" targetId="6fad-996b-ab0a-5150">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="4a01-08f5-a9c6-099a" />
           </constraints>
@@ -62,8 +62,8 @@
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="634d-7f90-8467-f304" />
           </constraints>
         </categoryLink>
-        <categoryLink name="ARBITES VIGILANTE" hidden="false" id="fd74-6a08-d41b-99bd" targetId="1f87-4fbd-cc54-3ebb" />
-        <categoryLink name="ARBITES VOCOTRANSMISOR" hidden="false" id="0049-5371-6f7e-4003" targetId="7873-d505-7865-c6c3">
+        <categoryLink name="ARBITES VIGILANT" hidden="false" id="fd74-6a08-d41b-99bd" targetId="1f87-4fbd-cc54-3ebb" />
+        <categoryLink name="ARBITES VOX-SIGNIFIER" hidden="false" id="0049-5371-6f7e-4003" targetId="7873-d505-7865-c6c3">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="force" shared="true" id="279f-6cb4-821f-a2ce" />
           </constraints>
@@ -72,68 +72,41 @@
     </forceEntry>
   </forceEntries>
   <categoryEntries>
-    <categoryEntry name="Escuadra de Exacción" id="76e3-dec6-770d-a5a9" hidden="false" />
+    <categoryEntry name="Exaction Squad" id="76e3-dec6-770d-a5a9" hidden="false" />
     <categoryEntry name="Adeptus Arbites" id="aa94-e3a1-18a8-398f" hidden="false" />
-    <categoryEntry name="ARBITES PROCTOJUEZ" id="10b5-84d0-4c85-6e86" hidden="false" />
-    <categoryEntry name="ARBITES CASTIGADOR" id="2d6d-cd6c-d9c4-1887" hidden="false" />
-    <categoryEntry name="ARBITES MARTIRIZADOR" id="0900-46cb-e938-f709" hidden="false" />
-    <categoryEntry name="ARBITES AMO ADIESTRADOR" id="9f95-1e2a-eabe-bed4" hidden="false" />
-    <categoryEntry name="R-VR CIBERMASTÍN" id="2202-791a-d2cd-e583" hidden="false" />
-    <categoryEntry name="ARBITES DOCTOFORENSE" id="a741-7256-3b72-d243" hidden="false" />
-    <categoryEntry name="Tirador selecto" id="6fad-996b-ab0a-5150" hidden="false" />
+    <categoryEntry name="ARBITES PROCTOR-EXACTANT" id="10b5-84d0-4c85-6e86" hidden="false" />
+    <categoryEntry name="ARBITES CASTIGATOR" id="2d6d-cd6c-d9c4-1887" hidden="false" />
+    <categoryEntry name="ARBITES MALOCATOR" id="0900-46cb-e938-f709" hidden="false" />
+    <categoryEntry name="ARBITES LEASHMASTER" id="9f95-1e2a-eabe-bed4" hidden="false" />
+    <categoryEntry name="R-VR CYBER-MASTIFF" id="2202-791a-d2cd-e583" hidden="false" />
+    <categoryEntry name="ARBITES CHIRURGANT" id="a741-7256-3b72-d243" hidden="false" />
+    <categoryEntry name="Marksman" id="6fad-996b-ab0a-5150" hidden="false" />
     <categoryEntry name="ARBITES REVELATUM" id="71f1-7a80-16a5-1dc1" hidden="false" />
-    <categoryEntry name="ARBITES SOJUZGADOR" id="2db7-824e-f890-08dd" hidden="false" />
-    <categoryEntry name="ARBITES VIGILANTE" id="1f87-4fbd-cc54-3ebb" hidden="false" />
-    <categoryEntry name="ARBITES VOCOTRANSMISOR" id="7873-d505-7865-c6c3" hidden="false" />
+    <categoryEntry name="ARBITES SUBDUCTOR" id="2db7-824e-f890-08dd" hidden="false" />
+    <categoryEntry name="ARBITES VIGILANT" id="1f87-4fbd-cc54-3ebb" hidden="false" />
+    <categoryEntry name="ARBITES VOX-SIGNIFIER" id="7873-d505-7865-c6c3" hidden="false" />
   </categoryEntries>
   <rules>
-    <rule name="MARCADO PARA HACER JUSTICIA" id="5d32-febf-5793-6395" hidden="false">
-      <description>Las Escuadras de Exacción priorizan sus blancos, 
-centrando su ira en aquellos que han sido marcados 
-para recibir castigo inmediato antes de pasar al 
-siguiente transgresor.
-GAMBITO ESTRATÉGICO. Elige un agente 
-enemigo para que sea tu marca en ese punto 
-de inflexión. Cuando un agente ESCUADRA 
-DE EXACCIÓN amigo dispare, combata o 
-contraataque contra tu marca, las armas 
-de ese agente amigo tienen la regla de 
-armas Castigadora. Cuando tu marca quede 
-incapacitado, puedes elegir a un nuevo agente 
-enemigo para que sea tu marca en ese punto de 
-inflexión (y puedes seguir haciéndolo durante 
-este punto de inflexión).</description>
+    <rule name="MARKED FOR JUSTICE" id="5d32-febf-5793-6395" hidden="false">
+      <description>Exaction Squads prioritise their targets, focusing their ire on those who have been marked for immediate punishment before moving on to the next transgressor.
+STRATEGY PLOY. Select one enemy operative to be your mark for that turning point. Whenever a friendly EXACTION SQUAD operative is shooting, fighting or retaliating against your mark, that friendly operative's weapons have the Punishing weapon rule. When your mark is incapacitated, you can select a new enemy operative to be your mark for that turning point (and you can continue to do so during this turning point).</description>
     </rule>
   </rules>
   <sharedRules>
-    <rule name="*REPRESOR" id="c181-33ca-d193-1cfc" hidden="false">
-      <description>Cuando este agente use esta arma:
-• Cada uno de tus bloqueos puede asignarse 
-a bloquear dos éxitos no resueltos (en lugar 
-de uno).
-• Si este agente está contratacando, resuelve el 
-primer dado de ataque (es decir, el defensor en 
-lugar del atacante).</description>
+    <rule name="*REPRESSOR" id="c181-33ca-d193-1cfc" hidden="false">
+      <description>Whenever this operative is using this weapon:
+• Each of your blocks can be allocated to block two unresolved successes (instead of one).
+• If this operative is retaliating, resolve the first attack dice (i.e. the defender instead of the attacker).</description>
     </rule>
-    <rule name="EFICIENCIA DESPIADADA" id="9908-dad1-687b-08c7" hidden="false">
-      <description>Un blanco, ya haya sido marcado para ser aprehendido 
-o para ser eliminado, tiene pocas posibilidades de 
-escapar a la atención de una Escuadra de Exacción de 
-Adeptus Arbites.
-Cuando un agente ESCUADRA DE EXACCIÓN 
-amigo dispare (excepto si dispara una granada 
-frag o perforante) y estás eligiendo un blanco 
-válido, puedes usar esta regla. Si lo haces, tener 
-a otros agentes ESCUADRA DE EXACCIÓN 
-amigos dentro de la zona de control de un agente 
-enemigo no impide que dicho agente enemigo 
-sea elegido.</description>
+    <rule name="RUTHLESS EFFICIENCY" id="9908-dad1-687b-08c7" hidden="false">
+      <description>A target, whether marked for apprehension or elimination, has little chance of escaping the attention of an Adeptus Arbites Exaction Squad.
+Whenever a friendly EXACTION SQUAD operative is shooting (excluding shooting a frag or krak grenade) and you are selecting a valid target, you can use this rule. If you do, having other friendly EXACTION SQUAD operatives within an enemy operative's control range doesn't prevent that enemy operative from being selected.</description>
     </rule>
   </sharedRules>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Porra de supresión" hidden="false" id="a59b-673d-5f24-a959">
+    <selectionEntry type="upgrade" import="true" name="Suppression baton" hidden="false" id="a59b-673d-5f24-a959">
       <profiles>
-        <profile name="⚔ Porra de supresión" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f6fb-8423-c19b-7e8a">
+        <profile name="⚔ Suppression baton" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f6fb-8423-c19b-7e8a">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -150,14 +123,14 @@ sea elegido.</description>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Escopeta de combate" hidden="false" id="b1b4-c283-2d02-0565">
+    <selectionEntry type="upgrade" import="true" name="Combat shotgun" hidden="false" id="b1b4-c283-2d02-0565">
       <profiles>
-        <profile name="⌖ Escopeta de combate (corto alcance)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5693-5739-8529-85cf">
+        <profile name="⌖ Combat shotgun (short range)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5693-5739-8529-85cf">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/4</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6"</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6"</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="2+" field="8044-2517-4ef7-33de">
@@ -167,7 +140,7 @@ sea elegido.</description>
             </modifier>
           </modifiers>
         </profile>
-        <profile name="⌖ Escopeta de combate (largo alcance)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a823-866b-cf96-af59">
+        <profile name="⌖ Combat shotgun (long range)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a823-866b-cf96-af59">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">5+</characteristic>
@@ -187,14 +160,14 @@ sea elegido.</description>
         <infoLink name="Range x" id="f74d-5847-d425-2c7e" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Pistolón" hidden="false" id="6e28-8061-6d5e-b39a">
+    <selectionEntry type="upgrade" import="true" name="Shotpistol" hidden="false" id="6e28-8061-6d5e-b39a">
       <profiles>
-        <profile name="⌖ Pistolón" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="aafa-3eb3-64bd-2157">
+        <profile name="⌖ Shotpistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="aafa-3eb3-64bd-2157">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8"</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8"</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="3+" field="8044-2517-4ef7-33de">
@@ -206,15 +179,15 @@ sea elegido.</description>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ARBITES VOCOTRANSMISOR" hidden="false" id="eaee-0109-d71a-5786">
+    <selectionEntry type="model" import="true" name="ARBITES VOX-SIGNIFIER" hidden="false" id="eaee-0109-d71a-5786">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="5617-f2f8-c9ea-f878" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="6069-6b94-7aa1-bfae" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="c8d5-66d3-8783-9dae" targetId="aa94-e3a1-18a8-398f" primary="false" />
-        <categoryLink name="ARBITES VOCOTRANSMISOR" hidden="false" id="a53e-3218-5ea5-cc09" targetId="7873-d505-7865-c6c3" primary="false" />
+        <categoryLink name="ARBITES VOX-SIGNIFIER" hidden="false" id="a53e-3218-5ea5-cc09" targetId="7873-d505-7865-c6c3" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ARBITES VOCOTRANSMISOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="c58b-8184-2d0f-20c2">
+        <profile name="ARBITES VOX-SIGNIFIER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="c58b-8184-2d0f-20c2">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -222,24 +195,21 @@ sea elegido.</description>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="SEÑAL (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4a9c-4401-1949-1696">
+        <profile name="SIGNAL (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4a9c-4401-1949-1696">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">APOYO. Elige un agente ESCUADRA DE EXACCIÓN 
-amigo distinto visible para este agente. Hasta el final de la 
-siguiente activación de ese agente, suma 1 a su atributo LPA.
- Este agente no puede realizar esta acción si está en la zona 
-de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">SUPPORT. Select one other friendly EXACTION SQUAD operative visible to this operative. Until the end of that operative's next activation, add 1 to its APL stat.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Escopeta de combate" hidden="false" id="e5b0-19e3-9ca7-631c" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
+        <entryLink import="true" name="Combat shotgun" hidden="false" id="e5b0-19e3-9ca7-631c" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6787-b207-c535-e76d-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6787-b207-c535-e76d-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Porra de supresión" hidden="false" id="71c3-8ece-79b7-e6df" type="selectionEntry" targetId="a59b-673d-5f24-a959">
+        <entryLink import="true" name="Suppression baton" hidden="false" id="71c3-8ece-79b7-e6df" type="selectionEntry" targetId="a59b-673d-5f24-a959">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ca8a-15aa-9a10-b049-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ca8a-15aa-9a10-b049-max" />
@@ -247,15 +217,15 @@ de control de un agente enemigo.</characteristic>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ARBITES VIGILANTE" hidden="false" id="c830-aa77-b4c9-faf2">
+    <selectionEntry type="model" import="true" name="ARBITES VIGILANT" hidden="false" id="c830-aa77-b4c9-faf2">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="2c1d-6913-908b-5e4e" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="feae-0b9e-50cb-e610" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="73c4-43b8-abf9-5b3f" targetId="aa94-e3a1-18a8-398f" primary="false" />
-        <categoryLink name="ARBITES VIGILANTE" hidden="false" id="4856-418a-802f-c100" targetId="1f87-4fbd-cc54-3ebb" primary="false" />
+        <categoryLink name="ARBITES VIGILANT" hidden="false" id="4856-418a-802f-c100" targetId="1f87-4fbd-cc54-3ebb" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ARBITES VIGILANTE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="8105-a679-62bc-7ee5">
+        <profile name="ARBITES VIGILANT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="8105-a679-62bc-7ee5">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -263,25 +233,20 @@ de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Vigilancia en combate cerrado" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d4f6-8f4f-4979-34c9">
+        <profile name="Close Quarters Vigilance" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d4f6-8f4f-4979-34c9">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente puede realizar la 
-acción Disparar (salvo En guardia) mientras se encuentre 
-en la zona de control de un agente enemigo, pero solo si no ha 
-realizado la acción Cargar durante esa activación, o si es una 
-reacción. Este agente no tiene prohibido realizar la acción de 
-Cargar tras realizar la acción de Disparar.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can perform the Shoot action (excluding Guard) while within control range of an enemy operative, but only if it hasn't performed the Charge action during that activation, or if it's a counteraction. This operative isn't prohibited from performing the Charge action after performing the Shoot action.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Porra de supresión" hidden="false" id="72b0-ba8a-8da4-d533" type="selectionEntry" targetId="a59b-673d-5f24-a959">
+        <entryLink import="true" name="Suppression baton" hidden="false" id="72b0-ba8a-8da4-d533" type="selectionEntry" targetId="a59b-673d-5f24-a959">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="bd99-5bf1-eae0-7343-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bd99-5bf1-eae0-7343-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Escopeta de combate" hidden="false" id="3d00-832f-b855-b2b1" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
+        <entryLink import="true" name="Combat shotgun" hidden="false" id="3d00-832f-b855-b2b1" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9e30-a828-6353-8a7a-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9e30-a828-6353-8a7a-max" />
@@ -289,15 +254,15 @@ Cargar tras realizar la acción de Disparar.</characteristic>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ARBITES SOJUZGADOR" hidden="false" id="ec50-c203-05c2-7710">
+    <selectionEntry type="model" import="true" name="ARBITES SUBDUCTOR" hidden="false" id="ec50-c203-05c2-7710">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="9d7d-0d18-2084-4e78" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="347b-60cb-29f4-3cdd" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="ae88-a02c-ef49-e141" targetId="aa94-e3a1-18a8-398f" primary="false" />
-        <categoryLink name="ARBITES SOJUZGADOR" hidden="false" id="5261-84f6-50f1-824a" targetId="2db7-824e-f890-08dd" primary="false" />
+        <categoryLink name="ARBITES SUBDUCTOR" hidden="false" id="5261-84f6-50f1-824a" targetId="2db7-824e-f890-08dd" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ARBITES SOJUZGADOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="2109-4709-112c-6bb2">
+        <profile name="ARBITES SUBDUCTOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="2109-4709-112c-6bb2">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -305,15 +270,14 @@ Cargar tras realizar la acción de Disparar.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Subyugatercos" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="6044-a70b-dd8d-5391">
+        <profile name="Subjugate the Stubborn" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="6044-a70b-dd8d-5391">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Puedes ignorar cualquier cambio al atributo 
-Impactar de las armas de combate de este agente.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">You can ignore any changes to the Hit stat of this operative's melee weapons.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Pistolón" hidden="false" id="a5be-0e9e-a6db-803d" type="selectionEntry" targetId="6e28-8061-6d5e-b39a">
+        <entryLink import="true" name="Shotpistol" hidden="false" id="a5be-0e9e-a6db-803d" type="selectionEntry" targetId="6e28-8061-6d5e-b39a">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2685-fe99-b3e1-cbd5-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2685-fe99-b3e1-cbd5-max" />
@@ -321,23 +285,23 @@ Impactar de las armas de combate de este agente.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Mazo de choque y escudo de asalto" hidden="false" id="486a-ea11-5700-0859">
+        <selectionEntry type="upgrade" import="true" name="Shock maul &amp; assault shield" hidden="false" id="486a-ea11-5700-0859">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e12b-a7c0-2acb-8312-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e12b-a7c0-2acb-8312-max" />
           </constraints>
           <profiles>
-            <profile name="Mazo de choque y escudo de asalto" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3d88-be44-9a4c-674c">
+            <profile name="Shock maul &amp; assault shield" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3d88-be44-9a4c-674c">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Choque, Represor*</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Shock, Repressor*</characteristic>
               </characteristics>
             </profile>
           </profiles>
           <infoLinks>
-            <infoLink name="*REPRESOR" id="2d2a-8302-67fe-aeb1" hidden="false" type="rule" targetId="c181-33ca-d193-1cfc" />
+            <infoLink name="*REPRESSOR" id="2d2a-8302-67fe-aeb1" hidden="false" type="rule" targetId="c181-33ca-d193-1cfc" />
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
@@ -350,7 +314,7 @@ Impactar de las armas de combate de este agente.</characteristic>
         <categoryLink name="ARBITES REVELATUM" hidden="false" id="0685-e8eb-aec8-15d2" targetId="71f1-7a80-16a5-1dc1" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Porra de supresión" hidden="false" id="5bfd-5236-d4fe-6f72" type="selectionEntry" targetId="a59b-673d-5f24-a959">
+        <entryLink import="true" name="Suppression baton" hidden="false" id="5bfd-5236-d4fe-6f72" type="selectionEntry" targetId="a59b-673d-5f24-a959">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7a71-f7a9-cada-5701-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7a71-f7a9-cada-5701-max" />
@@ -366,35 +330,28 @@ Impactar de las armas de combate de este agente.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="El primero en llegar" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b503-6ce4-8dbf-db54">
+        <profile name="First to Arrive" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b503-6ce4-8dbf-db54">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">GAMBITO ESTRATÉGICO 
-durante el primer punto de 
-inflexión. Si este agente se 
-encuentra completamente 
-dentro de tu zona de 
-descenso, puede realizar 
-inmediatamente una acción 
-libre de Reposicionarse.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">STRATEGY PLOY during the first turning point. If this operative is wholly within your drop zone, it can immediately perform a free Reposition action.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Pistolón con mira láser" hidden="false" id="be96-2e04-042c-14c4">
+        <selectionEntry type="upgrade" import="true" name="Laser-sighted shotpistol" hidden="false" id="be96-2e04-042c-14c4">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6d75-b6a8-03a5-9a63-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6d75-b6a8-03a5-9a63-max" />
           </constraints>
           <profiles>
-            <profile name="⌖ Pistolón con mira láser (corto alcance)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3eca-fe5d-3ec2-760a">
+            <profile name="⌖ Laser-sighted shotpistol (short range)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3eca-fe5d-3ec2-760a">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Lethal 5+</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Pistolón con mira láser (largo alcance)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8af7-fdbc-4242-0af3">
+            <profile name="⌖ Laser-sighted shotpistol (long range)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8af7-fdbc-4242-0af3">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -408,16 +365,14 @@ libre de Reposicionarse.</characteristic>
             <infoLink name="Lethal x+" id="84ea-7b03-c2d9-45e1" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="AVISTAR" hidden="false" id="1055-e535-95eb-403e">
+        <selectionEntry type="upgrade" import="true" name="SPOT" hidden="false" id="1055-e535-95eb-403e">
           <profiles>
-            <profile name="AVISTAR (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="5e76-9cad-ae8e-4f96">
+            <profile name="SPOT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="5e76-9cad-ae8e-4f96">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente enemigo visible para este agente y a 8" o menos de él. Hasta el final del punto 
-de inflexión, cuando un agente ESCUADRA DE EXACCIÓN amigo dispare contra el 
-agente enemigo elegido, puedes usar este efecto. Si lo haces:
-• Las armas a distancia de este agente tienen la regla de armas Buscadora (ligera).
-• Ese agente enemigo no puede estar ofuscado.
- Este agente no puede realizar esta acción si está en la zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one enemy operative visible to this operative and within 8" of it. Until the end of the turning point, whenever a friendly EXACTION SQUAD operative is shooting the selected enemy operative, you can use this effect. If you do:
+• This operative's ranged weapons have the Seek Light weapon rule.
+• That enemy operative cannot be obscured.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -431,15 +386,15 @@ agente enemigo elegido, puedes usar este efecto. Si lo haces:
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ARBITES OJO PRECISO" hidden="false" id="c586-383b-1966-6783">
+    <selectionEntry type="model" import="true" name="ARBITES MARKSMAN" hidden="false" id="c586-383b-1966-6783">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="a074-5e47-27f1-8713" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="b0cf-1b28-09a8-d78f" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="4c7c-0fe0-9f02-8fb7" targetId="aa94-e3a1-18a8-398f" primary="false" />
-        <categoryLink name="Tirador selecto" hidden="false" id="feca-2057-79ed-6549" targetId="6fad-996b-ab0a-5150" primary="false" />
+        <categoryLink name="Marksman" hidden="false" id="feca-2057-79ed-6549" targetId="6fad-996b-ab0a-5150" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ARBITES OJO PRECISO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0f5d-2490-6ed8-18ac">
+        <profile name="ARBITES MARKSMAN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0f5d-2490-6ed8-18ac">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -449,7 +404,7 @@ agente enemigo elegido, puedes usar este efecto. Si lo haces:
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Porra de supresión" hidden="false" id="4f79-8913-e35e-3210" type="selectionEntry" targetId="a59b-673d-5f24-a959">
+        <entryLink import="true" name="Suppression baton" hidden="false" id="4f79-8913-e35e-3210" type="selectionEntry" targetId="a59b-673d-5f24-a959">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a7ef-2b20-61d2-0bcb-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a7ef-2b20-61d2-0bcb-max" />
@@ -457,21 +412,21 @@ agente enemigo elegido, puedes usar este efecto. Si lo haces:
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Escopeta de verdugo" hidden="false" id="d3d3-edbf-e73d-42e2">
+        <selectionEntry type="upgrade" import="true" name="Executioner shotgun" hidden="false" id="d3d3-edbf-e73d-42e2">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ff03-5d19-e2ee-beb5-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ff03-5d19-e2ee-beb5-max" />
           </constraints>
           <profiles>
-            <profile name="⌖ Escopeta de verdugo (oculta)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="03e6-e4ad-2caf-382c">
+            <profile name="⌖ Executioner shotgun (concealed)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="03e6-e4ad-2caf-382c">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/0</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 4, Pesada, Posición oculta*, Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 4, Heavy, Concealed Position*, Silent</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Escopeta de verdugo (móvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e817-fe4a-2c16-1b4d">
+            <profile name="⌖ Executioner shotgun (mobile)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e817-fe4a-2c16-1b4d">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -479,12 +434,12 @@ agente enemigo elegido, puedes usar este efecto. Si lo haces:
                 <characteristic name="WR" typeId="05b8-00a1-69af-14b6">-</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Escopeta de verdugo (inmóvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="20e8-64af-8e60-8cce">
+            <profile name="⌖ Executioner shotgun (stationary)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="20e8-64af-8e60-8cce">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/0</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 4, Pesada</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 4, Heavy</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -494,27 +449,17 @@ agente enemigo elegido, puedes usar este efecto. Si lo haces:
             <infoLink name="Silent" id="db70-f944-4b3f-635c" hidden="false" type="rule" targetId="1e3c-23c9-c6e2-9f62" />
           </infoLinks>
           <rules>
-            <rule name="*Posición oculta" id="a495-6bbe-add4-cee6" hidden="false">
-              <description>Este agente solo 
-puede usar esta arma la primera vez que 
-realiza una acción de Disparar durante 
-la batalla.</description>
+            <rule name="*Concealed Position" id="a495-6bbe-add4-cee6" hidden="false">
+              <description>This operative can only use this weapon the first time it performs a Shoot action during the battle.</description>
             </rule>
           </rules>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="ÓPTICA" hidden="false" id="faab-d825-ede1-af76">
+        <selectionEntry type="upgrade" import="true" name="OPTICS" hidden="false" id="faab-d825-ede1-af76">
           <profiles>
-            <profile name="ÓPTICA (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="38b1-bf78-878f-9301">
+            <profile name="OPTICS (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="38b1-bf78-878f-9301">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Hasta el inicio de la siguiente activación de 
-este agente, los perfiles oculta e inmóvil de 
-su escopeta de verdugo tienen la regla de 
-armas Letal 5+, y además cuando dispare 
-con dicha arma los agentes enemigos no 
-pueden estar ofuscados.
- Este agente no puede realizar esta 
-acción si está en la zona de control de un 
-agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Until the start of this operative's next activation, the concealed and stationary profiles of its executioner shotgun have the Lethal 5+ weapon rule, and whenever it is shooting with that weapon, enemy operatives cannot be obscured.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -528,15 +473,15 @@ agente enemigo.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ARBITES DOCTOFORENSE" hidden="false" id="8c7e-5c33-c175-3070">
+    <selectionEntry type="model" import="true" name="ARBITES CHIRURGANT" hidden="false" id="8c7e-5c33-c175-3070">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="1e9b-2880-11b1-f9a2" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="2077-e986-840c-1faf" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="88cb-8caf-be2c-bb04" targetId="aa94-e3a1-18a8-398f" primary="false" />
-        <categoryLink name="ARBITES DOCTOFORENSE" hidden="false" id="6430-523e-3560-7a10" targetId="a741-7256-3b72-d243" primary="false" />
+        <categoryLink name="ARBITES CHIRURGANT" hidden="false" id="6430-523e-3560-7a10" targetId="a741-7256-3b72-d243" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ARBITES DOCTOFORENSE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="18f1-6b4e-82a2-8fb3">
+        <profile name="ARBITES CHIRURGANT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="18f1-6b4e-82a2-8fb3">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -544,27 +489,20 @@ agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Atento a todo" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="11da-05dd-5450-ab9e">
+        <profile name="Ever Watchful" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="11da-05dd-5450-ab9e">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por 
-activación de este agente, 
-puede realizar la acción de 
-Recoger marcador, 
-Colocar marcador, 
-Lentes de guía, o una 
-acción de misión por 1 
-PA menos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per activation of this operative, it can perform the Pick Up Marker, Place Marker, Guidance Lenses or a mission action for 1 less AP.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Escopeta de combate" hidden="false" id="69df-4706-eb32-01bb" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
+        <entryLink import="true" name="Combat shotgun" hidden="false" id="69df-4706-eb32-01bb" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6ef6-b49a-b0fb-b7d2-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6ef6-b49a-b0fb-b7d2-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Porra de supresión" hidden="false" id="39da-d247-e079-2192" type="selectionEntry" targetId="a59b-673d-5f24-a959">
+        <entryLink import="true" name="Suppression baton" hidden="false" id="39da-d247-e079-2192" type="selectionEntry" targetId="a59b-673d-5f24-a959">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="26f5-87ef-5380-8bd4-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="26f5-87ef-5380-8bd4-max" />
@@ -572,16 +510,12 @@ PA menos.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="LENTES DE GUÍA" hidden="false" id="166d-818c-5346-30e1">
+        <selectionEntry type="upgrade" import="true" name="GUIDANCE LENSES" hidden="false" id="166d-818c-5346-30e1">
           <profiles>
-            <profile name="LENTES DE GUÍA (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="f477-04ca-dd15-0597">
+            <profile name="GUIDANCE LENSES (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="f477-04ca-dd15-0597">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente enemigo visible para este agente. Hasta el inicio de la siguiente activación de 
-este agente, hasta que este agente quede incapacitado o realice esta acción de nuevo (lo que 
-ocurra antes), cuando un agente ESCUADRA DE EXACCIÓN amigo dispare, combata o 
-contraataque contra ese agente enemigo, las armas de ese agente tienen la regla de arma Letal 
-5+ y Severa.
- Este agente no puede realizar esta acción si está en la zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one enemy operative visible to this operative. Until the start of this operative's next activation, until this operative is incapacitated or until it performs this action again (whichever comes first), whenever a friendly EXACTION SQUAD operative is shooting, fighting or retaliating against that enemy operative, that operative's weapons have the Lethal 5+ and Severe weapon rules.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -596,15 +530,15 @@ contraataque contra ese agente enemigo, las armas de ese agente tienen la regla 
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ARBITES CASTIGADOR" hidden="false" id="89e1-a073-3d10-365b">
+    <selectionEntry type="model" import="true" name="ARBITES CASTIGATOR" hidden="false" id="89e1-a073-3d10-365b">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="6363-9c71-43cd-0b98" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="7075-0923-7edb-add1" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="21d4-c42a-48a4-bf43" targetId="aa94-e3a1-18a8-398f" primary="false" />
-        <categoryLink name="ARBITES CASTIGADOR" hidden="false" id="555a-6b19-19b9-c51f" targetId="2d6d-cd6c-d9c4-1887" primary="false" />
+        <categoryLink name="ARBITES CASTIGATOR" hidden="false" id="555a-6b19-19b9-c51f" targetId="2d6d-cd6c-d9c4-1887" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ARBITES CASTIGADOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="04ef-7e2e-069f-6bd5">
+        <profile name="ARBITES CASTIGATOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="04ef-7e2e-069f-6bd5">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -612,31 +546,24 @@ contraataque contra ese agente enemigo, las armas de ese agente tienen la regla 
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Ni una distracción" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="5fd3-c6f3-b43e-8a4e">
+        <profile name="No Distractions" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="5fd3-c6f3-b43e-8a4e">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Puedes ignorar cualesquiera cambios a los 
-atributos de este agente (incluyendo sus atributos de armas, 
-pero excluyendo su atributo Salvación).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">You can ignore any changes to this operative's stats (including its weapons' stats, but excluding its Save stat).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Dedicación fanática" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="fd64-423f-eb7e-703d">
+        <profile name="Fanatical Dedication" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="fd64-423f-eb7e-703d">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando un dado de ataque inflige un daño 
-de 3 o más a este agente, tira 1D6: con un 5+, resta 1 a ese 
-daño infligido.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an attack dice inflicts 3 or more damage on this operative, roll one D6: on a 5+, subtract 1 from that damage inflicted.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Arresto de Castigador" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9417-4d28-64ce-9daa">
+        <profile name="Castigator's Arrest" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9417-4d28-64ce-9daa">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando un agente enemigo se encuentre 
-en la zona de control de este agente, si no hay otros agentes 
-enemigos en la zona de control de este agente, dicho agente 
-enemigo no puede realizar la acción Retroceder.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an enemy operative is within this operative's control range, if there are no other enemy operatives within this operative's control range, that enemy operative cannot perform the Fall Back action.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Escopeta de combate" hidden="false" id="dfce-5cf1-aa49-ed2f" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
+        <entryLink import="true" name="Combat shotgun" hidden="false" id="dfce-5cf1-aa49-ed2f" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5079-505c-4c0e-632e-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5079-505c-4c0e-632e-max" />
@@ -644,18 +571,18 @@ enemigo no puede realizar la acción Retroceder.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Mazo excruciador" hidden="false" id="cef9-4d7f-3a30-4ff2">
+        <selectionEntry type="upgrade" import="true" name="Excruciator maul" hidden="false" id="cef9-4d7f-3a30-4ff2">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ddce-6332-502a-9af6-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ddce-6332-502a-9af6-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Mazo excruciador" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f6a3-100f-2fd8-0b88">
+            <profile name="⚔ Excruciator maul" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f6a3-100f-2fd8-0b88">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Choque, Desgarradora</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Shock, Rending</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -666,16 +593,16 @@ enemigo no puede realizar la acción Retroceder.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ARBITES MARTIRIZADOR" hidden="false" id="e2de-bdaf-cea0-0834">
+    <selectionEntry type="model" import="true" name="ARBITES MALOCATOR" hidden="false" id="e2de-bdaf-cea0-0834">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="6cbb-3b91-c759-bcce" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="f745-af40-c769-c4f4" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="ca13-e9cc-c9c8-f162" targetId="aa94-e3a1-18a8-398f" primary="false" />
-        <categoryLink name="ARBITES MARTIRIZADOR" hidden="false" id="cc71-1c9e-26ca-f7fa" targetId="0900-46cb-e938-f709" primary="false" />
+        <categoryLink name="ARBITES MALOCATOR" hidden="false" id="cc71-1c9e-26ca-f7fa" targetId="0900-46cb-e938-f709" primary="false" />
         <categoryLink name="Medic" hidden="false" id="810c-4e78-6e18-00ed" targetId="8200-47a2-61fb-5137" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ARBITES MARTIRIZADOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="3602-12e9-61c2-d487">
+        <profile name="ARBITES MALOCATOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="3602-12e9-61c2-d487">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -683,38 +610,26 @@ enemigo no puede realizar la acción Retroceder.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="¡Sanitario!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="02fb-5390-06e7-c3a4">
+        <profile name="Medic!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="02fb-5390-06e7-c3a4">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">La primera vez durante cada punto de inflexión que otro agente ESCUADRA DE EXACCIÓN amigo vaya a resultar 
-incapacitado estando a 3” o menos de este agente y visible para él, puedes usar esta regla, siempre que ninguno de los dos agentes 
-amigos implicados estén en la zona de control de un agente enemigo. Si lo haces, ese agente amigo no resulta incapacitado, le queda 
-1 herida, y no puede resultar incapacitado durante el resto de la acción. Después de esa acción, ese agente amigo puede realizar 
-inmediatamente una acción libre de Correr, pero debe terminar ese movimiento en la zona de control de agente. Resta 1 al LPA de 
-ambos agentes hasta el final de sus siguientes activaciones respectivas, y si esta regla se usó durante la activación del otro agente 
-amigo, esa activación termina. No puedes usar esta regla si este agente resulta incapacitado, o si es una acción de Disparar y este 
-agente iba a ser el blanco primario o secundario.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The first time during each turning point that another friendly EXACTION SQUAD operative would be incapacitated while within 3" of this operative and visible to it, you can use this rule, provided neither of the friendly operatives involved is within control range of an enemy operative. If you do, that friendly operative isn't incapacitated, has 1 wound remaining, and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can immediately perform a free Dash action, but must end that move within this operative's control range. Subtract 1 from both operatives' APL until the end of their respective next activations, and if this rule was used during the other friendly operative's activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it's a Shoot action and this operative would be the primary or secondary target.</characteristic>
           </characteristics>
         </profile>
-        <profile name="BOTIQUÍN (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="94c0-2b11-8e9e-8ecd">
+        <profile name="MEDIKIT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="94c0-2b11-8e9e-8ecd">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente ESCUADRA DE EXACCIÓN amigo 
-en la zona de control de este agente para que recupere 
-hasta 2D3 heridas perdidas. No puede ser un agente en el 
-que se haya usado la regla ¡Sanitario! durante este punto 
-de inflexión.
- Este agente no puede realizar esta acción si está en la zona 
-de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one friendly EXACTION SQUAD operative within this operative's control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Porra de supresión" hidden="false" id="abc3-624d-7cf3-2262" type="selectionEntry" targetId="a59b-673d-5f24-a959">
+        <entryLink import="true" name="Suppression baton" hidden="false" id="abc3-624d-7cf3-2262" type="selectionEntry" targetId="a59b-673d-5f24-a959">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1ba6-a00b-ff09-7dad-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1ba6-a00b-ff09-7dad-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Escopeta de combate" hidden="false" id="8d88-ee99-5dd8-3d50" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
+        <entryLink import="true" name="Combat shotgun" hidden="false" id="8d88-ee99-5dd8-3d50" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2e92-b519-857a-1d8e-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2e92-b519-857a-1d8e-max" />
@@ -722,7 +637,7 @@ de control de un agente enemigo.</characteristic>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ARBITES TIRADOR" hidden="false" id="f1ca-f264-e534-d14d">
+    <selectionEntry type="model" import="true" name="ARBITES GUNNER" hidden="false" id="f1ca-f264-e534-d14d">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="d64c-f1d2-4786-95b5" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="ed96-ea9f-9546-55ee" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
@@ -730,7 +645,7 @@ de control de un agente enemigo.</characteristic>
         <categoryLink name="Gunner" hidden="false" id="7dce-3dc1-2d8e-82e8" targetId="3033-7558-d28f-53cf" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ARBITES TIRADOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="89d4-21d6-0ff8-0060">
+        <profile name="ARBITES GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="89d4-21d6-0ff8-0060">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -740,7 +655,7 @@ de control de un agente enemigo.</characteristic>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Porra de supresión" hidden="false" id="2819-7179-311b-fdfd" type="selectionEntry" targetId="a59b-673d-5f24-a959">
+        <entryLink import="true" name="Suppression baton" hidden="false" id="2819-7179-311b-fdfd" type="selectionEntry" targetId="a59b-673d-5f24-a959">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="16c9-a4ee-63d9-b16f-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="16c9-a4ee-63d9-b16f-max" />
@@ -748,19 +663,19 @@ de control de un agente enemigo.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="5003-0238-0ff9-133d" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Ranged weapon" id="5003-0238-0ff9-133d" hidden="false" defaultSelectionEntryId="none">
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Lanzagranadas" hidden="false" id="326c-fc08-ef74-6517">
+            <selectionEntry type="upgrade" import="true" name="Grenade launcher" hidden="false" id="326c-fc08-ef74-6517">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="9cde-12b6-9842-cfa8" shared="true" id="8f3c-d38a-40af-cccf" includeChildSelections="true" />
               </constraints>
               <profiles>
-                <profile name="⌖ Lanzagranadas" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a53e-d6aa-f8ea-eaf7">
+                <profile name="⌖ Grenade launcher" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a53e-d6aa-f8ea-eaf7">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -768,25 +683,25 @@ de control de un agente enemigo.</characteristic>
                 <infoLink name="Piercing x" id="57fa-5c13-777c-3cce" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Ametralladora pesada" hidden="false" id="000a-75f2-e0c0-f8af">
+            <selectionEntry type="upgrade" import="true" name="Heavy stubber" hidden="false" id="000a-75f2-e0c0-f8af">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="9cde-12b6-9842-cfa8" shared="true" id="e202-709b-295f-1057" includeChildSelections="true" />
               </constraints>
               <profiles>
-                <profile name="⌖ Ametralladora pesada (concentrada)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ce87-ba74-156c-230e">
+                <profile name="⌖ Heavy stubber (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ce87-ba74-156c-230e">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Pesada (solo Correr)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Heavy (Dash only)</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Ametralladora pesada (barrido)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3bb3-847a-1154-d2fe">
+                <profile name="⌖ Heavy stubber (sweeping)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3bb3-847a-1154-d2fe">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Pesada (solo Correr), Ráfaga 1"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Heavy (Dash only), Torrent 1"</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -795,17 +710,17 @@ de control de un agente enemigo.</characteristic>
                 <infoLink name="Torrent x" id="61a7-69ab-1aae-b041" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Lanzarredes" hidden="false" id="eee0-28df-a98c-1f02">
+            <selectionEntry type="upgrade" import="true" name="Webber" hidden="false" id="eee0-28df-a98c-1f02">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="9cde-12b6-9842-cfa8" shared="true" id="d1ad-6c79-8081-7a0c" includeChildSelections="true" />
               </constraints>
               <profiles>
-                <profile name="⌖ Lanzarredes" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a15f-a27a-222f-5755">
+                <profile name="⌖ Webber" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a15f-a27a-222f-5755">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 12", Aturdidora, Severa</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 12", Stun, Severe</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -823,15 +738,15 @@ de control de un agente enemigo.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ARBITES AMO ADIESTRADOR" hidden="false" id="ebe7-5334-70fa-99b3">
+    <selectionEntry type="model" import="true" name="ARBITES LEASHMASTER" hidden="false" id="ebe7-5334-70fa-99b3">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="9efc-6bf8-90e3-d6d4" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="1631-93ce-9033-f44e" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="523a-942e-068d-01fe" targetId="aa94-e3a1-18a8-398f" primary="false" />
-        <categoryLink name="ARBITES AMO ADIESTRADOR" hidden="false" id="b3c9-d81d-db0f-f3e1" targetId="9f95-1e2a-eabe-bed4" primary="false" />
+        <categoryLink name="ARBITES LEASHMASTER" hidden="false" id="b3c9-d81d-db0f-f3e1" targetId="9f95-1e2a-eabe-bed4" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ARBITES AMO ADIESTRADOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ff77-ff90-6535-b897">
+        <profile name="ARBITES LEASHMASTER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ff77-ff90-6535-b897">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -841,35 +756,29 @@ de control de un agente enemigo.</characteristic>
         </profile>
         <profile name="Instructor" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="8a64-09a5-1e39-8639">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente sea 
-activado, puedes activar a la vez a 
-un agente R-VR CIBERMASTÍN 
-ESCUADRA DE EXACCIÓN amigo 
-apostado. Completa sus activaciones de 
-acción en acción en cualquier orden.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">When this operative is activated, you can activate a ready friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative at the same time. Complete their activations action by action in any order.</characteristic>
           </characteristics>
         </profile>
-        <profile name="ORDEN R-VR (0PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="0322-ae82-6806-4f00">
+        <profile name="R-VR COMMAND (0AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="0322-ae82-6806-4f00">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente R-VR CIBERMASTÍN ESCUADRA DE 
-EXACCIÓN amigo y cambia una de sus pautas de ataque.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative and change one of its attack patterns.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Porra de supresión" hidden="false" id="c0b4-6282-d401-5893" type="selectionEntry" targetId="a59b-673d-5f24-a959">
+        <entryLink import="true" name="Suppression baton" hidden="false" id="c0b4-6282-d401-5893" type="selectionEntry" targetId="a59b-673d-5f24-a959">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c7c3-4593-6157-e439-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c7c3-4593-6157-e439-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Escopeta de combate" hidden="false" id="ec53-708c-9613-eb0c" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
+        <entryLink import="true" name="Combat shotgun" hidden="false" id="ec53-708c-9613-eb0c" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="95ad-ae1c-7a30-df2a-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="95ad-ae1c-7a30-df2a-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Pistolón" hidden="false" id="4185-337d-78bc-2b3e" type="selectionEntry" targetId="6e28-8061-6d5e-b39a">
+        <entryLink import="true" name="Shotpistol" hidden="false" id="4185-337d-78bc-2b3e" type="selectionEntry" targetId="6e28-8061-6d5e-b39a">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="22da-0d31-e4e9-b02c-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="22da-0d31-e4e9-b02c-max" />
@@ -877,13 +786,12 @@ EXACCIÓN amigo y cambia una de sus pautas de ataque.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Pauta de ataque" hidden="false" id="fd1e-462e-6e57-221e">
+        <selectionEntry type="upgrade" import="true" name="Attack Pattern" hidden="false" id="fd1e-462e-6e57-221e">
           <profiles>
-            <profile name="Pauta de ataque" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="259e-79a6-75f9-f804">
+            <profile name="Attack Pattern" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="259e-79a6-75f9-f804">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">GAMBITO ESTRATÉGICO en el primer punto de inflexión. 
-Elige dos de las siguientes pautas de ataque para que la tenga en esa batalla un agente 
-R-VR CIBERMASTÍN ESCUADRA DE EXACCIÓN amigo:
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">STRATEGY PLOY in the first turning point.
+Select two of the following attack patterns for a friendly EXACTION SQUAD R-VR CYBER-MASTIFF operative to have for that battle:
 •</characteristic>
               </characteristics>
             </profile>
@@ -898,15 +806,15 @@ R-VR CIBERMASTÍN ESCUADRA DE EXACCIÓN amigo:
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="R-VR CIBERMASTÍN" hidden="false" id="1301-c8f4-bb70-2ecd">
+    <selectionEntry type="model" import="true" name="R-VR CYBER-MASTIFF" hidden="false" id="1301-c8f4-bb70-2ecd">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="ea20-179d-e77f-cb7c" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="fab3-f0f3-11a1-d550" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="7d8e-f08f-a324-1ac9" targetId="aa94-e3a1-18a8-398f" primary="false" />
-        <categoryLink name="R-VR CIBERMASTÍN" hidden="false" id="175f-23c1-044c-ace8" targetId="2202-791a-d2cd-e583" primary="false" />
+        <categoryLink name="R-VR CYBER-MASTIFF" hidden="false" id="175f-23c1-044c-ace8" targetId="2202-791a-d2cd-e583" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="R-VR CIBERMASTÍN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="2287-0475-feff-15c3">
+        <profile name="R-VR CYBER-MASTIFF" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="2287-0475-feff-15c3">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -914,43 +822,31 @@ R-VR CIBERMASTÍN ESCUADRA DE EXACCIÓN amigo:
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Bestia" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="44ec-fe29-a470-fbe3">
+        <profile name="Beast" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="44ec-fe29-a470-fbe3">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente solo puede realizar 
-acciones de Apresar, Cargar, 
-Correr, Retroceder, Combatir, 
-En guardia, Reposicionarse, 
-Recoger marcador y Colocar 
-marcador. No puede usar ninguna 
-arma que no aparezca en su tarjeta 
-de datos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can only perform Apprehend, Charge, Dash, Fall Back, Fight, Guard, Reposition, Pick Up Marker and Place Marker actions. It cannot use any weapons that aren't on its datacard.</characteristic>
           </characteristics>
         </profile>
-        <profile name="APRESAR" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="8c88-edfe-e86d-03c0">
+        <profile name="APPREHEND" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="8c88-edfe-e86d-03c0">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente enemigo en la zona de control de este agente. Hasta que ese agente 
-enemigo deje de estar en la zona de control de este agente, o hasta que este 
-agente realice esta acción de nuevo (lo que ocurra antes), empeora en 1 el atributo 
-Impactar de las armas de ese agente enemigo (esto no es acumulativo con estar 
-lesionado); además, ese agente enemigo no puede realizar la acción Retroceder.
- Este agente no puede realizar esta acción si está en la zona de control de un 
-agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one enemy operative within this operative's control range. Until that enemy operative is no longer within this operative's control range, or until this operative performs this action again (whichever comes first), worsen the Hit stat of that enemy operative's weapons by 1 (this isn't cumulative with being injured); in addition, that enemy operative cannot perform the Fall Back action.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Mordisco mecánico" hidden="false" id="b802-ce62-e8cf-bd09">
+        <selectionEntry type="upgrade" import="true" name="Mechanical bite" hidden="false" id="b802-ce62-e8cf-bd09">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2ce1-f1e2-e662-babb-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2ce1-f1e2-e662-babb-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Mordisco mecánico" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5e97-585a-4a5f-2ccd">
+            <profile name="⚔ Mechanical bite" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5e97-585a-4a5f-2ccd">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -962,30 +858,30 @@ agente enemigo.</characteristic>
     </selectionEntry>
   </sharedSelectionEntries>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="ARBITES PROCTOJUEZ" hidden="false" id="390e-25af-4d68-73ab">
+    <selectionEntry type="model" import="true" name="ARBITES PROCTOR-EXACTANT" hidden="false" id="390e-25af-4d68-73ab">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="c73e-cea4-52ba-864c" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="c73e-cea4-52ba-864c" targetId="76e3-dec6-770d-a5a9" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="b0fc-d735-c8c2-f8f1" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Leader" hidden="false" id="54d3-df19-8488-d7f1" targetId="d999-8cad-8145-4efe" primary="true" />
-        <categoryLink name="ARBITES PROCTOJUEZ" hidden="false" id="e80b-e579-73f0-4561" targetId="10b5-84d0-4c85-6e86" primary="false" />
+        <categoryLink name="ARBITES PROCTOR-EXACTANT" hidden="false" id="e80b-e579-73f0-4561" targetId="10b5-84d0-4c85-6e86" primary="false" />
         <categoryLink name="Adeptus Arbites" hidden="false" id="3493-788e-e82a-13f9" targetId="aa94-e3a1-18a8-398f" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armas" id="b8e8-0f03-0969-e734" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Weapons" id="b8e8-0f03-0969-e734" hidden="false" defaultSelectionEntryId="none">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="dc6a-39b6-1d28-40b4-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="dc6a-39b6-1d28-40b4-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Escopeta de combate; Porra de supresión" hidden="false" id="9c4f-ad2e-d647-bab7">
+            <selectionEntry type="upgrade" import="true" name="Combat shotgun; Suppression baton" hidden="false" id="9c4f-ad2e-d647-bab7">
               <entryLinks>
-                <entryLink import="true" name="Escopeta de combate" hidden="false" id="b8f8-082f-45d4-e266" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
+                <entryLink import="true" name="Combat shotgun" hidden="false" id="b8f8-082f-45d4-e266" type="selectionEntry" targetId="b1b4-c283-2d02-0565">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fbc1-24d0-542c-6d2e-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fbc1-24d0-542c-6d2e-max" />
                   </constraints>
                 </entryLink>
-                <entryLink import="true" name="Porra de supresión" hidden="false" id="1ea8-56d5-6d6b-f762" type="selectionEntry" targetId="a59b-673d-5f24-a959">
+                <entryLink import="true" name="Suppression baton" hidden="false" id="1ea8-56d5-6d6b-f762" type="selectionEntry" targetId="a59b-673d-5f24-a959">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9a35-c394-dab2-83ae-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9a35-c394-dab2-83ae-max" />
@@ -993,9 +889,9 @@ agente enemigo.</characteristic>
                 </entryLink>
               </entryLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Pistola de postas; maza dominadora y escudo de asalto" hidden="false" id="f2c4-7cbe-b127-a2de">
+            <selectionEntry type="upgrade" import="true" name="Shotpistol; dominator maul &amp; assault shield" hidden="false" id="f2c4-7cbe-b127-a2de">
               <entryLinks>
-                <entryLink import="true" name="Pistolón" hidden="false" id="f41f-a336-46d0-c014" type="selectionEntry" targetId="6e28-8061-6d5e-b39a">
+                <entryLink import="true" name="Shotpistol" hidden="false" id="f41f-a336-46d0-c014" type="selectionEntry" targetId="6e28-8061-6d5e-b39a">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="59b5-b39b-a4f7-df4d-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="59b5-b39b-a4f7-df4d-max" />
@@ -1003,27 +899,26 @@ agente enemigo.</characteristic>
                 </entryLink>
               </entryLinks>
               <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Mazo dominador y escudo de asalto" hidden="false" id="c5c3-df89-9ca0-b4d8">
+                <selectionEntry type="upgrade" import="true" name="Dominator maul &amp; assault shield" hidden="false" id="c5c3-df89-9ca0-b4d8">
                   <profiles>
-                    <profile name="Escudo de asalto" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b1ed-a3f5-e6dc-baca">
+                    <profile name="Assault shield" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b1ed-a3f5-e6dc-baca">
                       <characteristics>
-                        <characteristic name="Ability" typeId="3467-0678-083e-eb50">Si este agente tiene un mazo dominador y 
-escudo de asalto, tiene un atributo Salvación de 3+.</characteristic>
+                        <characteristic name="Ability" typeId="3467-0678-083e-eb50">If this operative has a dominator maul &amp; assault shield, it has a Save stat of 3+.</characteristic>
                       </characteristics>
                     </profile>
-                    <profile name="Mazo dominador y escudo de asalto" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="81f0-254c-4491-c47d">
+                    <profile name="Dominator maul &amp; assault shield" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="81f0-254c-4491-c47d">
                       <characteristics>
                         <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                         <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                         <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/4</characteristic>
-                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Choque, Letal 5+, Represor*</characteristic>
+                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Shock, Lethal 5+, Repressor*</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
                   <infoLinks>
                     <infoLink name="Lethal x+" id="675d-da26-f785-4998" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
                     <infoLink name="Shock" id="4277-0071-6e1a-6eca" hidden="false" type="rule" targetId="c544-8d4c-4109-4eec" />
-                    <infoLink name="*REPRESOR" id="cf2f-d38d-ab4d-9553" hidden="false" type="rule" targetId="c181-33ca-d193-1cfc" />
+                    <infoLink name="*REPRESSOR" id="cf2f-d38d-ab4d-9553" hidden="false" type="rule" targetId="c181-33ca-d193-1cfc" />
                   </infoLinks>
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="804f-07c5-627e-3ca3-min" />
@@ -1036,7 +931,7 @@ escudo de asalto, tiene un atributo Salvación de 3+.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <profiles>
-        <profile name="ARBITES PROCTOJUEZ" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="12e9-20b4-d1a6-fe80">
+        <profile name="ARBITES PROCTOR-EXACTANT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="12e9-20b4-d1a6-fe80">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -1051,184 +946,136 @@ escudo de asalto, tiene un atributo Salvación de 3+.</characteristic>
             </modifier>
           </modifiers>
         </profile>
-        <profile name="DESPLEGAR NUNCIO AQUILA (0PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="9b28-1801-8bdb-75d5">
+        <profile name="DEPLOY NUNCIO-AQUILA (0AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="9b28-1801-8bdb-75d5">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Si tu marcador de Nuncio Aquila no se encuentra en la zona 
-de aniquilación, colócalo a 6" o menos horizontalmente de 
-este agente; de lo contrario, mueve tu marcador de Nuncio 
-Aquila hasta 6" horizontalmente. Si este agente es retirado 
-de la zona de aniquilación, retira también de la zona de 
-aniquilación tu marcador de Nuncio Aquila.
- Este agente no puede realizar esta acción si se encuentra 
-en la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">If your Nuncio-aquila marker isn't in the killzone, place it within 6" horizontally of this operative; otherwise, move your Nuncio-aquila marker up to 6" horizontally. If this operative is removed from the killzone, also remove your Nuncio-aquila marker from the killzone.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Nuncio Aquila" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d927-dcb3-61ab-b3fd">
+        <profile name="Nuncio-aquila" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d927-dcb3-61ab-b3fd">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">• Cuando un agente enemigo se encuentre a 3" o menos de tu 
-marcador de Nuncio Aquila (o de este agente, si tu marcador 
-de Nuncio Aquila no se encuentra en la zona de aniquilación), 
-tu oponente debe gastar 1 PA adicional por ese agente 
-enemigo para realizar la acción Recoger marcador y 
-acciones de misión.
-• Al determinar el control de un marcador, el atributo LPA total 
-de los agentes enemigos que lo disputan se considera como 
-si fuese 1 menos si hay por lo menos uno de esos agentes 
-enemigos a 3" o menos de tu marcador de Nuncio Aquila (o de 
-este agente, si tu marcador de Nuncio Aquila no se encuentra 
-en la zona de aniquilación). Ten en cuenta que esto no es 
-un cambio al atributo LPA, por lo que cualquier cambio se 
-acumula con esto.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">• Whenever an enemy operative is within 3" of your Nuncio-aquila marker (or of this operative, if your Nuncio-aquila marker isn't in the killzone), your opponent must spend 1 additional AP for that enemy operative to perform the Pick Up Marker and mission actions.
+• When determining control of a marker, treat the total APL stat of enemy operatives that contest it as 1 lower if at least one of those enemy operatives is within 3" of your Nuncio-aquila marker (or of this operative, if your Nuncio-aquila marker isn't in the killzone). Note that this isn't a change to the APL stat, so any changes are cumulative with this.</characteristic>
           </characteristics>
         </profile>
       </profiles>
     </selectionEntry>
   </selectionEntries>
   <entryLinks>
-    <entryLink import="true" name="ARBITES CASTIGADOR" hidden="false" id="aa9f-1e84-1e90-1ad7" type="selectionEntry" targetId="89e1-a073-3d10-365b">
+    <entryLink import="true" name="ARBITES CASTIGATOR" hidden="false" id="aa9f-1e84-1e90-1ad7" type="selectionEntry" targetId="89e1-a073-3d10-365b">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="8c9f-d2ac-647a-1565" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="8c9f-d2ac-647a-1565" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="ARBITES MARTIRIZADOR" hidden="false" id="8c2a-95a7-2205-1728" type="selectionEntry" targetId="e2de-bdaf-cea0-0834">
+    <entryLink import="true" name="ARBITES MALOCATOR" hidden="false" id="8c2a-95a7-2205-1728" type="selectionEntry" targetId="e2de-bdaf-cea0-0834">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="2e1e-7766-c79e-5c70" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="2e1e-7766-c79e-5c70" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="ARBITES TIRADOR" hidden="false" id="6ab2-3f0e-a5a9-1518" type="selectionEntry" targetId="f1ca-f264-e534-d14d">
+    <entryLink import="true" name="ARBITES GUNNER" hidden="false" id="6ab2-3f0e-a5a9-1518" type="selectionEntry" targetId="f1ca-f264-e534-d14d">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="3f41-31df-953e-cb7e" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="3f41-31df-953e-cb7e" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="ARBITES AMO ADIESTRADOR" hidden="false" id="11e7-133a-89ae-bf8d" type="selectionEntry" targetId="ebe7-5334-70fa-99b3">
+    <entryLink import="true" name="ARBITES LEASHMASTER" hidden="false" id="11e7-133a-89ae-bf8d" type="selectionEntry" targetId="ebe7-5334-70fa-99b3">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="d212-cf3b-3565-ab6a" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="d212-cf3b-3565-ab6a" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="R-VR CIBERMASTÍN" hidden="false" id="e848-67d0-d1d8-e88a" type="selectionEntry" targetId="1301-c8f4-bb70-2ecd">
+    <entryLink import="true" name="R-VR CYBER-MASTIFF" hidden="false" id="e848-67d0-d1d8-e88a" type="selectionEntry" targetId="1301-c8f4-bb70-2ecd">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="4445-d581-4f27-a61f" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="4445-d581-4f27-a61f" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="ARBITES DOCTOFORENSE" hidden="false" id="34e4-339f-19fb-9a5c" targetId="8c7e-5c33-c175-3070" type="selectionEntry">
+    <entryLink import="true" name="ARBITES CHIRURGANT" hidden="false" id="34e4-339f-19fb-9a5c" targetId="8c7e-5c33-c175-3070" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="b2a0-df7d-a666-481e" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="b2a0-df7d-a666-481e" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="ARBITES VOCOTRANSMISOR" hidden="false" id="b7f4-91d4-43dc-af9c" targetId="eaee-0109-d71a-5786" type="selectionEntry">
+    <entryLink import="true" name="ARBITES VOX-SIGNIFIER" hidden="false" id="b7f4-91d4-43dc-af9c" targetId="eaee-0109-d71a-5786" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="ac9b-6c92-d36f-c429" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="ac9b-6c92-d36f-c429" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="ARBITES VIGILANTE" hidden="false" id="f0ac-bddb-0d14-bb38" targetId="c830-aa77-b4c9-faf2" type="selectionEntry">
+    <entryLink import="true" name="ARBITES VIGILANT" hidden="false" id="f0ac-bddb-0d14-bb38" targetId="c830-aa77-b4c9-faf2" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="4f6b-26b4-7808-7225" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="4f6b-26b4-7808-7225" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="ARBITES OJO PRECISO" hidden="false" id="8209-a448-750c-fb5f" targetId="c586-383b-1966-6783" type="selectionEntry">
+    <entryLink import="true" name="ARBITES MARKSMAN" hidden="false" id="8209-a448-750c-fb5f" targetId="c586-383b-1966-6783" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="059e-be3d-c7a8-5df4" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="059e-be3d-c7a8-5df4" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="ARBITES REVELATUM" hidden="false" id="da08-139f-54be-1bae" targetId="3424-f143-728e-320c" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="8bf0-e81e-3609-222b" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="8bf0-e81e-3609-222b" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
-    <entryLink import="true" name="ARBITES SOJUZGADOR" hidden="false" id="24c1-3a1e-1448-d91b" targetId="ec50-c203-05c2-7710" type="selectionEntry">
+    <entryLink import="true" name="ARBITES SUBDUCTOR" hidden="false" id="24c1-3a1e-1448-d91b" targetId="ec50-c203-05c2-7710" type="selectionEntry">
       <categoryLinks>
-        <categoryLink name="Escuadra de Exacción" hidden="false" id="b3b0-1704-d5a8-3f6e" targetId="76e3-dec6-770d-a5a9" primary="false" />
+        <categoryLink name="Exaction Squad" hidden="false" id="b3b0-1704-d5a8-3f6e" targetId="76e3-dec6-770d-a5a9" primary="false" />
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Equipment Reference" hidden="false" id="e417-3fd5-85d0-b7d1" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
       <entryLinks>
-        <entryLink import="true" name="Equipo de facción" hidden="false" id="55c4-8082-15f5-5ed6" type="selectionEntryGroup" targetId="7ace-ea2c-94e1-483b" />
+        <entryLink import="true" name="Faction Equipment" hidden="false" id="55c4-8082-15f5-5ed6" type="selectionEntryGroup" targetId="7ace-ea2c-94e1-483b" />
       </entryLinks>
     </entryLink>
   </entryLinks>
   <infoLinks>
-    <infoLink name="EFICIENCIA DESPIADADA" id="86e6-9b65-93e0-d5da" hidden="false" type="rule" targetId="9908-dad1-687b-08c7" />
+    <infoLink name="RUTHLESS EFFICIENCY" id="86e6-9b65-93e0-d5da" hidden="false" type="rule" targetId="9908-dad1-687b-08c7" />
   </infoLinks>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Equipo de facción" id="7ace-ea2c-94e1-483b" hidden="false" defaultSelectionEntryId="none">
+    <selectionEntryGroup name="Faction Equipment" id="7ace-ea2c-94e1-483b" hidden="false" defaultSelectionEntryId="none">
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="ESPOSAS" hidden="false" id="8cf4-fc39-8a70-9fc5">
+        <selectionEntry type="upgrade" import="true" name="MANACLES" hidden="false" id="8cf4-fc39-8a70-9fc5">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6cc0-6fe4-626c-0766" />
           </constraints>
           <profiles>
-            <profile name="ESPOSAS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="e44e-101b-ad3a-0b2b">
+            <profile name="MANACLES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="e44e-101b-ad3a-0b2b">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">ESCUADRA DE EXACCIÓN
-EQUIPO DE FACCIÓN
-ESPOSAS
-Estas esposas adamantinas previenen que los sujetos
-cautivos escapen a la custodia.
-Cuando un agente enemigo vaya a realizar una
-acción de Retroceder mientras se encuentra
-en la zona de control de un agente ESCUADRA
-DE EXACCIÓN amigo, si no hay otros agente
-enemigos en la zona de control de ese agente
-amigo, puedes usar esta regla. En tal caso, tira
-dos D6, o un D6 si ese agente enemigo tiene un
-atributo Heridas mayor que el del agente amigo
-en cuestión. Si algún resultado es un 4+, dicho
-agente enemigo no puede realizar esa acción
-durante esta activación o reacción (no se gastan
-PA en ella), y no puedes usar esta regla otra vez
-durante este punto de inflexión.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">EXACTION SQUAD
+FACTION EQUIPMENT
+MANACLES
+These adamantine manacles prevent captive subjects from escaping custody.
+When an enemy operative would perform a Fall Back action while within control range of a friendly EXACTION SQUAD operative, if there are no other enemy operatives within that friendly operative's control range, you can use this rule. If you do, roll two D6, or one D6 if that enemy operative has a higher Wounds stat than the friendly operative in question. If any result is a 4+, that enemy operative cannot perform that action during this activation or counteraction (no AP are spent on it), and you cannot use this rule again during this turning point.</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="BENGALA ESTROBOSCÓPICA" hidden="false" id="73e5-33ba-0712-2e3d">
+        <selectionEntry type="upgrade" import="true" name="STROBE FLARE" hidden="false" id="73e5-33ba-0712-2e3d">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3581-f6b6-4794-16c5" />
           </constraints>
           <profiles>
-            <profile name="BENGALA ESTROBOSCÓPICA" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="56bb-80a6-5d75-b27e">
+            <profile name="STROBE FLARE" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="56bb-80a6-5d75-b27e">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">ESCUADRA DE EXACCIÓN
-EQUIPO DE FACCIÓN
-BENGALA ESTROBOSCÓPICA
-La brillante y parpadeante luz blanca de este artefacto
-iluminador rotatorio tiene el efecto de desorientar a los
-enemigos que quedan dentro de su haz.
-Cuando un agente enemigo dispara, combate
-o contraataca contra un agente ESCUADRA
-DE EXACCIÓN amigo a 2" o menos de él, tu
-oponente no puede repetir los dados de ataque
-con resultados de 1.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">EXACTION SQUAD
+FACTION EQUIPMENT
+STROBE FLARE
+The bright, flickering white light of this rotating illuminator has the effect of disorienting enemies caught within its beam.
+Whenever an enemy operative is shooting, fighting or retaliating against a friendly EXACTION SQUAD operative within 2" of it, your opponent cannot re-roll attack dice results of 1.</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="PROYECTILES ESPECIALES" hidden="false" id="9a20-580b-2868-4406">
+        <selectionEntry type="upgrade" import="true" name="SPECIAL SHELLS" hidden="false" id="9a20-580b-2868-4406">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6e8a-d5c3-6f7a-0f07" />
           </constraints>
           <profiles>
-            <profile name="PROYECTILES ESPECIALES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="1162-c963-6a0e-36ca">
+            <profile name="SPECIAL SHELLS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="1162-c963-6a0e-36ca">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">ESCUADRA DE EXACCIÓN
-EQUIPO DE FACCIÓN
-PROYECTILES ESPECIALES
-Las escopetas de los Arbites pueden cargarse con una
-amplia gama de munición especializada, incluyendo
-proyectiles incendiarios y de alta penetración.
-Hasta 2 veces por punto de inflexión, cuando un
-agente ESCUADRA DE EXACCIÓN amigo realice
-una acción de Disparar y elijas una escopeta
-bólter, una escopeta de verdugo, un pistolón con
-mira láser o un pistolón, puedes usar esta regla.
-Si lo haces, elige una de las siguientes reglas
-de armas para que la tenga el arma en cuestión
-hasta el final de esa acción:
-• Saturación.
-• Penetración 1, pero solo si el blanco tiene un
-atributo Salvación de 3+ o mejor.
-• Ráfaga 1", pero no puedes elegir más de un
-blanco secundario.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">EXACTION SQUAD
+FACTION EQUIPMENT
+SPECIAL SHELLS
+Arbites shotguns can be loaded with a wide range of specialised ammunition, including incendiary and high-penetration shells.
+Up to twice per turning point, when a friendly EXACTION SQUAD operative performs a Shoot action and you select a combat shotgun, an executioner shotgun, a laser-sighted shotpistol or a shotpistol, you can use this rule. If you do, select one of the following weapon rules for that weapon to have until the end of that action:
+• Saturate.
+• Piercing 1, but only if the target has a Save stat of 3+ or better.
+• Torrent 1", but you cannot select more than one secondary target.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1238,24 +1085,18 @@ blanco secundario.</characteristic>
             <infoLink name="Torrent x" id="b3e1-fa43-6da4-ef17" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="VISOR DE ESPEJO REFORZADO" hidden="false" id="1d58-9ddc-ed68-7b44">
+        <selectionEntry type="upgrade" import="true" name="REINFORCED MIRROR VISOR" hidden="false" id="1d58-9ddc-ed68-7b44">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7f2f-883b-6aeb-ef42" />
           </constraints>
           <profiles>
-            <profile name="VISOR DE ESPEJO REFORZADO" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="e269-7460-39fa-4d5c">
+            <profile name="REINFORCED MIRROR VISOR" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="e269-7460-39fa-4d5c">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">ESCUADRA DE EXACCIÓN
-EQUIPO DE FACCIÓN
-VISOR DE ESPEJO REFORZADO
-Este visor blindado está diseñado para proteger al
-portador de las armas o los aparatos que ciegan
-o desorientan.
-Puedes ignorar cualesquiera cambios a los
-atributos LPA de los agentes ESCUADRA DE
-EXACCIÓN amigos, que además no se ven
-afectados por la regla de armas Choque de los
-agentes enemigos.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">EXACTION SQUAD
+FACTION EQUIPMENT
+REINFORCED MIRROR VISOR
+This armoured visor is designed to protect the wearer from blinding or disorienting weapons and devices.
+You can ignore any changes to the APL stats of friendly EXACTION SQUAD operatives, and they aren't affected by enemy operatives' Shock weapon rule.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1264,7 +1105,7 @@ agentes enemigos.</characteristic>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedProfiles>
-    <profile name="Referencia de forma" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="21bb-37cc-af4a-d944">
+    <profile name="Shape Reference" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="21bb-37cc-af4a-d944">
       <characteristics>
         <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">⌖</characteristic>
         <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">⚔</characteristic>

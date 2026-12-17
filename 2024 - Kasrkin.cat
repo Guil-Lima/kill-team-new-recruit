@@ -1,95 +1,75 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="6d15-88a6-0c03-0e47" name="Kasrkin" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="9" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="6d15-88a6-0c03-0e47" name="Kasrkin" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="10" battleScribeVersion="2.03" type="catalogue">
   <entryLinks>
     <entryLink import="true" name="Equipment Reference" hidden="false" id="3da8-056b-2ac3-654c" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
       <selectionEntryGroups>
-        <selectionEntryGroup name="Equipo de facción" id="5aba-68dc-ab09-eef6" hidden="false">
+        <selectionEntryGroup name="Faction Equipment" id="5aba-68dc-ab09-eef6" hidden="false">
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="GUARDAMANOS" hidden="false" id="e3a9-185b-1864-0123">
+            <selectionEntry type="upgrade" import="true" name="FOREGRIP" hidden="false" id="e3a9-185b-1864-0123">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c3ae-e5f8-bccb-9361" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="GUARDAMANOS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="e175-c18f-4974-3c2c">
+                <profile name="FOREGRIP" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="e175-c18f-4974-3c2c">
                   <characteristics>
                     <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">KASRKIN
-EQUIPO DE FACCIÓN
-GUARDAMANOS
-Acoplado bajo el cañón, este guardamanos ayuda a
-estabilizar el arma del portador, mejorando su manejo a
-corto alcance.
-Siempre que un agente KASRKIN amigo dispare
-contra un agente a 3" o menos de él, las armas a
-distancia de su hoja de datos (salvo las armas que
-incluyan “pistola” en el nombre, p.ej. pistola láser
-potenciada, todos los perfiles de una pistola de
-plasma, etc.) tienen la regla de arma Certera 1.</characteristic>
+FACTION EQUIPMENT
+FOREGRIP
+Fitted under the barrel, this foregrip helps stabilise the bearer's weapon, improving its handling at close range.
+Whenever a friendly KASRKIN operative is shooting against an operative within 3" of it, the ranged weapons on its datacard (excluding weapons that include "pistol" in their name, e.g. hot-shot laspistol, all profiles of a plasma pistol, etc.) have the Accurate 1 weapon rule.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="MIRA DE LARGO ALCANCE" hidden="false" id="9e00-38e1-4c0d-abfc">
+            <selectionEntry type="upgrade" import="true" name="LONG-RANGE SCOPE" hidden="false" id="9e00-38e1-4c0d-abfc">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="acca-ae5c-c52d-86fe" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="MIRA DE LARGO ALCANCE" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="35f8-2257-9972-5f6e">
+                <profile name="LONG-RANGE SCOPE" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="35f8-2257-9972-5f6e">
                   <characteristics>
                     <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">KASRKIN
-EQUIPO DE FACCIÓN
-MIRA DE LARGO ALCANCE
-Esta arma tiene incorporada una mirilla de precisión, lo
-que le otorga mayor precisión a larga distancia.
-Siempre que un agente KASRKIN amigo dispare
-contra un agente a más de 6" de él, las armas
-potenciadas de ese agente amigo tienen la regla
-de arma Saturación.</characteristic>
+FACTION EQUIPMENT
+LONG-RANGE SCOPE
+This weapon has a built-in precision scope, giving it greater accuracy at long range.
+Whenever a friendly KASRKIN operative is shooting against an operative more than 6" from it, that friendly operative's hot-shot weapons have the Saturate weapon rule.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="RELIQUIAS DE CADIA" hidden="false" id="fab6-dcf7-4647-16b0">
+            <selectionEntry type="upgrade" import="true" name="RELICS OF CADIA" hidden="false" id="fab6-dcf7-4647-16b0">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1f47-55ba-ce20-6025" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="RELIQUIAS DE CADIA" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="8c5d-291d-9368-ee71">
+                <profile name="RELICS OF CADIA" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="8c5d-291d-9368-ee71">
                   <characteristics>
                     <characteristic name="Ability" typeId="3467-0678-083e-eb50">KASRKIN
-EQUIPO DE FACCIÓN
-RELIQUIAS DE CADIA
-Pequeños efectos personales recuerdan a los Kasrkin
-su hogar, aquellos a quienes han perdido, y el motivo
-por el que luchan.
-Una vez por punto de inflexión, cuando un agente
-KASRKIN amigo dispare, combata o
-contraataque, si sacas 2 o más fallos puedes
-descartar 1 de ellos para guardar otro como éxito
-normal en su lugar.</characteristic>
+FACTION EQUIPMENT
+RELICS OF CADIA
+Small personal effects remind the Kasrkin of home, of those they have lost, and of why they fight.
+Once per turning point, when a friendly KASRKIN operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="FILODAGAS" hidden="false" id="554f-2561-3f24-5cad">
+            <selectionEntry type="upgrade" import="true" name="COMBAT DAGGERS" hidden="false" id="554f-2561-3f24-5cad">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b54a-0878-0678-322c" includeChildSelections="false" />
               </constraints>
               <profiles>
-                <profile name="FILODAGAS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="1e93-d64b-25cf-56c1">
+                <profile name="COMBAT DAGGERS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="1e93-d64b-25cf-56c1">
                   <characteristics>
                     <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">KASRKIN
-EQUIPO DE FACCIÓN
-FILODAGAS
-Cuando es necesario combatir desde muy cerca,
-los Kasrkin recurren a sus filodagas para silenciar
-al enemigo.
-Los agentes KASRKIN amigos tienen la
-siguiente arma de combate:
-NOMBRE ATAQ. IMP. DAÑO
-Filodaga 3 4+ 3/4</characteristic>
+FACTION EQUIPMENT
+COMBAT DAGGERS
+When it's necessary to fight at very close quarters, the Kasrkin turn to their combat daggers to silence the enemy.
+Friendly KASRKIN operatives have the following melee weapon:
+NAME ATK HIT DMG
+Combat dagger 3 4+ 3/4</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="Filodaga" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="31d0-031f-58a9-c09c">
+                <profile name="Combat dagger" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="31d0-031f-58a9-c09c">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -105,16 +85,16 @@ Filodaga 3 4+ 3/4</characteristic>
     </entryLink>
   </entryLinks>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="Sargento" hidden="false" id="0cac-ce4d-27b6-ad76">
+    <selectionEntry type="model" import="true" name="Sergeant" hidden="false" id="0cac-ce4d-27b6-ad76">
       <categoryLinks>
         <categoryLink name="Kasrkin" hidden="false" id="25bb-e09b-69b9-a845" targetId="015a-5a0e-2298-32cf" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="8551-eeb8-89a6-420c" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="1923-7013-23cb-43bc" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Leader" hidden="false" id="c102-1267-0828-61dc" targetId="d999-8cad-8145-4efe" primary="true" />
-        <categoryLink name="Sargento" hidden="false" id="39ab-9ef6-fec7-2131" targetId="17c9-04a1-985a-e8a5" primary="false" />
+        <categoryLink name="Sergeant" hidden="false" id="39ab-9ef6-fec7-2131" targetId="17c9-04a1-985a-e8a5" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="SARGENTO KASRKIN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ea12-89a9-3f02-be41">
+        <profile name="KASRKIN SERGEANT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ea12-89a9-3f02-be41">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -122,44 +102,40 @@ Filodaga 3 4+ 3/4</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">9</characteristic>
           </characteristics>
         </profile>
-        <profile name="ORDEN TÁCTICA (0PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4d71-19eb-cc60-6ee6">
+        <profile name="TACTICAL ORDER (0AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4d71-19eb-cc60-6ee6">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente KASRKIN amigo. A continuación elige una HABILIDAD CON ARMAS adicional pero no puede ser la 
-misma para que la tenga ese agente hasta el paso de preparación de la siguiente fase de estrategia. Esto es además de cualquier 
-Habilidad con armas que tenga, pero no puedes elegir una que tenga ya.
- Alternativamente, en lugar de resolver el efecto de arriba, si tu marcador de Barrer área se encuentra en la zona de aniquilación, 
-puedes retirarlo y volver a colocarlo.
- Este agente no puede realizar esta acción si está en la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one friendly KASRKIN operative. Then select one additional SKILL AT ARMS for that operative to have until the Ready step of the next Strategy phase. This is in addition to any Skill at Arms it has, but you cannot select one it already has.
+Alternatively, instead of resolving the effect above, if your Sweep Area marker is in the killzone, you can remove it and place it again.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Liderazgo veterano" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="db76-0697-d8bf-fc31">
+        <profile name="Veteran Leadership" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="db76-0697-d8bf-fc31">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que este agente esté en la zona de aniquilación y uses el GAMBITO ESTRATÉGICO HABILIDAD 
-CON ARMAS, puedes elegir una HABILIDAD CON ARMAS adicional.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is in the killzone and you use the SKILL AT ARMS STRATEGY PLOY, you can select one additional SKILL AT ARMS.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armas" id="e6fd-c6b0-a76e-f557" hidden="false">
+        <selectionEntryGroup name="Weapons" id="e6fd-c6b0-a76e-f557" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2cf5-7e46-2d61-14e9-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2cf5-7e46-2d61-14e9-max" includeChildSelections="false" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Pistola bólter; Arma de energía" hidden="false" id="f99c-6ed9-f7e8-6aba">
+            <selectionEntry type="upgrade" import="true" name="Bolt pistol; Power weapon" hidden="false" id="f99c-6ed9-f7e8-6aba">
               <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Pistola bólter" hidden="false" id="9610-5a58-1816-f969">
+                <selectionEntry type="upgrade" import="true" name="Bolt pistol" hidden="false" id="9610-5a58-1816-f969">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9530-7bff-4705-964e-min" includeChildSelections="false" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9530-7bff-4705-964e-max" includeChildSelections="false" />
                   </constraints>
                   <profiles>
-                    <profile name="⌖ Pistola bólter" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7af2-a2e2-b0c1-79ec">
+                    <profile name="⌖ Bolt pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7af2-a2e2-b0c1-79ec">
                       <characteristics>
                         <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                         <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                         <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8"</characteristic>
+                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8"</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -169,43 +145,43 @@ CON ARMAS, puedes elegir una HABILIDAD CON ARMAS adicional.</characteristic>
                 </selectionEntry>
               </selectionEntries>
               <entryLinks>
-                <entryLink import="true" name="Arma de energía" hidden="false" id="fa3e-4086-215a-81a7" type="selectionEntry" targetId="3e8d-ac0c-830a-e31d" />
+                <entryLink import="true" name="Power weapon" hidden="false" id="fa3e-4086-215a-81a7" type="selectionEntry" targetId="3e8d-ac0c-830a-e31d" />
               </entryLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Rifle láser potenciado; Culata" hidden="false" id="a7b7-1fca-a084-bf92">
+            <selectionEntry type="upgrade" import="true" name="Hot-shot lasgun; Gun butt" hidden="false" id="a7b7-1fca-a084-bf92">
               <entryLinks>
-                <entryLink import="true" name="Rifle láser potenciado" hidden="false" id="2fe7-7bfd-f1b3-dfbf" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
-                <entryLink import="true" name="Culata" hidden="false" id="0adc-f091-f07e-9fdc" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+                <entryLink import="true" name="Hot-shot lasgun" hidden="false" id="2fe7-7bfd-f1b3-dfbf" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
+                <entryLink import="true" name="Gun butt" hidden="false" id="0adc-f091-f07e-9fdc" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
               </entryLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Pistola láser potenciada; Arma de energía" hidden="false" id="e1e7-d069-945d-f43a">
+            <selectionEntry type="upgrade" import="true" name="Hot-shot laspistol; Power weapon" hidden="false" id="e1e7-d069-945d-f43a">
               <entryLinks>
-                <entryLink import="true" name="Arma de energía" hidden="false" id="2105-83e7-88ca-542f" type="selectionEntry" targetId="3e8d-ac0c-830a-e31d" />
-                <entryLink import="true" name="Pistola láser potenciada" hidden="false" id="552b-b925-3a42-67d0" type="selectionEntry" targetId="429f-bf57-69d5-dedc" />
+                <entryLink import="true" name="Power weapon" hidden="false" id="2105-83e7-88ca-542f" type="selectionEntry" targetId="3e8d-ac0c-830a-e31d" />
+                <entryLink import="true" name="Hot-shot laspistol" hidden="false" id="552b-b925-3a42-67d0" type="selectionEntry" targetId="429f-bf57-69d5-dedc" />
               </entryLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Pistola de plasma; Espada sierra" hidden="false" id="68ff-7881-d728-7027">
+            <selectionEntry type="upgrade" import="true" name="Plasma pistol; Chainsword" hidden="false" id="68ff-7881-d728-7027">
               <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Pistola de plasma" hidden="false" id="ed13-e361-73b2-28f4">
+                <selectionEntry type="upgrade" import="true" name="Plasma pistol" hidden="false" id="ed13-e361-73b2-28f4">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fe13-7a63-174d-4a01-min" includeChildSelections="false" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fe13-7a63-174d-4a01-max" includeChildSelections="false" />
                   </constraints>
                   <profiles>
-                    <profile name="⌖ Pistola de plasma (normal)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d998-6969-2712-0eb6">
+                    <profile name="⌖ Plasma pistol (standard)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d998-6969-2712-0eb6">
                       <characteristics>
                         <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                         <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                         <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Penetración 1</characteristic>
+                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Piercing 1</characteristic>
                       </characteristics>
                     </profile>
-                    <profile name="⌖ Pistola de plasma (sobrecarga)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b0b2-17fd-b3e8-f7d2">
+                    <profile name="⌖ Plasma pistol (supercharge)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b0b2-17fd-b3e8-f7d2">
                       <characteristics>
                         <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                         <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                         <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Letal 5+, Penetración 1, Sobrecalentamiento</characteristic>
+                        <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Lethal 5+, Piercing 1, Hot</characteristic>
                       </characteristics>
                     </profile>
                   </profiles>
@@ -216,13 +192,13 @@ CON ARMAS, puedes elegir una HABILIDAD CON ARMAS adicional.</characteristic>
                     <infoLink name="Lethal x+" id="848a-aab3-57c2-19f6" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Espada sierra" hidden="false" id="2f63-a50a-686c-0297">
+                <selectionEntry type="upgrade" import="true" name="Chainsword" hidden="false" id="2f63-a50a-686c-0297">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fb25-706b-17c1-353d-min" includeChildSelections="false" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fb25-706b-17c1-353d-max" includeChildSelections="false" />
                   </constraints>
                   <profiles>
-                    <profile name="⚔ Espada sierra" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d8f4-6fcf-6823-3754">
+                    <profile name="⚔ Chainsword" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d8f4-6fcf-6823-3754">
                       <characteristics>
                         <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                         <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -242,9 +218,9 @@ CON ARMAS, puedes elegir una HABILIDAD CON ARMAS adicional.</characteristic>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="063c-0fa7-5390-d35b-max" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Médico de combate" hidden="false" id="b64d-4ab6-eb1c-6475">
+    <selectionEntry type="model" import="true" name="Combat Medic" hidden="false" id="b64d-4ab6-eb1c-6475">
       <profiles>
-        <profile name="MÉDICO DE COMBATE KASRKIN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="a7f6-cf35-7126-9288">
+        <profile name="KASRKIN COMBAT MEDIC" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="a7f6-cf35-7126-9288">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -252,46 +228,35 @@ CON ARMAS, puedes elegir una HABILIDAD CON ARMAS adicional.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="¡Sanitario!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0414-9d1d-2c3e-1ba6">
+        <profile name="Medic!" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0414-9d1d-2c3e-1ba6">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">La primera vez durante cada punto de inflexión que otro agente KASRKIN amigo vaya a resultar incapacitado 
-mientras era visible para este agente y estaba a 3" o menos de él, puedes usar esta regla siempre que ni este ni ese agente estén en la 
-zona de control de algún agente enemigo. Si lo haces, ese agente amigo no queda incapacitado, le queda 1 herida y no puede resultar 
-incapacitado durante el resto de la acción. Después de esa acción, ese agente amigo puede entonces realizar inmediatamente una 
-acción libre de Correr, pero debe terminar ese movimiento en la zona de control de este agente. Resta 1 a los atributos LPA de este 
-y de ese agente hasta el final de sus próximas activaciones respectivamente, y si esta regla fue usada durante la activación de ese 
-agente amigo, esa activación termina. No puedes usar esta regla si este agente resulta incapacitado, o si es una acción de Disparar 
-y este agente iba a ser el blanco primario o secundario.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The first time during each turning point that another friendly KASRKIN operative would be incapacitated while visible to and within 3" of this operative, you can use this rule, providing neither this nor that operative is within control range of an enemy operative. If you do, that friendly operative isn't incapacitated, has 1 wound remaining and cannot be incapacitated for the remainder of the action. After that action, that friendly operative can then immediately perform a free Dash action, but must end that move within this operative's control range. Subtract 1 from this and that operative's APL stats until the end of their next activations respectively, and if this rule was used during that friendly operative's activation, that activation ends. You cannot use this rule if this operative is incapacitated, or if it's a Shoot action and this operative would be a primary or secondary target.</characteristic>
           </characteristics>
         </profile>
-        <profile name="BOTIQUÍN (0PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="a35e-af32-fa41-5692">
+        <profile name="MEDIKIT (0AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="a35e-af32-fa41-5692">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente KASRKIN amigo en la zona de control de 
-este agente para que recupere hasta 2D3 heridas perdidas. 
-No puede ser un agente con el que se haya usado la regla 
-¡Sanitario! durante este punto de inflexión.
- Este agente no puede realizar esta acción si está en la zona 
-de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one friendly KASRKIN operative within this operative's control range to regain up to 2D3 lost wounds. It cannot be an operative that the Medic! rule was used on during this turning point.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Rifle láser potenciado" hidden="false" id="0455-8d84-a7c7-8b5d" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
-        <entryLink import="true" name="Culata" hidden="false" id="0169-55a3-6fd9-cd7c" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Hot-shot lasgun" hidden="false" id="0455-8d84-a7c7-8b5d" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="0169-55a3-6fd9-cd7c" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <categoryLinks>
         <categoryLink name="Kasrkin" hidden="false" id="ce6d-21e0-dfe6-8b3b" targetId="015a-5a0e-2298-32cf" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="6b72-abeb-2851-2f35" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="171c-ec78-33c4-f224" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Medic" hidden="false" id="2b89-55ac-e57a-4981" targetId="8200-47a2-61fb-5137" primary="false" />
-        <categoryLink name="Médico de combate" hidden="false" id="55b8-b04d-66b2-26e4" targetId="b3d8-feba-a80e-8717" primary="false" />
+        <categoryLink name="Combat Medic" hidden="false" id="55b8-b04d-66b2-26e4" targetId="b3d8-feba-a80e-8717" primary="false" />
         <categoryLink name="Operative" hidden="false" id="411a-cce8-18a6-38ef" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="9132-24a4-c59b-a8a8" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Soldado de demoliciones" hidden="false" id="6775-1dff-9608-93d8">
+    <selectionEntry type="model" import="true" name="Demo-Trooper" hidden="false" id="6775-1dff-9608-93d8">
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="8e52-02e4-a6a2-9dc1" includeChildSelections="false" />
       </constraints>
@@ -299,11 +264,11 @@ de control de un agente enemigo.</characteristic>
         <categoryLink name="Kasrkin" hidden="false" id="1699-12b2-415a-6168" targetId="015a-5a0e-2298-32cf" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="ce01-3763-cdef-0816" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="3687-c416-f51e-76b9" targetId="6361-ec46-c5e5-cbe9" primary="false" />
-        <categoryLink name="Soldado de demoliciones" hidden="false" id="ffae-e482-60ce-b553" targetId="bcd1-f5df-537f-44a0" primary="false" />
+        <categoryLink name="Demo-Trooper" hidden="false" id="ffae-e482-60ce-b553" targetId="bcd1-f5df-537f-44a0" primary="false" />
         <categoryLink name="Operative" hidden="false" id="5e15-5900-789d-7077" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <profiles>
-        <profile name="SOLDADO DE DEMOLICIONES KASRKIN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="7628-3b14-080f-9fdb">
+        <profile name="KASRKIN DEMO-TROOPER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="7628-3b14-080f-9fdb">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -311,51 +276,30 @@ de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Mina de fusión" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="032b-e4bb-e689-cfc0">
+        <profile name="Melta mine" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="032b-e4bb-e689-cfc0">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente lleva tu marcador de Mina de fusión. 
-Puede realizar la acción de Recoger marcador con ese 
-marcador, y cuando realiza la acción de Colocar marcador 
-con ese marcador, puede realizar inmediatamente una acción 
-libre de Correr. Ese marcador no puede colocarse en la zona de 
-control de un agente enemigo (si este agente queda incapacitado 
-mientras lleva ese marcador y el marcador no puede colocarse, 
-se retira junto a este agente).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative carries your Melta Mine marker. It can perform the Pick Up Marker action on that marker, and whenever it performs the Place Marker action with that marker, it can immediately perform a free Dash action. That marker cannot be placed within an enemy operative's control range (if this operative is incapacitated while carrying that marker and the marker cannot be placed, it's removed along with this operative).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Mina de proximidad" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="cedc-cf47-c3af-1c3c">
+        <profile name="Proximity mine" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="cedc-cf47-c3af-1c3c">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">La primera vez que tu marcador de Mina 
-de fusión quede en la zona de control de otro agente, retira 
-ese marcador e inflige 2D6+3 daños a ese agente; si no resulta 
-incapacitado, termina su acción (si estaba realizando una), 
-aunque los efectos de la misma no se hayan completado. Si no 
-puede ser colocado, muévelo la distancia mínima hasta que 
-se pueda. Ten en cuenta que este agente se ignora en lo que 
-respecta a estos efectos (no puede activar el marcador ni sufrir 
-daño debido a él).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The first time your Melta Mine marker is within another operative's control range, remove that marker and inflict 2D6+3 damage on that operative; if it isn't incapacitated, end its action (if it was performing one), even if that action's effects aren't fulfilled. If it cannot be placed, move it the minimum amount until it can be. Note that this operative is ignored for these effects (it cannot trigger the marker or take damage from it).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Blindaje antiexplosiones" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3246-a533-531e-f0b1">
+        <profile name="Blast Padding" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3246-a533-531e-f0b1">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que un agente dispare contra 
-este agente con un arma que tenga la regla de arma Área o 
-Ráfaga (salvo armas que tengan un perfil de barrido), puedes 
-repetir uno de tus dados de defensa. Además, este agente no 
-se ve afectado por la regla de arma x" Devastadora x (es decir, 
-Devastadora con una distancia) a menos que sea el blanco en 
-esa secuencia.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an operative is shooting against this operative with a weapon that has the Blast or Torrent weapon rule (excluding weapons that have a sweeping profile), you can re-roll one of your defence dice. In addition, this operative isn't affected by the x" Devastating x weapon rule (i.e. Devastating with a distance) unless it's the target during that sequence.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="ad12-fec4-b1d2-6903" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
-        <entryLink import="true" name="Pistola láser potenciada" hidden="false" id="684d-eba0-173f-b511" type="selectionEntry" targetId="429f-bf57-69d5-dedc" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="ad12-fec4-b1d2-6903" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Hot-shot laspistol" hidden="false" id="684d-eba0-173f-b511" type="selectionEntry" targetId="429f-bf57-69d5-dedc" />
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Tirador con lanzallamas" hidden="false" id="896c-1fab-3c1c-46f2">
+    <selectionEntry type="model" import="true" name="Flamer Gunner" hidden="false" id="896c-1fab-3c1c-46f2">
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="7897-028c-b1d6-ed3a" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="7897-028c-b1d6-ed3a" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="339a-c3ee-19c7-6281" includeChildSelections="false" />
@@ -366,21 +310,21 @@ esa secuencia.</characteristic>
         <categoryLink name="Astra Militarum" hidden="false" id="5ad7-ee76-9a96-7c37" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Gunner" hidden="false" id="bd8d-da8b-3949-0eea" targetId="3033-7558-d28f-53cf" primary="false" />
         <categoryLink name="Operative" hidden="false" id="7510-7a2e-47f0-94e1" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Tirador o francotirador" hidden="false" id="aff6-6f38-2dda-a1ba" targetId="7937-be09-a9d4-4b45" primary="false" />
+        <categoryLink name="Gunner or Sharpshooter" hidden="false" id="aff6-6f38-2dda-a1ba" targetId="7937-be09-a9d4-4b45" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Lanzallamas" hidden="false" id="209e-df25-d31b-ba13">
+        <selectionEntry type="upgrade" import="true" name="Flamer" hidden="false" id="209e-df25-d31b-ba13">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="aa4c-e762-2213-9e9a-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aa4c-e762-2213-9e9a-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Lanzallamas" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="10b1-95e8-3ef5-137e">
+            <profile name="⌖ Flamer" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="10b1-95e8-3ef5-137e">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Ráfaga 2", Saturación</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Torrent 2", Saturate</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -392,12 +336,12 @@ esa secuencia.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
-        <infoLink name="TIRADOR KASRKIN" id="a283-5e14-e734-84b4" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
+        <infoLink name="KASRKIN GUNNER" id="a283-5e14-e734-84b4" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Tirador con rifle de plasma" hidden="false" id="fb64-98d0-ed26-fc2c">
+    <selectionEntry type="model" import="true" name="Plasma Gun Gunner" hidden="false" id="fb64-98d0-ed26-fc2c">
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="bb1f-0b3a-aeda-6645" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="bb1f-0b3a-aeda-6645" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="fe8c-08c6-8217-dbc9" includeChildSelections="false" />
@@ -408,29 +352,29 @@ esa secuencia.</characteristic>
         <categoryLink name="Astra Militarum" hidden="false" id="c056-0a8a-3e15-8b91" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Gunner" hidden="false" id="3502-4a30-d4bf-fa8f" targetId="3033-7558-d28f-53cf" primary="false" />
         <categoryLink name="Operative" hidden="false" id="d548-e657-0d85-fc0c" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Tirador o francotirador" hidden="false" id="bc19-6213-2d17-bde2" targetId="7937-be09-a9d4-4b45" primary="false" />
+        <categoryLink name="Gunner or Sharpshooter" hidden="false" id="bc19-6213-2d17-bde2" targetId="7937-be09-a9d4-4b45" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Rifle de plasma" hidden="false" id="1b98-48b5-b92f-e13c">
+        <selectionEntry type="upgrade" import="true" name="Plasma gun" hidden="false" id="1b98-48b5-b92f-e13c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9ca2-2237-484b-1770-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9ca2-2237-484b-1770-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Rifle de plasma (normal)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="37d5-fba1-4961-6faf">
+            <profile name="⌖ Plasma gun (standard)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="37d5-fba1-4961-6faf">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Rifle de plasma (sobrecargado)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2b55-47cd-52f7-fe9b">
+            <profile name="⌖ Plasma gun (supercharge)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2b55-47cd-52f7-fe9b">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/6</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+, Penetración 1, Sobrecalentamiento</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+, Piercing 1, Hot</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -442,12 +386,12 @@ esa secuencia.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
-        <infoLink name="TIRADOR KASRKIN" id="1661-9c57-30c7-c247" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
+        <infoLink name="KASRKIN GUNNER" id="1661-9c57-30c7-c247" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Tirador con rifle de fusión" hidden="false" id="1a8b-71a4-243d-872b">
+    <selectionEntry type="model" import="true" name="Meltagun Gunner" hidden="false" id="1a8b-71a4-243d-872b">
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="5997-0987-61f0-db2a" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="5997-0987-61f0-db2a" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="ba39-1d30-d6a0-ad9f" includeChildSelections="false" />
@@ -458,21 +402,21 @@ esa secuencia.</characteristic>
         <categoryLink name="Astra Militarum" hidden="false" id="3075-b107-f5c0-c5f4" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Gunner" hidden="false" id="7e9b-05e4-88e8-468a" targetId="3033-7558-d28f-53cf" primary="false" />
         <categoryLink name="Operative" hidden="false" id="d1a4-bf3d-cd61-7cd4" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Tirador o francotirador" hidden="false" id="d6fb-0d19-8eef-2847" targetId="7937-be09-a9d4-4b45" primary="false" />
+        <categoryLink name="Gunner or Sharpshooter" hidden="false" id="d6fb-0d19-8eef-2847" targetId="7937-be09-a9d4-4b45" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Rifle de fusión" hidden="false" id="e603-02ab-54f8-39ab">
+        <selectionEntry type="upgrade" import="true" name="Meltagun" hidden="false" id="e603-02ab-54f8-39ab">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5730-ea7c-fe19-1f30-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5730-ea7c-fe19-1f30-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="Rifle de fusión" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2102-dfde-0eba-af78">
+            <profile name="Meltagun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2102-dfde-0eba-af78">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">6/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6", Devastadora 4, Penetración 2</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6", Devastating 4, Piercing 2</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -484,12 +428,12 @@ esa secuencia.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
-        <infoLink name="TIRADOR KASRKIN" id="060a-585d-2257-0820" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
+        <infoLink name="KASRKIN GUNNER" id="060a-585d-2257-0820" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Tirador con lanzagranadas" hidden="false" id="34aa-f821-a3d1-d025">
+    <selectionEntry type="model" import="true" name="Grenade Launcher Gunner" hidden="false" id="34aa-f821-a3d1-d025">
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="bb88-3ecb-f9f2-9ef5" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="bb88-3ecb-f9f2-9ef5" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="e763-8054-605d-38a8" includeChildSelections="false" />
@@ -500,29 +444,29 @@ esa secuencia.</characteristic>
         <categoryLink name="Astra Militarum" hidden="false" id="f16e-b6d2-284d-2b80" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Gunner" hidden="false" id="6a27-3853-63ad-7428" targetId="3033-7558-d28f-53cf" primary="false" />
         <categoryLink name="Operative" hidden="false" id="644c-fb0c-cf36-3bdc" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Tirador o francotirador" hidden="false" id="725c-2173-a03d-5f03" targetId="7937-be09-a9d4-4b45" primary="false" />
+        <categoryLink name="Gunner or Sharpshooter" hidden="false" id="725c-2173-a03d-5f03" targetId="7937-be09-a9d4-4b45" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Lanzagranadas" hidden="false" id="ec43-190d-8829-51b0">
+        <selectionEntry type="upgrade" import="true" name="Grenade launcher" hidden="false" id="ec43-190d-8829-51b0">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8d48-df02-4492-59e7-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8d48-df02-4492-59e7-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Lanzagranadas (frag)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="67a0-f4bf-cfdd-06f4">
+            <profile name="⌖ Grenade launcher (frag)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="67a0-f4bf-cfdd-06f4">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">2/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 2"</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 2"</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Lanzagranadas (perforante)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="1a74-b95e-42bd-49f5">
+            <profile name="⌖ Grenade launcher (krak)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="1a74-b95e-42bd-49f5">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -533,12 +477,12 @@ esa secuencia.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
-        <infoLink name="TIRADOR KASRKIN" id="80fe-c2e5-71f1-9d3f" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
+        <infoLink name="KASRKIN GUNNER" id="80fe-c2e5-71f1-9d3f" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Tirador con fusil repetidor potenciado" hidden="false" id="4a47-10ee-9054-7eaa">
+    <selectionEntry type="model" import="true" name="Hot-shot Volley Gun Gunner" hidden="false" id="4a47-10ee-9054-7eaa">
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="12fb-2d32-ff09-39a3" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="12fb-2d32-ff09-39a3" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="a528-4188-944d-5196" includeChildSelections="false" />
@@ -549,29 +493,29 @@ esa secuencia.</characteristic>
         <categoryLink name="Astra Militarum" hidden="false" id="4937-e565-3264-6687" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Gunner" hidden="false" id="be13-53a8-c74e-6c05" targetId="3033-7558-d28f-53cf" primary="false" />
         <categoryLink name="Operative" hidden="false" id="3707-a6b0-2d7d-fbb0" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Tirador o francotirador" hidden="false" id="4012-da40-c3cf-a263" targetId="7937-be09-a9d4-4b45" primary="false" />
+        <categoryLink name="Gunner or Sharpshooter" hidden="false" id="4012-da40-c3cf-a263" targetId="7937-be09-a9d4-4b45" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Fusil repetidor potenciado" hidden="false" id="7bf4-8b2d-d33e-f224">
+        <selectionEntry type="upgrade" import="true" name="Hot-shot volley gun" hidden="false" id="7bf4-8b2d-d33e-f224">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c5ae-a5cb-7473-52f6-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c5ae-a5cb-7473-52f6-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Fusil repetidor potenciado (concentrado)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5714-50f3-f138-0b74">
+            <profile name="⌖ Hot-shot volley gun (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5714-50f3-f138-0b74">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Críticos de penetración 1</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing Crits 1</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Fusil repetidor potenciado (barrido)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="50e0-b086-1fbd-b851">
+            <profile name="⌖ Hot-shot volley gun (sweeping)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="50e0-b086-1fbd-b851">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Críticos de penetración 1, Ráfaga 1"</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing Crits 1, Torrent 1"</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -582,12 +526,12 @@ esa secuencia.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
-        <infoLink name="TIRADOR KASRKIN" id="3e5e-b3a4-506e-b1dd" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
+        <infoLink name="KASRKIN GUNNER" id="3e5e-b3a4-506e-b1dd" hidden="false" type="profile" targetId="d0b1-f8b7-6205-af3e" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Francotirador" hidden="false" id="102c-2cb0-b448-883a">
+    <selectionEntry type="model" import="true" name="Sharpshooter" hidden="false" id="102c-2cb0-b448-883a">
       <profiles>
-        <profile name="FRANCOTIRADOR KASRKIN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="582d-a9d6-53dc-6055">
+        <profile name="KASRKIN SHARPSHOOTER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="582d-a9d6-53dc-6055">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -595,56 +539,50 @@ esa secuencia.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Capa de camuflaje" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="7802-5209-397c-7d41">
+        <profile name="Camo cloak" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="7802-5209-397c-7d41">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando un agente dispara contra este agente:
-• Ignora la regla de arma Saturación.
-• Si puedes guardar alguna salvación por cobertura, puedes guardar una salvación por 
-cobertura adicional, o puedes guardar una salvación por cobertura como éxito crítico 
-en su lugar. Esto no se acumula con las salvaciones por cobertura mejoradas debido 
-a terreno Aventajado.
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an operative is shooting against this operative:
+• Ignore the Saturate weapon rule.
+• If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn't cumulative with improved cover saves from Vantage terrain.
 *</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="57ab-84d4-2059-8272" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="57ab-84d4-2059-8272" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <categoryLinks>
         <categoryLink name="Kasrkin" hidden="false" id="b4ad-b1c3-df8f-d0c2" targetId="015a-5a0e-2298-32cf" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="62ee-4247-c704-d967" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="6538-08eb-de6d-d7c8" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Operative" hidden="false" id="9e81-90ce-b454-775b" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Francotirador" hidden="false" id="af48-cdc2-9433-c576" targetId="2b7a-6229-dcf0-a0e9" primary="false" />
-        <categoryLink name="Tirador o francotirador" hidden="false" id="49a3-388f-bc84-c400" targetId="7937-be09-a9d4-4b45" primary="false" />
+        <categoryLink name="Sharpshooter" hidden="false" id="af48-cdc2-9433-c576" targetId="2b7a-6229-dcf0-a0e9" primary="false" />
+        <categoryLink name="Gunner or Sharpshooter" hidden="false" id="49a3-388f-bc84-c400" targetId="7937-be09-a9d4-4b45" primary="false" />
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="8b8a-df12-8b5b-0394" includeChildSelections="false" />
       </constraints>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Rifle de francotirador potenciado" hidden="false" id="bf60-f6fe-f1cc-5b41">
+        <selectionEntry type="upgrade" import="true" name="Hot-shot marksman rifle" hidden="false" id="bf60-f6fe-f1cc-5b41">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="67be-aff8-995b-c617-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="67be-aff8-995b-c617-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Rifle de francotirador potenciado (oculto)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d789-413c-f956-5df5">
+            <profile name="⌖ Hot-shot marksman rifle (concealed)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d789-413c-f956-5df5">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 3, Pesada, Silenciosa, Posición oculta*</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 3, Heavy, Silent, Concealed Position*</characteristic>
               </characteristics>
             </profile>
-            <profile name="*Posición oculta" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d78b-76ff-e641-1d3a">
+            <profile name="*Concealed Position" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d78b-76ff-e641-1d3a">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente solo 
-puede usar esta arma la primera vez 
-que realice una acción de Disparar 
-durante la batalla.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can only use this weapon the first time it performs a Shoot action during the battle.</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Rifle de francotirador potenciado (móvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="beb1-9124-b63a-384c">
+            <profile name="⌖ Hot-shot marksman rifle (mobile)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="beb1-9124-b63a-384c">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -652,12 +590,12 @@ durante la batalla.</characteristic>
                 <characteristic name="WR" typeId="05b8-00a1-69af-14b6">-</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Rifle de francotirador potenciado (inmóvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="18e5-b92e-f4f9-2706">
+            <profile name="⌖ Hot-shot marksman rifle (stationary)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="18e5-b92e-f4f9-2706">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 3, Pesada</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 3, Heavy</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -669,9 +607,9 @@ durante la batalla.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Soldado de reconocimiento" hidden="false" id="2bcb-5e8f-e461-2a24">
+    <selectionEntry type="model" import="true" name="Recon-Trooper" hidden="false" id="2bcb-5e8f-e461-2a24">
       <profiles>
-        <profile name="SOLDADO DE RECONOCIMIENTO KASRKIN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6df2-de0b-6f5e-fb06">
+        <profile name="KASRKIN RECON-TROOPER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6df2-de0b-6f5e-fb06">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -679,44 +617,36 @@ durante la batalla.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Reconocer zona de aniquilación" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="c905-350c-eb6e-61aa">
+        <profile name="Scout the Killzone" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="c905-350c-eb6e-61aa">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">El ardid 
-de estrategia Reubicarse te cuesta 0PM 
-si este agente es el agente KASRKIN 
-amigo elegido.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The Relocate strategy ploy costs you 0CP if this operative is the friendly KASRKIN operative selected.</characteristic>
           </characteristics>
         </profile>
-        <profile name="ESCANEO AUSPEX (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="50be-4165-1d2f-a76a">
+        <profile name="AUSPEX SCAN (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="50be-4165-1d2f-a76a">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Hasta el inicio de la siguiente activación de este agente o hasta que sea 
-incapacitado (lo que ocurra antes), siempre que un agente enemigo esté a 8" o 
-menos de este agente, ese agente enemigo está siendo escaneado. Siempre que 
-un agente KASRKIN amigo dispare contra un agente enemigo que está siendo 
-escaneado, ese agente enemigo no puede estar ofuscado.
- Este agente no puede realizar esta acción si se encuentra en la zona de control de 
-un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Until the start of this operative's next activation or until it's incapacitated (whichever comes first), whenever an enemy operative is within 8" of this operative, that enemy operative is being scanned. Whenever a friendly KASRKIN operative is shooting an enemy operative that's being scanned, that enemy operative cannot be obscured.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Rifle láser potenciado" hidden="false" id="c1c5-e5e2-21b2-0725" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
-        <entryLink import="true" name="Culata" hidden="false" id="d1e0-b97f-5fd7-cc6a" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Hot-shot lasgun" hidden="false" id="c1c5-e5e2-21b2-0725" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="d1e0-b97f-5fd7-cc6a" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <categoryLinks>
         <categoryLink name="Kasrkin" hidden="false" id="0357-db00-2b55-22b6" targetId="015a-5a0e-2298-32cf" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="145b-45e7-b392-3df5" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="81fd-febe-b873-7270" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Operative" hidden="false" id="98fa-3894-b665-cea6" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Soldado de reconocimiento" hidden="false" id="08a9-fa3f-3dec-148a" targetId="b0ba-7e0c-fc85-2e6b" primary="false" />
+        <categoryLink name="Recon-Trooper" hidden="false" id="08a9-fa3f-3dec-148a" targetId="b0ba-7e0c-fc85-2e6b" primary="false" />
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="fafd-d9fc-001d-06e0" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Vocosoldado" hidden="false" id="7e0a-3ea2-e5d3-6b40">
+    <selectionEntry type="model" import="true" name="Vox-Trooper" hidden="false" id="7e0a-3ea2-e5d3-6b40">
       <profiles>
-        <profile name="VOCOSOLDADO KASRKIN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="24e3-c968-219f-dee3">
+        <profile name="KASRKIN VOX-TROOPER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="24e3-c968-219f-dee3">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -724,36 +654,31 @@ un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="COMUNICACIONES DE BATALLA (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="8624-3529-4acf-8adb">
+        <profile name="BATTLE COMMS (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="8624-3529-4acf-8adb">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige otro agente KASRKIN amigo distinto. Hasta el 
-final de la siguiente activación de ese agente, suma 1 a su 
-atributo LPA (hasta un máximo de 3 tras sumar todos los 
-cambios a su LPA).
- Este agente puede realizar esta acción dos veces durante 
-su activación, pero no puede realizarla si está en la zona de 
-control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one other friendly KASRKIN operative. Until the end of that operative's next activation, add 1 to its APL stat (to a maximum of 3 after all APL stat changes have been totalled).
+This operative can perform this action twice during its activation, but cannot perform it while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Rifle láser potenciado" hidden="false" id="ad8a-01c0-ad03-bb9c" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
-        <entryLink import="true" name="Culata" hidden="false" id="7152-8272-fa7e-1990" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Hot-shot lasgun" hidden="false" id="ad8a-01c0-ad03-bb9c" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="7152-8272-fa7e-1990" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <categoryLinks>
         <categoryLink name="Kasrkin" hidden="false" id="9bf6-a57b-9235-f90e" targetId="015a-5a0e-2298-32cf" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="1afe-0a49-edd0-2dcd" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="466b-37ce-5dd4-af72" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Operative" hidden="false" id="9914-2b9d-92c1-d67e" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Vocosoldado" hidden="false" id="a52b-3d7b-ed1b-ccb4" targetId="c0c5-e7c6-b3d4-7d8a" primary="false" />
+        <categoryLink name="Vox-Trooper" hidden="false" id="a52b-3d7b-ed1b-ccb4" targetId="c0c5-e7c6-b3d4-7d8a" primary="false" />
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="0d95-fb31-1fff-eab7" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="Soldado" hidden="false" id="ebaf-b2a4-80aa-6dc5">
+    <selectionEntry type="model" import="true" name="Trooper" hidden="false" id="ebaf-b2a4-80aa-6dc5">
       <profiles>
-        <profile name="Soldado" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6dd2-7ca2-0d90-d921">
+        <profile name="Trooper" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6dd2-7ca2-0d90-d921">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -761,26 +686,25 @@ control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Equipo adaptable" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2d17-f0f7-89a4-fd08">
+        <profile name="Adaptable Equipment" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2d17-f0f7-89a4-fd08">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Puedes llevar a cabo cada una de las siguientes opciones una vez por punto de inflexión:
-• Un agente SOLDADO KASRKIN amigo puede realizar la acción Granada de humo.
-• Un agente SOLDADO KASRKIN amigo puede realizar la acción Granada aturdidora.
-Las reglas para esas acciones figuran en el equipo universal. Realizar esas acciones usando esta regla no cuenta para sus límites de 
-acciones (es decir, si también eliges esas granadas como equipo).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">You can do each of the following once per turning point:
+• One friendly KASRKIN TROOPER operative can perform the Smoke Grenade action.
+• One friendly KASRKIN TROOPER operative can perform the Stun Grenade action.
+The rules for these actions are found in universal equipment. Performing these actions using this rule doesn't count towards their action limits (i.e. if you also select those grenades from equipment).</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Rifle láser potenciado" hidden="false" id="ed1a-bdaf-e01b-b9d7" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
-        <entryLink import="true" name="Culata" hidden="false" id="9591-82b7-f7fa-d03d" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
+        <entryLink import="true" name="Hot-shot lasgun" hidden="false" id="ed1a-bdaf-e01b-b9d7" type="selectionEntry" targetId="7aab-412e-3b9a-740c" />
+        <entryLink import="true" name="Gun butt" hidden="false" id="9591-82b7-f7fa-d03d" type="selectionEntry" targetId="9328-77a5-b685-0fcf" />
       </entryLinks>
       <categoryLinks>
         <categoryLink name="Kasrkin" hidden="false" id="3211-e17c-ef6c-f70e" targetId="015a-5a0e-2298-32cf" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="ed73-7844-8ce3-f8f6" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="8fc6-0348-6729-8740" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Operative" hidden="false" id="f80b-db3c-9eb2-52a1" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Soldado" hidden="false" id="27b6-e4d9-ca33-2370" targetId="0f36-4b9f-ea60-fd4f" primary="false" />
+        <categoryLink name="Trooper" hidden="false" id="27b6-e4d9-ca33-2370" targetId="0f36-4b9f-ea60-fd4f" primary="false" />
       </categoryLinks>
       <constraints>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="41df-a391-3257-210f" includeChildSelections="false" />
@@ -795,85 +719,49 @@ acciones (es decir, si también eliges esas granadas como equipo).</characterist
     </selectionEntry>
   </selectionEntries>
   <rules>
-    <rule name="Habilidad con armas" id="1509-80ae-2768-bb67" hidden="false">
+    <rule name="Skill at Arms" id="1509-80ae-2768-bb67" hidden="false">
       <description>KASRKIN
-REGLA DE FACCIÓN
-HABILIDAD CON ARMAS
-Los Kasrkin van donde se les necesita. Curtidos,
-implacables y equipados con las mejores armas
-disponibles, estos veteranos cumplen sus objetivos
-con profesionalidad, experiencia merecida y
-determinación tenaz.
-GAMBITO ESTRATÉGICO. Elige una HABILIDAD
-CON ARMAS para que la tengan los agentes
-KASRKIN amigos hasta el paso de Preparación
-de la siguiente fase de estrategia.
-LAS OPCIONES DE HABILIDAD CON ARMAS SE
-PRESENTAN EN CARTAS SEPARADAS
+FACTION RULE
+SKILL AT ARMS
+Kasrkin go where they are needed. Hardened, relentless and equipped with the best weapons available, these veterans accomplish their objectives with professionalism, hard-earned experience and steadfast determination.
+STRATEGY PLOY. Select one SKILL AT ARMS for friendly KASRKIN operatives to have until the Ready step of the next Strategy phase.
+SKILL AT ARMS OPTIONS ARE PRESENTED ON SEPARATE CARDS
 
 KASRKIN
-REGLA DE FACCIÓN
-HABILIDAD CON ARMAS
-Acribilladlos
-Estableciendo campos de disparo superpuestos
-mientras avanzan, los Kasrkin reaccionan a cualquier
-movimiento enemigo con una andanada letal.
-Las armas a distancia de los agentes KASRKIN
-amigos tienen la regla de arma Severa.
+FACTION RULE
+SKILL AT ARMS
+Gun Them Down
+Establishing overlapping fields of fire as they advance, the Kasrkin react to any enemy movement with a lethal volley.
+Friendly KASRKIN operatives' ranged weapons have the Severe weapon rule.
 
 KASRKIN
-REGLA DE FACCIÓN
-HABILIDAD CON ARMAS
-Golpead deprisa
-Los Kasrkin se enorgullecen de su capacidad física y
-pueden cubrir distancias rápidamente, incluso cargando
-con pesado equipo de combate.
-Cuando un agente KASRKIN amigo realice
-una acción de Reposicionarse, suma 1" a su
-atributo Movimiento.
+FACTION RULE
+SKILL AT ARMS
+Strike Fast
+Kasrkin take pride in their physical prowess and can cover distances quickly, even while carrying heavy combat gear.
+Whenever a friendly KASRKIN operative performs a Reposition action, add 1" to its Move stat.
 
 KASRKIN
-REGLA DE FACCIÓN
-HABILIDAD CON ARMAS
-Fríos como el hielo
-Todo Cadiano experimenta una vida de guerra sin cesar.
-Los elegidos para unirse a las filas de los Kasrkin se
-cuentan entre los más irreductibles.
-Siempre que un agente KASRKIN amigo
-combate o contraataca, o que un agente dispara
-contra él, la primera vez que un dado de ataque
-inflija Daño normal de 3 o más a este agente
-durante esa secuencia, reduce en 1 el daño
-que le inflige ese dado.
+FACTION RULE
+SKILL AT ARMS
+Cold as Ice
+Every Cadian experiences a life of unceasing war. Those chosen to join the ranks of the Kasrkin are among the most indomitable.
+Whenever a friendly KASRKIN operative is fighting or retaliating, or an operative is shooting it, the first time an attack dice inflicts Normal Dmg of 3 or more on this operative during that sequence, reduce the damage that dice inflicts on it by 1.
 
 KASRKIN
-REGLA DE FACCIÓN
-HABILIDAD CON ARMAS
-¡Por Cadia!
-Todos los Kasrkin aspiran a preservar el honor de su
-mundo natal destruido.
-Suma 1 al atributo Ataque de las armas de
-combate de los agentes KASRKIN amigos
-(hasta un máximo de 4). Siempre que un agente
-KASRKIN amigo combata, la primera vez
-que golpees durante esa secuencia, inflige 1
-daño adicional.</description>
+FACTION RULE
+SKILL AT ARMS
+For Cadia!
+All Kasrkin strive to preserve the honour of their destroyed home world.
+Add 1 to the Atk stat of friendly KASRKIN operatives' melee weapons (to a maximum of 4). Whenever a friendly KASRKIN operative is fighting, the first time you strike during that sequence, inflict 1 additional damage.</description>
     </rule>
-    <rule name="FUEGO RÁPIDO" id="5bad-c0a0-c23f-a569" hidden="false">
-      <description>Con una eficiencia letal nacida de un entrenamiento 
-implacable, los Kasrkin descargan lluvias de disparos 
-potenciados contra el enemigo.
-Cada agente KASRKIN amigo que no realice una 
-acción en la que se mueva durante su activación 
-puede realizar dos acciones de Disparar (que no 
-sean Ponerse en guardia) durante esa activación, 
-pero debe elegir una pistola bólter, una pistola 
-láser potenciada o un rifle láser potenciado para 
-ambas acciones.</description>
+    <rule name="RAPID FIRE" id="5bad-c0a0-c23f-a569" hidden="false">
+      <description>With a lethal efficiency born of relentless training, the Kasrkin unleash hails of hot-shot fire upon the enemy.
+Each friendly KASRKIN operative that doesn't perform an action in which it moves during its activation can perform two Shoot actions (excluding Guard) during that activation, but must select a bolt pistol, hot-shot laspistol or hot-shot lasgun for both actions.</description>
     </rule>
   </rules>
   <forceEntries>
-    <forceEntry name="Kill Team — Español" id="7911-5042-b0b6-7140" hidden="false">
+    <forceEntry name="Kill Team" id="7911-5042-b0b6-7140" hidden="false">
       <categoryLinks>
         <categoryLink name="Configuration" hidden="false" id="2bbd-7e87-5e90-5997" targetId="874b-0390-e5e2-1daa" />
         <categoryLink name="Reference" hidden="false" id="3f4e-70cb-eda8-e4e8" targetId="b318-a8d7-2d38-99a3" />
@@ -889,28 +777,28 @@ ambas acciones.</description>
   </forceEntries>
   <categoryEntries>
     <categoryEntry name="Kasrkin" id="015a-5a0e-2298-32cf" hidden="false" />
-    <categoryEntry name="Sargento" id="17c9-04a1-985a-e8a5" hidden="false" />
-    <categoryEntry name="Médico de combate" id="b3d8-feba-a80e-8717" hidden="false" />
-    <categoryEntry name="Soldado de demoliciones" id="bcd1-f5df-537f-44a0" hidden="false" />
-    <categoryEntry name="Tirador o francotirador" id="7937-be09-a9d4-4b45" hidden="true">
+    <categoryEntry name="Sergeant" id="17c9-04a1-985a-e8a5" hidden="false" />
+    <categoryEntry name="Combat Medic" id="b3d8-feba-a80e-8717" hidden="false" />
+    <categoryEntry name="Demo-Trooper" id="bcd1-f5df-537f-44a0" hidden="false" />
+    <categoryEntry name="Gunner or Sharpshooter" id="7937-be09-a9d4-4b45" hidden="true">
       <constraints>
         <constraint type="max" value="4" field="selections" scope="7911-5042-b0b6-7140" shared="true" id="5805-374c-a046-60a5" includeChildSelections="true" />
       </constraints>
     </categoryEntry>
-    <categoryEntry name="Soldado de reconocimiento" id="b0ba-7e0c-fc85-2e6b" hidden="false" />
-    <categoryEntry name="Francotirador" id="2b7a-6229-dcf0-a0e9" hidden="false" />
-    <categoryEntry name="Soldado" id="0f36-4b9f-ea60-fd4f" hidden="false" />
-    <categoryEntry name="Vocosoldado" id="c0c5-e7c6-b3d4-7d8a" hidden="false" />
+    <categoryEntry name="Recon-Trooper" id="b0ba-7e0c-fc85-2e6b" hidden="false" />
+    <categoryEntry name="Sharpshooter" id="2b7a-6229-dcf0-a0e9" hidden="false" />
+    <categoryEntry name="Trooper" id="0f36-4b9f-ea60-fd4f" hidden="false" />
+    <categoryEntry name="Vox-Trooper" id="c0c5-e7c6-b3d4-7d8a" hidden="false" />
   </categoryEntries>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Pistola láser potenciada" hidden="false" id="429f-bf57-69d5-dedc">
+    <selectionEntry type="upgrade" import="true" name="Hot-shot laspistol" hidden="false" id="429f-bf57-69d5-dedc">
       <profiles>
-        <profile name="⌖ Pistola láser potenciada" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f455-f3e1-e95a-5a2f">
+        <profile name="⌖ Hot-shot laspistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f455-f3e1-e95a-5a2f">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8"</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8"</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -922,14 +810,14 @@ ambas acciones.</description>
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b868-7e98-c1ce-5242-max" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Arma de energía" hidden="false" id="3e8d-ac0c-830a-e31d">
+    <selectionEntry type="upgrade" import="true" name="Power weapon" hidden="false" id="3e8d-ac0c-830a-e31d">
       <profiles>
-        <profile name="⚔ Arma de energía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2dc6-6d93-d5bf-2533">
+        <profile name="⚔ Power weapon" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2dc6-6d93-d5bf-2533">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -941,9 +829,9 @@ ambas acciones.</description>
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0423-5fb9-36c4-ea79-max" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Rifle láser potenciado" hidden="false" id="7aab-412e-3b9a-740c">
+    <selectionEntry type="upgrade" import="true" name="Hot-shot lasgun" hidden="false" id="7aab-412e-3b9a-740c">
       <profiles>
-        <profile name="⌖ Rifle láser potenciado" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c99c-ebb9-2a28-4c59">
+        <profile name="⌖ Hot-shot lasgun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c99c-ebb9-2a28-4c59">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -957,13 +845,13 @@ ambas acciones.</description>
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f43f-28ce-cb75-7688-max" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Culata" hidden="false" id="9328-77a5-b685-0fcf">
+    <selectionEntry type="upgrade" import="true" name="Gun butt" hidden="false" id="9328-77a5-b685-0fcf">
       <constraints>
         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="da91-9148-b950-f0f4-min" includeChildSelections="false" />
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="da91-9148-b950-f0f4-max" includeChildSelections="false" />
       </constraints>
       <profiles>
-        <profile name="⚔ Culata" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="859c-c4dc-b974-273d">
+        <profile name="⚔ Gun butt" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="859c-c4dc-b974-273d">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -983,7 +871,7 @@ ambas acciones.</description>
   </sharedSelectionEntries>
   <comment>January '26</comment>
   <sharedProfiles>
-    <profile name="TIRADOR KASRKIN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d0b1-f8b7-6205-af3e">
+    <profile name="KASRKIN GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d0b1-f8b7-6205-af3e">
       <characteristics>
         <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
         <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>

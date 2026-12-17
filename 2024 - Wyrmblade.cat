@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="d953-a8cd-d581-475e" name="Filosierpe" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="6" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="d953-a8cd-d581-475e" name="Wyrmblade" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="7" battleScribeVersion="2.03" type="catalogue">
   <forceEntries>
-    <forceEntry name="Comando Filosierpe" id="79f0-45ba-02bd-6637" hidden="false">
+    <forceEntry name="Wyrmblade Kill Team" id="79f0-45ba-02bd-6637" hidden="false">
       <categoryLinks>
         <categoryLink name="Configuration" hidden="false" id="25c4-9a64-3e6e-5781" targetId="874b-0390-e5e2-1daa" />
         <categoryLink name="Reference" hidden="false" id="4ccc-25f3-8c71-c425" targetId="b318-a8d7-2d38-99a3" />
@@ -28,60 +28,29 @@
     </forceEntry>
   </forceEntries>
   <rules>
-    <rule name="TERRITORIO FAMILIAR" id="59ab-50e8-f8c1-f5d1" hidden="false">
-      <description>Los Cultos Genestealer se infiltran en todos los estrados 
-de la sociedad imperial, acumulando conocimiento 
-sobre rutas de tránsito, pasadizos y túneles con los que 
-maniobrar alrededor del enemigo.
-Al desplegar un comando FILOSIERPE antes de 
-la batalla, un tercio de tu comando puede situarse ESCONDIDO: colócalos a un lado en lugar de 
-en la zona de aniquilación. Los agentes ACTIVO 
-DEL CULTO no pueden desplegarse ESCONDIDOS.
-En la fase de tiroteo, los agentes FILOSIERPE 
-amigos situados ESCONDIDOS se activan de 
-forma normal. Cuando lo hagas, puedes usar a 
-ese agente o hacerlo emerger. Si emerge, sitúalo 
-en la zona de aniquilación en una ubicción en que 
-pueda ser colocado del siguiente modo (deja de 
-estar ESCONDIDO):
-• Completamente a 6" o menos de tu zona de 
-descenso.
-• A más de 6" de todo agente enemigo.
-• Con una orden de tu elección.</description>
+    <rule name="FAMILIAR GROUND" id="59ab-50e8-f8c1-f5d1" hidden="false">
+      <description>Genestealer Cults infiltrate every stratum of Imperial society, accumulating knowledge of transit routes, passageways and tunnels with which to manoeuvre around the enemy.
+When setting up a WYRMBLADE kill team before the battle, one third of your kill team can be set up HIDDEN: set them aside instead of in the killzone. CULT AGENT operatives cannot be set up HIDDEN.
+In the Firefight phase, friendly WYRMBLADE operatives set up HIDDEN are activated as normal. When you do, you can expend that operative or have it emerge. If it emerges, set it up in the killzone in a location it can be placed as follows (it's no longer HIDDEN):
+• Wholly within 6" of your drop zone.
+• More than 6" from every enemy operative.
+• With an order of your choice.</description>
     </rule>
-    <rule name="ACTIVO DEL CULTO" id="43f5-ba9d-9c01-7f50" hidden="false">
-      <description>Los agentes elegidos por el Patriarca se diseminan entre 
-las fuerzas del Culto, proporcionando guía y motivación 
-a los fieles.
-Siempre que un agente dispare contra un agente 
-ACTIVO DEL CULTO FILOSIERPE amigo:
-• Ignora las reglas de armas Penetración y 
-Saturación.
-• Si puedes guardar alguna salvación por 
-cobertura, puedes guardar una salvación por 
-cobertura adicional, o puedes guardar una 
-salvación por cobertura como éxito crítico 
-en su lugar. Esto no se acumula con las 
-salvaciones por cobertura mejoradas debido a 
-terreno Aventajado.</description>
+    <rule name="CULT AGENT" id="43f5-ba9d-9c01-7f50" hidden="false">
+      <description>The agents chosen by the Patriarch spread throughout the forces of the Cult, providing guidance and motivation to the faithful.
+Whenever an operative is shooting against a friendly WYRMBLADE CULT AGENT operative:
+• Ignore the Piercing and Saturate weapon rules.
+• If you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn't cumulative with cover saves improved due to Vantage terrain.</description>
     </rule>
-    <rule name="EMBOSCADA DEL CULTO" id="6517-4b64-2dd2-7573" hidden="false">
-      <description>Cuando llega el Día de la Ascensión, el Culto golpea 
-al unísono, pillando por sorpresa a sus enemigos con 
-emboscadas letales y asaltos sorpresa.
-Siempre que un agente FILOSIERPE amigo 
-dispare o combata durante su activación, si su 
-orden cambió de ocultarse a trabarse al inicio de 
-esa activación, o no era visible para los agentes 
-enemigos al inicio de esa activación, las armas 
-de ese agente amigo tienen la regla de armas 
-Incesante.</description>
+    <rule name="CULT AMBUSH" id="6517-4b64-2dd2-7573" hidden="false">
+      <description>When the Day of Ascension comes, the Cult strikes as one, catching its enemies by surprise with deadly ambushes and surprise assaults.
+Whenever a friendly WYRMBLADE operative shoots or fights during its activation, if its order was changed from Conceal to Engage at the start of that activation, or it wasn't visible to enemy operatives at the start of that activation, that friendly operative's weapons have the Ceaseless weapon rule.</description>
     </rule>
   </rules>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="COMBATIENTE NEÓFITO" hidden="false" id="d9b7-a59e-f6fd-e02e">
+    <selectionEntry type="model" import="true" name="NEOPHYTE WARRIOR" hidden="false" id="d9b7-a59e-f6fd-e02e">
       <profiles>
-        <profile name="COMBATIENTE NEÓFITO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="9755-b9ab-63d7-2c84">
+        <profile name="NEOPHYTE WARRIOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="9755-b9ab-63d7-2c84">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -89,27 +58,22 @@ Incesante.</description>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">7</characteristic>
           </characteristics>
         </profile>
-        <profile name="Activación en grupo" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="bc5a-4278-e9b5-0084">
+        <profile name="Group Activation" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="bc5a-4278-e9b5-0084">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente quede usado, 
-debes activar a continuación otro agente COMBATIENTE 
-FILOSIERPE amigo apostado (si es posible) antes de que 
-active tu oponente. En cuanto ese otro agente quede usado, tu 
-oponente activa de manera normal (es decir, no puedes activar 
-más de dos agentes sucesivos mediante esta regla).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">When this operative is expended, you must then activate another ready friendly WYRMBLADE FIGHTER operative (if able) before your opponent activates. When that other operative is expended, your opponent activates as normal (i.e. you cannot activate more than two operatives in succession with this rule).</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
-        <categoryLink name="Filosierpe" hidden="false" id="979b-5af4-e7ff-076e" targetId="6127-545f-c590-4ff6" primary="false" />
+        <categoryLink name="Wyrmblade" hidden="false" id="979b-5af4-e7ff-076e" targetId="6127-545f-c590-4ff6" primary="false" />
         <categoryLink name="Operative" hidden="false" id="e436-6a4a-9784-5e9a" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Cultos Genestealer" hidden="false" id="4be5-cb94-f3ed-425e" targetId="1b89-f288-fcb6-6f97" primary="false" />
-        <categoryLink name="Neófito" hidden="false" id="ca49-91fd-0a28-39c4" targetId="7d20-a2de-37b6-c61e" primary="false" />
+        <categoryLink name="Genestealer Cults" hidden="false" id="4be5-cb94-f3ed-425e" targetId="1b89-f288-fcb6-6f97" primary="false" />
+        <categoryLink name="Neophyte" hidden="false" id="ca49-91fd-0a28-39c4" targetId="7d20-a2de-37b6-c61e" primary="false" />
         <categoryLink name="Warrior" hidden="false" id="fc1b-28b4-b1d9-81e1" targetId="2b69-f2aa-bd5c-70b2" primary="false" />
-        <categoryLink name="Tiránidos" hidden="false" id="b6a6-9622-7149-efbb" targetId="871e-8e59-202a-5530" primary="false" />
+        <categoryLink name="Tyranids" hidden="false" id="b6a6-9622-7149-efbb" targetId="871e-8e59-202a-5530" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="e645-78df-6f39-6b37" type="selectionEntry" targetId="4eae-d550-166e-e297">
+        <entryLink import="true" name="Gun butt" hidden="false" id="e645-78df-6f39-6b37" type="selectionEntry" targetId="4eae-d550-166e-e297">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ba9a-8928-15c1-7ead-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ba9a-8928-15c1-7ead-max" />
@@ -117,21 +81,21 @@ más de dos agentes sucesivos mediante esta regla).</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="cf44-f298-e8bc-54da" hidden="false">
+        <selectionEntryGroup name="Ranged weapon" id="cf44-f298-e8bc-54da" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3dd7-f8c4-2e5e-1c2e-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3dd7-f8c4-2e5e-1c2e-max" />
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Rifle automático" hidden="false" id="57b3-b6c9-582b-f8e0" type="selectionEntry" targetId="ec51-f820-acd0-5fdc" />
-            <entryLink import="true" name="Escopeta" hidden="false" id="cc76-c378-c2a7-1377" type="selectionEntry" targetId="70d3-b838-9307-68fb" />
+            <entryLink import="true" name="Autogun" hidden="false" id="57b3-b6c9-582b-f8e0" type="selectionEntry" targetId="ec51-f820-acd0-5fdc" />
+            <entryLink import="true" name="Shotgun" hidden="false" id="cc76-c378-c2a7-1377" type="selectionEntry" targetId="70d3-b838-9307-68fb" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="KELERMORFO" hidden="false" id="74fd-ba22-7782-d436">
+    <selectionEntry type="model" import="true" name="KELERMORPH" hidden="false" id="74fd-ba22-7782-d436">
       <profiles>
-        <profile name="KELERMORFO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="3076-3400-c667-bfe1">
+        <profile name="KELERMORPH" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="3076-3400-c667-bfe1">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -139,20 +103,14 @@ más de dos agentes sucesivos mediante esta regla).</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">9</characteristic>
           </characteristics>
         </profile>
-        <profile name="Pistolero experto" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="389f-15fc-a1ef-514d">
+        <profile name="Expert Gunslinger" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="389f-15fc-a1ef-514d">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente puede realizar dos acciones de 
-Disparar durante su activación.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can perform two Shoot actions during its activation.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Inspiración heroica" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4b05-41be-8e2b-051d">
+        <profile name="Heroic Inspiration" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4b05-41be-8e2b-051d">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que un agente NEÓFITO 
-FILOSIERPE amigo a 3" o menos de este agente y visible 
-para él dispara, combate o contraataca, si este agente ha 
-incapacitado a un agente enemigo durante este punto de 
-inflexión, las armas de ese agente amigo tienen la regla de armas 
-Severa.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever a friendly WYRMBLADE NEOPHYTE operative within 3" of this operative and visible to it is shooting, fighting or retaliating, if this operative has incapacitated an enemy operative during this turning point, that friendly operative's weapons have the Severe weapon rule.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -167,42 +125,42 @@ Severa.</characteristic>
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Filosierpe" hidden="false" id="33d3-0f92-6530-391d" targetId="6127-545f-c590-4ff6" primary="false" />
-        <categoryLink name="Cultos Genestealer" hidden="false" id="bc6b-2192-a266-4845" targetId="1b89-f288-fcb6-6f97" primary="false" />
-        <categoryLink name="Tiránidos" hidden="false" id="aa5a-0418-2b73-6a51" targetId="871e-8e59-202a-5530" primary="false" />
+        <categoryLink name="Wyrmblade" hidden="false" id="33d3-0f92-6530-391d" targetId="6127-545f-c590-4ff6" primary="false" />
+        <categoryLink name="Genestealer Cults" hidden="false" id="bc6b-2192-a266-4845" targetId="1b89-f288-fcb6-6f97" primary="false" />
+        <categoryLink name="Tyranids" hidden="false" id="aa5a-0418-2b73-6a51" targetId="871e-8e59-202a-5530" primary="false" />
         <categoryLink name="Operative" hidden="false" id="2538-2983-5de9-1aa5" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="ACTIVO DEL CULTO" hidden="false" id="5d40-787a-0895-0a1c" targetId="ff88-04d0-68ff-b02b" primary="false" />
-        <categoryLink name="KELERMORFO" hidden="false" id="d2c4-8d69-2efc-5558" targetId="99f5-952a-51b6-056e" primary="false" />
+        <categoryLink name="CULT AGENT" hidden="false" id="5d40-787a-0895-0a1c" targetId="ff88-04d0-68ff-b02b" primary="false" />
+        <categoryLink name="KELERMORPH" hidden="false" id="d2c4-8d69-2efc-5558" targetId="99f5-952a-51b6-056e" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Revólveres libertador" hidden="false" id="8cfd-4d5c-a66a-3a61">
+        <selectionEntry type="upgrade" import="true" name="Liberator autostubs" hidden="false" id="8cfd-4d5c-a66a-3a61">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4161-a9ca-71cb-ff6f-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4161-a9ca-71cb-ff6f-max" />
           </constraints>
           <profiles>
-            <profile name="⌖ Revólveres libertador (hipersentido)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a7c6-3415-d745-8c70">
+            <profile name="⌖ Liberator autostubs (hypersense)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a7c6-3415-d745-8c70">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6", Buscadora (Ligero), Saturación, Hipersentido*</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6", Seek (Light), Saturate, Hypersense*</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Revólveres libertador (largo alcance)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="fe0a-e902-6fc4-17ef">
+            <profile name="⌖ Liberator autostubs (long range)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="fe0a-e902-6fc4-17ef">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Críticos de penetración 1, Desgarradora</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing Crits 1, Rending</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Revólveres libertador (corto alcance)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d2db-e3f6-dce0-2c2f">
+            <profile name="⌖ Liberator autostubs (short range)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d2db-e3f6-dce0-2c2f">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Desgarradora, Penetración 1</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Rending, Piercing 1</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -214,20 +172,19 @@ Severa.</characteristic>
             <infoLink name="Seek" id="7455-a7f8-79a4-a8ab" hidden="false" type="rule" targetId="a33d-4e90-5794-6e20" />
           </infoLinks>
           <rules>
-            <rule name="*Hipersentido" id="9e5a-4fe4-4939-51c6" hidden="false">
-              <description>Cuando este agente dispara con este perfil de 
-arma, los agentes enemigos no pueden estar ofuscados.</description>
+            <rule name="*Hypersense" id="9e5a-4fe4-4939-51c6" hidden="false">
+              <description>Whenever this operative is shooting with this weapon profile, enemy operatives cannot be obscured.</description>
             </rule>
           </rules>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Cuchillo de Kelermorfo" hidden="false" id="72c8-c31c-2586-c8a5">
+        <selectionEntry type="upgrade" import="true" name="Kelermorph knife" hidden="false" id="72c8-c31c-2586-c8a5">
           <profiles>
-            <profile name="⚔ Cuchillo de Kelermorfo" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f5b4-af1c-8d27-4318">
+            <profile name="⚔ Kelermorph knife" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f5b4-af1c-8d27-4318">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -239,16 +196,11 @@ arma, los agentes enemigos no pueden estar ofuscados.</description>
             <infoLink name="Rending" id="7a37-99e0-fd0a-44c5" hidden="false" type="rule" targetId="b903-6f79-129d-4ec9" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Inspiración heroica" hidden="false" id="c3d5-d55a-819f-0078">
+        <selectionEntry type="upgrade" import="true" name="Heroic Inspiration" hidden="false" id="c3d5-d55a-819f-0078">
           <profiles>
-            <profile name="Inspiración heroica" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="e430-0d4a-9570-d08e">
+            <profile name="Heroic Inspiration" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="e430-0d4a-9570-d08e">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que un agente NEÓFITO 
-FILOSIERPE amigo a 3" o menos de este agente y visible 
-para él dispara, combate o contraataca, si este agente ha 
-incapacitado a un agente enemigo durante este punto de 
-inflexión, las armas de ese agente amigo tienen la regla de armas 
-Severa.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever a friendly WYRMBLADE NEOPHYTE operative within 3" of this operative and visible to it is shooting, fighting or retaliating, if this operative has incapacitated an enemy operative during this turning point, that friendly operative's weapons have the Severe weapon rule.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -262,9 +214,9 @@ Severa.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LÍDER NEÓFITO" hidden="false" id="e2e6-525d-4ef2-b5ad">
+    <selectionEntry type="model" import="true" name="NEOPHYTE LEADER" hidden="false" id="e2e6-525d-4ef2-b5ad">
       <profiles>
-        <profile name="LÍDER NEÓFITO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="7fb8-f429-e097-2c79">
+        <profile name="NEOPHYTE LEADER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="7fb8-f429-e097-2c79">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -272,12 +224,9 @@ Severa.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Vector de sombra" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="040a-a262-5f5b-879e">
+        <profile name="Shadow Vector" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="040a-a262-5f5b-879e">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por punto de inflexión, puedes 
-usar el ardid de tiroteo Serpiente enroscada o Desvanecerse 
-en la oscuridad por 0PM si el agente FILOSIERPE amigo 
-especificado es un NEÓFITO visible para este agente.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, you can use the Coiled Serpent or Fade into Darkness firefight ploy for 0CP if the specified friendly WYRMBLADE operative is a NEOPHYTE visible to this operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -292,21 +241,21 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Filosierpe" hidden="false" id="ef6b-8d9c-9e65-e376" targetId="6127-545f-c590-4ff6" primary="false" />
-        <categoryLink name="Cultos Genestealer" hidden="false" id="2e26-2566-d4b8-8d55" targetId="1b89-f288-fcb6-6f97" primary="false" />
-        <categoryLink name="Tiránidos" hidden="false" id="0f1d-46da-0369-53d6" targetId="871e-8e59-202a-5530" primary="false" />
+        <categoryLink name="Wyrmblade" hidden="false" id="ef6b-8d9c-9e65-e376" targetId="6127-545f-c590-4ff6" primary="false" />
+        <categoryLink name="Genestealer Cults" hidden="false" id="2e26-2566-d4b8-8d55" targetId="1b89-f288-fcb6-6f97" primary="false" />
+        <categoryLink name="Tyranids" hidden="false" id="0f1d-46da-0369-53d6" targetId="871e-8e59-202a-5530" primary="false" />
         <categoryLink name="Leader" hidden="false" id="808c-eb88-a7d9-072b" targetId="d999-8cad-8145-4efe" primary="true" />
-        <categoryLink name="Neófito" hidden="false" id="9ae6-9298-64f7-a6b5" targetId="7d20-a2de-37b6-c61e" primary="false" />
+        <categoryLink name="Neophyte" hidden="false" id="9ae6-9298-64f7-a6b5" targetId="7d20-a2de-37b6-c61e" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Armas" id="e0df-c442-5ee4-9ffb" hidden="false">
+        <selectionEntryGroup name="Weapons" id="e0df-c442-5ee4-9ffb" hidden="false">
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Arma a distancia" hidden="false" id="f83b-5639-ef0d-a8f5">
+            <selectionEntry type="upgrade" import="true" name="Ranged weapon" hidden="false" id="f83b-5639-ef0d-a8f5">
               <selectionEntryGroups>
-                <selectionEntryGroup name="Arma a distancia" id="1820-bf01-bb19-2df3" hidden="false">
+                <selectionEntryGroup name="Ranged weapon" id="1820-bf01-bb19-2df3" hidden="false">
                   <entryLinks>
-                    <entryLink import="true" name="Rifle automático" hidden="false" id="0af5-0b16-1f14-004e" type="selectionEntry" targetId="ec51-f820-acd0-5fdc" />
-                    <entryLink import="true" name="Escopeta" hidden="false" id="dc0a-f0ab-9e9e-78ae" type="selectionEntry" targetId="70d3-b838-9307-68fb" />
+                    <entryLink import="true" name="Autogun" hidden="false" id="0af5-0b16-1f14-004e" type="selectionEntry" targetId="ec51-f820-acd0-5fdc" />
+                    <entryLink import="true" name="Shotgun" hidden="false" id="dc0a-f0ab-9e9e-78ae" type="selectionEntry" targetId="70d3-b838-9307-68fb" />
                   </entryLinks>
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4161-8d5c-d257-564a-min" />
@@ -315,7 +264,7 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 </selectionEntryGroup>
               </selectionEntryGroups>
               <entryLinks>
-                <entryLink import="true" name="Culata" hidden="false" id="6bfc-a9a6-002b-5126" type="selectionEntry" targetId="4eae-d550-166e-e297">
+                <entryLink import="true" name="Gun butt" hidden="false" id="6bfc-a9a6-002b-5126" type="selectionEntry" targetId="4eae-d550-166e-e297">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e974-226c-da52-379b-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e974-226c-da52-379b-max" />
@@ -323,22 +272,22 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 </entryLink>
               </entryLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Pistola y arma cuerpo a cuerpo" hidden="false" id="5ad7-e4fa-1dd0-271b">
+            <selectionEntry type="upgrade" import="true" name="Pistol and melee weapon" hidden="false" id="5ad7-e4fa-1dd0-271b">
               <selectionEntryGroups>
-                <selectionEntryGroup name="Pistola" id="6b21-1030-2e19-4ec5" hidden="false">
+                <selectionEntryGroup name="Pistol" id="6b21-1030-2e19-4ec5" hidden="false">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="92be-52d6-9aaf-ac19-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="92be-52d6-9aaf-ac19-max" />
                   </constraints>
                   <selectionEntries>
-                    <selectionEntry type="upgrade" import="true" name="Pistola bólter" hidden="false" id="e555-4f46-c662-d7a7">
+                    <selectionEntry type="upgrade" import="true" name="Bolt pistol" hidden="false" id="e555-4f46-c662-d7a7">
                       <profiles>
-                        <profile name="⌖ Pistola bólter" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d4f4-ef68-e863-6728">
+                        <profile name="⌖ Bolt pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d4f4-ef68-e863-6728">
                           <characteristics>
                             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8"</characteristic>
+                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8"</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -346,14 +295,14 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                         <infoLink name="Range x" id="c471-d655-1119-2705" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry type="upgrade" import="true" name="Pistola automática artesanal" hidden="false" id="5281-3b65-cdcf-f3e9">
+                    <selectionEntry type="upgrade" import="true" name="Crafted autopistol" hidden="false" id="5281-3b65-cdcf-f3e9">
                       <profiles>
-                        <profile name="⌖ Pistola automática artesanal" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2762-3672-88f9-c0ec">
+                        <profile name="⌖ Crafted autopistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2762-3672-88f9-c0ec">
                           <characteristics>
                             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">2/4</characteristic>
-                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Letal 5+</characteristic>
+                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Lethal 5+</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -362,14 +311,14 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                         <infoLink name="Lethal x+" id="5fbe-3c74-7f7a-206a" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry type="upgrade" import="true" name="Pistola telaraña" hidden="false" id="5ce5-772c-d810-d9bf">
+                    <selectionEntry type="upgrade" import="true" name="Web pistol" hidden="false" id="5ce5-772c-d810-d9bf">
                       <profiles>
-                        <profile name="⌖ Pistola telaraña" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4d81-2158-9383-fbe7">
+                        <profile name="⌖ Web pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4d81-2158-9383-fbe7">
                           <characteristics>
                             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6", Aturdidora, Severa</characteristic>
+                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6", Stun, Severe</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -381,15 +330,15 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                     </selectionEntry>
                   </selectionEntries>
                 </selectionEntryGroup>
-                <selectionEntryGroup name="Arma cuerpo a cuerpo" id="7a66-8d82-566a-ce78" hidden="false">
+                <selectionEntryGroup name="Melee weapon" id="7a66-8d82-566a-ce78" hidden="false">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d2a3-d358-b7de-7a4b-min" />
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d2a3-d358-b7de-7a4b-max" />
                   </constraints>
                   <selectionEntries>
-                    <selectionEntry type="upgrade" import="true" name="Espada sierra" hidden="false" id="5386-40ec-71dd-e140">
+                    <selectionEntry type="upgrade" import="true" name="Chainsword" hidden="false" id="5386-40ec-71dd-e140">
                       <profiles>
-                        <profile name="⚔ Espada sierra" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ecda-ed8c-6d3b-884a">
+                        <profile name="⚔ Chainsword" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ecda-ed8c-6d3b-884a">
                           <characteristics>
                             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -399,14 +348,14 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                         </profile>
                       </profiles>
                     </selectionEntry>
-                    <selectionEntry type="upgrade" import="true" name="Maza de energía" hidden="false" id="444c-3c87-c9fb-45cf">
+                    <selectionEntry type="upgrade" import="true" name="Power maul" hidden="false" id="444c-3c87-c9fb-45cf">
                       <profiles>
-                        <profile name="⚔ Maza de energía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6a6c-dd3e-e463-2380">
+                        <profile name="⚔ Power maul" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6a6c-dd3e-e463-2380">
                           <characteristics>
                             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Choque</characteristic>
+                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Shock</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -414,14 +363,14 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                         <infoLink name="Shock" id="7a2b-70d8-e68c-2043" hidden="false" type="rule" targetId="c544-8d4c-4109-4eec" />
                       </infoLinks>
                     </selectionEntry>
-                    <selectionEntry type="upgrade" import="true" name="Pico de energía" hidden="false" id="6384-302d-06b5-48dd">
+                    <selectionEntry type="upgrade" import="true" name="Power pick" hidden="false" id="6384-302d-06b5-48dd">
                       <profiles>
-                        <profile name="⚔ Pico de energía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4bd1-ccba-7221-c23c">
+                        <profile name="⚔ Power pick" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4bd1-ccba-7221-c23c">
                           <characteristics>
                             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora</characteristic>
+                            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending</characteristic>
                           </characteristics>
                         </profile>
                       </profiles>
@@ -441,9 +390,9 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="TIRADOR NEÓFITO" hidden="false" id="8d84-f1bc-08f1-9b10">
+    <selectionEntry type="model" import="true" name="NEOPHYTE GUNNER" hidden="false" id="8d84-f1bc-08f1-9b10">
       <profiles>
-        <profile name="TIRADOR NEÓFITO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="4d07-8afc-b72b-92b1">
+        <profile name="NEOPHYTE GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="4d07-8afc-b72b-92b1">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -463,15 +412,15 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Filosierpe" hidden="false" id="faa7-b0c4-8a35-cf99" targetId="6127-545f-c590-4ff6" primary="false" />
-        <categoryLink name="Cultos Genestealer" hidden="false" id="e0bb-acf2-a35d-0f32" targetId="1b89-f288-fcb6-6f97" primary="false" />
-        <categoryLink name="Tiránidos" hidden="false" id="9ff4-db35-56b8-669e" targetId="871e-8e59-202a-5530" primary="false" />
+        <categoryLink name="Wyrmblade" hidden="false" id="faa7-b0c4-8a35-cf99" targetId="6127-545f-c590-4ff6" primary="false" />
+        <categoryLink name="Genestealer Cults" hidden="false" id="e0bb-acf2-a35d-0f32" targetId="1b89-f288-fcb6-6f97" primary="false" />
+        <categoryLink name="Tyranids" hidden="false" id="9ff4-db35-56b8-669e" targetId="871e-8e59-202a-5530" primary="false" />
         <categoryLink name="Operative" hidden="false" id="9889-bbe4-de90-82a0" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Neófito" hidden="false" id="6669-109a-2103-b1ee" targetId="7d20-a2de-37b6-c61e" primary="false" />
+        <categoryLink name="Neophyte" hidden="false" id="6669-109a-2103-b1ee" targetId="7d20-a2de-37b6-c61e" primary="false" />
         <categoryLink name="Gunner" hidden="false" id="5908-bb47-d3d4-46df" targetId="3033-7558-d28f-53cf" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="3df3-3cf0-7f47-cbe2" type="selectionEntry" targetId="4eae-d550-166e-e297">
+        <entryLink import="true" name="Gun butt" hidden="false" id="3df3-3cf0-7f47-cbe2" type="selectionEntry" targetId="4eae-d550-166e-e297">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2f9c-44e1-6044-4a78-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2f9c-44e1-6044-4a78-max" />
@@ -479,13 +428,13 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="5cee-193a-2007-8232" hidden="false">
+        <selectionEntryGroup name="Ranged weapon" id="5cee-193a-2007-8232" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ecb1-8af5-7c89-4a05-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ecb1-8af5-7c89-4a05-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Lanzallamas" hidden="false" id="83ca-2ccd-24e1-be34">
+            <selectionEntry type="upgrade" import="true" name="Flamer" hidden="false" id="83ca-2ccd-24e1-be34">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="b9bc-f813-1eda-d161" includeChildSelections="true" />
               </constraints>
@@ -497,12 +446,12 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Lanzallamas" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="bb6e-3c12-6172-f777">
+                <profile name="⌖ Flamer" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="bb6e-3c12-6172-f777">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Ráfaga 2", Saturación</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Torrent 2", Saturate</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -512,7 +461,7 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 <infoLink name="Torrent x" id="5420-86e3-abfe-5122" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Lanzagranadas" hidden="false" id="1916-d344-6793-a823">
+            <selectionEntry type="upgrade" import="true" name="Grenade launcher" hidden="false" id="1916-d344-6793-a823">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="5ae0-4d66-7dff-6c6a" includeChildSelections="true" />
               </constraints>
@@ -524,20 +473,20 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Lanzagranadas (frag)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3192-73f2-e6e2-0dbb">
+                <profile name="⌖ Grenade launcher (frag)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3192-73f2-e6e2-0dbb">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">2/4</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 2"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 2"</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Lanzagranadas (perforante)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c2cd-311b-629f-fb32">
+                <profile name="⌖ Grenade launcher (krak)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c2cd-311b-629f-fb32">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -546,7 +495,7 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 <infoLink name="Piercing x" id="78fa-bc3d-276f-0fd5" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Lanzarredes" hidden="false" id="940b-34a0-1447-028b">
+            <selectionEntry type="upgrade" import="true" name="Webber" hidden="false" id="940b-34a0-1447-028b">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="98a9-dd05-78ce-99ed" includeChildSelections="true" />
               </constraints>
@@ -558,12 +507,12 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Lanzarredes" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8749-eb0a-8d95-8f56">
+                <profile name="⌖ Webber" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8749-eb0a-8d95-8f56">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 12", Severa, Aturdidora</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 12", Severe, Stun</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -577,9 +526,9 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="TIRADOR PESADO NEÓFITO" hidden="false" id="2a3a-ceaa-9ed3-431b">
+    <selectionEntry type="model" import="true" name="NEOPHYTE HEAVY GUNNER" hidden="false" id="2a3a-ceaa-9ed3-431b">
       <profiles>
-        <profile name="TIRADOR PESADO NEÓFITO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="fc86-4e55-58aa-bf3c">
+        <profile name="NEOPHYTE HEAVY GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="fc86-4e55-58aa-bf3c">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -599,21 +548,21 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Filosierpe" hidden="false" id="2898-5fe3-8936-8686" targetId="6127-545f-c590-4ff6" primary="false" />
-        <categoryLink name="Cultos Genestealer" hidden="false" id="612f-7e2a-4941-0a72" targetId="1b89-f288-fcb6-6f97" primary="false" />
+        <categoryLink name="Wyrmblade" hidden="false" id="2898-5fe3-8936-8686" targetId="6127-545f-c590-4ff6" primary="false" />
+        <categoryLink name="Genestealer Cults" hidden="false" id="612f-7e2a-4941-0a72" targetId="1b89-f288-fcb6-6f97" primary="false" />
         <categoryLink name="Operative" hidden="false" id="0e8e-e789-78df-7d79" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Tiránidos" hidden="false" id="3730-f7db-4b7b-94d8" targetId="871e-8e59-202a-5530" primary="false" />
-        <categoryLink name="Neófito" hidden="false" id="c745-2270-65f8-b462" targetId="7d20-a2de-37b6-c61e" primary="false" />
+        <categoryLink name="Tyranids" hidden="false" id="3730-f7db-4b7b-94d8" targetId="871e-8e59-202a-5530" primary="false" />
+        <categoryLink name="Neophyte" hidden="false" id="c745-2270-65f8-b462" targetId="7d20-a2de-37b6-c61e" primary="false" />
         <categoryLink name="Heavy Gunner" hidden="false" id="3d44-f9ab-1d92-8f8a" targetId="73b9-55cd-a334-d65c" primary="false" />
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma pesada" id="5639-fb8e-5255-04f6" hidden="false">
+        <selectionEntryGroup name="Heavy weapon" id="5639-fb8e-5255-04f6" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2b68-6c17-b0fe-da5e-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2b68-6c17-b0fe-da5e-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Ametralladora pesada" hidden="false" id="9d12-9ccb-b1de-155f">
+            <selectionEntry type="upgrade" import="true" name="Heavy stubber" hidden="false" id="9d12-9ccb-b1de-155f">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="7e1a-58e6-ba78-a091" includeChildSelections="true" />
               </constraints>
@@ -625,20 +574,20 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Ametralladora pesada (concentrada)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c238-7361-0d2d-7789">
+                <profile name="⌖ Heavy stubber (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c238-7361-0d2d-7789">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Pesada (solo Correr)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Heavy (Dash only)</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Ametralladora pesada (barrido)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="06cc-7cd9-aa17-414c">
+                <profile name="⌖ Heavy stubber (sweeping)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="06cc-7cd9-aa17-414c">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Pesada (solo Correr), Ráfaga 1"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Heavy (Dash only), Torrent 1"</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -647,7 +596,7 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 <infoLink name="Torrent x" id="2f32-0192-0ad2-83ab" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Láser de minería" hidden="false" id="c140-4c82-8bd1-2f82">
+            <selectionEntry type="upgrade" import="true" name="Mining laser" hidden="false" id="c140-4c82-8bd1-2f82">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="e6b9-0fbe-abb4-c997" includeChildSelections="true" />
               </constraints>
@@ -659,12 +608,12 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Láser de minería" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a0ae-8127-0d08-f472">
+                <profile name="⌖ Mining laser" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a0ae-8127-0d08-f472">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/6</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1, Pesada (soloCorrer)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1, Heavy (Dash only)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -673,7 +622,7 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 <infoLink name="Piercing x" id="787e-0f37-d012-9e32" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Cañón sísmico" hidden="false" id="4ce9-c4af-6e65-7dcf">
+            <selectionEntry type="upgrade" import="true" name="Seismic cannon" hidden="false" id="4ce9-c4af-6e65-7dcf">
               <constraints>
                 <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="c00e-e65d-b4c0-8a17" includeChildSelections="true" />
               </constraints>
@@ -685,20 +634,20 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="⌖ Cañón sísmico (onda larga)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="21f3-5864-62a4-2f30">
+                <profile name="⌖ Seismic cannon (long-wave)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="21f3-5864-62a4-2f30">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">6</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">2/2</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 1", Aturdidora, Pesada (solo Correr)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 1", Stun, Heavy (Dash only)</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Cañón sísmico (onda corta)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ca2c-7f24-bf92-9bbb">
+                <profile name="⌖ Seismic cannon (short-wave)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ca2c-7f24-bf92-9bbb">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/4</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6", Aturdidora, Críticos de penetración 1, Pesada (solo Correr)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6", Stun, Piercing Crits 1, Heavy (Dash only)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -713,7 +662,7 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="cc94-c63f-664c-bd1e" type="selectionEntry" targetId="4eae-d550-166e-e297">
+        <entryLink import="true" name="Gun butt" hidden="false" id="cc94-c63f-664c-bd1e" type="selectionEntry" targetId="4eae-d550-166e-e297">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f040-f7eb-860a-379a-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f040-f7eb-860a-379a-max" />
@@ -721,17 +670,11 @@ especificado es un NEÓFITO visible para este agente.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Bípode de arma pesada" hidden="false" id="0546-ca86-7d70-0a90">
+        <selectionEntry type="upgrade" import="true" name="Heavy weapon bipod" hidden="false" id="0546-ca86-7d70-0a90">
           <profiles>
-            <profile name="Bípode de arma pesada" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2039-70fb-edc1-8e5c">
+            <profile name="Heavy weapon bipod" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2039-70fb-edc1-8e5c">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente dispara con 
-un arma de su tarjeta de datos, si no se ha movido durante la 
-activación o si es una reacción, esta arma tiene la regla de armas 
-Incesante; si el arma ya tenía esa regla de armas (p. ej. debido a 
-la regla de facción Emboscada del Culto), tiene la regla de armas 
-Implacable. Ten en cuenta que este agente no tiene prohibido 
-moverse tras disparar.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is shooting with a weapon on its datacard, if it hasn't moved during the activation or if it's a counteraction, that weapon has the Ceaseless weapon rule; if the weapon already had that weapon rule (e.g. due to the Cult Ambush faction rule), it has the Relentless weapon rule. Note that this operative isn't prevented from moving after shooting.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -746,9 +689,9 @@ moverse tras disparar.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="PORTADOR DEL ICONO NEÓFITO" hidden="false" id="3c50-709e-8dd7-bd22">
+    <selectionEntry type="model" import="true" name="NEOPHYTE ICON BEARER" hidden="false" id="3c50-709e-8dd7-bd22">
       <profiles>
-        <profile name="PORTADOR DEL ICONO NEÓFITO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="70e8-acdf-d491-71a4">
+        <profile name="NEOPHYTE ICON BEARER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="70e8-acdf-d491-71a4">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -756,19 +699,15 @@ moverse tras disparar.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">7</characteristic>
           </characteristics>
         </profile>
-        <profile name="Portador del icono" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="753d-5f95-5887-7e30">
+        <profile name="Icon Bearer" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="753d-5f95-5887-7e30">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Al determinar el control de un marcador, trata el atributo LPA de este agente como si fuese 1 mayor de lo que es. 
-Ten en cuenta que esto no es un cambio al atributo LPA, por lo que cualquier cambio es acumulativo con esto.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">When determining control of a marker, treat this operative's APL stat as 1 higher than it is.
+Note that this isn't a change to the APL stat, so any changes are cumulative with this.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Derrocar a los opresores" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0175-64cb-6bca-e160">
+        <profile name="Overthrow the Oppressors" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0175-64cb-6bca-e160">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por punto de inflexión, cuando un agente NEÓFITO FILOSIERPE amigo apostado es 
-incapacitado estando a 6" o menos de este agente y visible para él, puedes usar esta regla. Si lo haces, antes de retirar ese agente de 
-la zona de aniquilación, puede o bien realizar una acción libre de Disparar (puedes cambiar su orden para ello), o bien puedes usar 
-el ardid de tiroteo Un plan gestado hace generaciones por 0PM si ese agente incapacitado es el agente NEÓFITO FILOSIERPE 
-amigo especificado. A continuación es retirado de la zona de aniquilación de forma normal.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, when a ready friendly WYRMBLADE NEOPHYTE operative is incapacitated while within 6" of this operative and visible to it, you can use this rule. If you do, before that operative is removed from the killzone, it can either perform a free Shoot action (you can change its order to do so), or you can use the A Plan Generations in the Making firefight ploy for 0CP if that incapacitated operative is the specified friendly WYRMBLADE NEOPHYTE operative. It's then removed from the killzone as normal.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -783,15 +722,15 @@ amigo especificado. A continuación es retirado de la zona de aniquilación de f
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Filosierpe" hidden="false" id="c955-95c0-3371-d81f" targetId="6127-545f-c590-4ff6" primary="false" />
-        <categoryLink name="Cultos Genestealer" hidden="false" id="ef00-a365-87a6-794b" targetId="1b89-f288-fcb6-6f97" primary="false" />
-        <categoryLink name="Tiránidos" hidden="false" id="6824-d3c3-4e87-f0b2" targetId="871e-8e59-202a-5530" primary="false" />
+        <categoryLink name="Wyrmblade" hidden="false" id="c955-95c0-3371-d81f" targetId="6127-545f-c590-4ff6" primary="false" />
+        <categoryLink name="Genestealer Cults" hidden="false" id="ef00-a365-87a6-794b" targetId="1b89-f288-fcb6-6f97" primary="false" />
+        <categoryLink name="Tyranids" hidden="false" id="6824-d3c3-4e87-f0b2" targetId="871e-8e59-202a-5530" primary="false" />
         <categoryLink name="Operative" hidden="false" id="6b37-a9b3-c3cc-0167" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Neófito" hidden="false" id="2e35-df3b-347a-2bea" targetId="7d20-a2de-37b6-c61e" primary="false" />
-        <categoryLink name="Portador del icono" hidden="false" id="9285-1ea9-692f-b177" targetId="7b77-173b-41b1-f14c" primary="false" />
+        <categoryLink name="Neophyte" hidden="false" id="2e35-df3b-347a-2bea" targetId="7d20-a2de-37b6-c61e" primary="false" />
+        <categoryLink name="Icon Bearer" hidden="false" id="9285-1ea9-692f-b177" targetId="7b77-173b-41b1-f14c" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Culata" hidden="false" id="707a-8729-4131-065e" type="selectionEntry" targetId="4eae-d550-166e-e297">
+        <entryLink import="true" name="Gun butt" hidden="false" id="707a-8729-4131-065e" type="selectionEntry" targetId="4eae-d550-166e-e297">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6c4a-583e-aecf-bc1f-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6c4a-583e-aecf-bc1f-max" />
@@ -799,14 +738,14 @@ amigo especificado. A continuación es retirado de la zona de aniquilación de f
         </entryLink>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="47fe-b01c-1bbe-e43d" hidden="false">
+        <selectionEntryGroup name="Ranged weapon" id="47fe-b01c-1bbe-e43d" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d46d-42a1-e092-8994-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d46d-42a1-e092-8994-max" />
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Rifle automático" hidden="false" id="59ee-4d9f-7621-16ef" type="selectionEntry" targetId="ec51-f820-acd0-5fdc" />
-            <entryLink import="true" name="Escopeta" hidden="false" id="0163-5909-009b-6183" type="selectionEntry" targetId="70d3-b838-9307-68fb" />
+            <entryLink import="true" name="Autogun" hidden="false" id="59ee-4d9f-7621-16ef" type="selectionEntry" targetId="ec51-f820-acd0-5fdc" />
+            <entryLink import="true" name="Shotgun" hidden="false" id="0163-5909-009b-6183" type="selectionEntry" targetId="70d3-b838-9307-68fb" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -821,36 +760,19 @@ amigo especificado. A continuación es retirado de la zona de aniquilación de f
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">9</characteristic>
           </characteristics>
         </profile>
-        <profile name="Espadachín experto" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="88d5-585d-09d8-24a4">
+        <profile name="Expert Swordsman" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="88d5-585d-09d8-24a4">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente puede realizar dos acciones 
-de Combatir durante su activación. Cada vez que este agente 
-termina una acción de Combatir, si ya no está en la zona de 
-control de agentes enemigos, puede realizar inmediatamente 
-una acción libre de Cargar (incluso si ya ha realizado una 
-acción de Cargar durante esa activación), pero no puede mover 
-más de 3" durante esa acción. Hacer eso no le impide realizar la 
-acción de Correr más tarde durante esa activación.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can perform two Fight actions during its activation. Whenever this operative finishes a Fight action, if it's no longer within control range of enemy operatives, it can immediately perform a free Charge action (even if it has already performed a Charge action during that activation), but it cannot move more than 3" during that action. Doing so doesn't prevent it from performing the Dash action later during that activation.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Postura de esgrima" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="8688-0007-9733-6805">
+        <profile name="Fencing Stance" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="8688-0007-9733-6805">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente combata o 
-contraataque, puedes resolver un impacto con éxito antes del 
-orden normal. Si lo haces, ese impacto con éxito debe usarse 
-para bloquear.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is fighting or retaliating, you can resolve one successful hit before the normal order. If you do, that successful hit must be used to block.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Golpe veloz" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9c8a-0541-8e48-fa8d">
+        <profile name="Swift Strike" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9c8a-0541-8e48-fa8d">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por punto de inflexión, después de que 
-un agente enemigo realice una acción en la que se mueva 
-o sea situado, puedes interrumpir para usar esta regla. Si lo 
-haces, este agente puede realizar inmediatamente una acción 
-libre de Cargar (puedes cambiar su orden para ello), pero no 
-puede mover más de 3", y debe terminar ese movimiento en la 
-zona de control de ese agente enemigo. Si eso no es posible, la 
-interrupción se cancela y esta regla no se ha usado.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, after an enemy operative performs an action in which it moves or is set up, you can interrupt to use this rule. If you do, this operative can immediately perform a free Charge action (you can change its order to do so), but it cannot move more than 3", and it must end that move within that enemy operative's control range. If that isn't possible, the interruption is cancelled and this rule hasn't been used.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -865,22 +787,22 @@ interrupción se cancela y esta regla no se ha usado.</characteristic>
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Filosierpe" hidden="false" id="d304-18a8-29d8-07ad" targetId="6127-545f-c590-4ff6" primary="false" />
-        <categoryLink name="Cultos Genestealer" hidden="false" id="7c46-f88b-4761-085b" targetId="1b89-f288-fcb6-6f97" primary="false" />
-        <categoryLink name="Tiránidos" hidden="false" id="3fdf-46c8-6fd7-d887" targetId="871e-8e59-202a-5530" primary="false" />
+        <categoryLink name="Wyrmblade" hidden="false" id="d304-18a8-29d8-07ad" targetId="6127-545f-c590-4ff6" primary="false" />
+        <categoryLink name="Genestealer Cults" hidden="false" id="7c46-f88b-4761-085b" targetId="1b89-f288-fcb6-6f97" primary="false" />
+        <categoryLink name="Tyranids" hidden="false" id="3fdf-46c8-6fd7-d887" targetId="871e-8e59-202a-5530" primary="false" />
         <categoryLink name="Operative" hidden="false" id="1458-1383-9601-a1c1" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="ACTIVO DEL CULTO" hidden="false" id="e417-1749-8330-e6fd" targetId="ff88-04d0-68ff-b02b" primary="false" />
+        <categoryLink name="CULT AGENT" hidden="false" id="e417-1749-8330-e6fd" targetId="ff88-04d0-68ff-b02b" primary="false" />
         <categoryLink name="LOCUS" hidden="false" id="4269-a9b5-84ca-edf3" targetId="d0fe-6071-6223-58ae" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Cola con púas" hidden="false" id="384d-1833-c455-8374">
+        <selectionEntry type="upgrade" import="true" name="Barbed tail" hidden="false" id="384d-1833-c455-8374">
           <profiles>
-            <profile name="⌖ Cola con púas" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="64a2-b638-c036-a51c">
+            <profile name="⌖ Barbed tail" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="64a2-b638-c036-a51c">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 3", Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 3", Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -889,18 +811,18 @@ interrupción se cancela y esta regla no se ha usado.</characteristic>
             <infoLink name="Silent" id="b4ee-994e-189d-70d7" hidden="false" type="rule" targetId="1e3c-23c9-c6e2-9f62" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Filos de Locus" hidden="false" id="0e14-b059-c8ae-74ae">
+        <selectionEntry type="upgrade" import="true" name="Locus blades" hidden="false" id="0e14-b059-c8ae-74ae">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="aebc-535b-cb7e-f17e-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="aebc-535b-cb7e-f17e-max" />
           </constraints>
           <profiles>
-            <profile name="Filos de Locus" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b7ac-8d13-fa2d-d416">
+            <profile name="Locus blades" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b7ac-8d13-fa2d-d416">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -910,9 +832,9 @@ interrupción se cancela y esta regla no se ha usado.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="FRANCOTIRADOR SANCTUS" hidden="false" id="d862-63f6-4967-51b4">
+    <selectionEntry type="model" import="true" name="SANCTUS SNIPER" hidden="false" id="d862-63f6-4967-51b4">
       <profiles>
-        <profile name="FRANCOTIRADOR SANCTUS" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="de4b-4382-88ab-b88d">
+        <profile name="SANCTUS SNIPER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="de4b-4382-88ab-b88d">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -932,22 +854,22 @@ interrupción se cancela y esta regla no se ha usado.</characteristic>
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Filosierpe" hidden="false" id="37f6-04ef-a711-c271" targetId="6127-545f-c590-4ff6" primary="false" />
-        <categoryLink name="Cultos Genestealer" hidden="false" id="aaa8-c4f1-8899-9aa1" targetId="1b89-f288-fcb6-6f97" primary="false" />
-        <categoryLink name="Tiránidos" hidden="false" id="6d48-79fb-603c-020f" targetId="871e-8e59-202a-5530" primary="false" />
+        <categoryLink name="Wyrmblade" hidden="false" id="37f6-04ef-a711-c271" targetId="6127-545f-c590-4ff6" primary="false" />
+        <categoryLink name="Genestealer Cults" hidden="false" id="aaa8-c4f1-8899-9aa1" targetId="1b89-f288-fcb6-6f97" primary="false" />
+        <categoryLink name="Tyranids" hidden="false" id="6d48-79fb-603c-020f" targetId="871e-8e59-202a-5530" primary="false" />
         <categoryLink name="Operative" hidden="false" id="2185-bcad-b564-2dbd" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="ACTIVO DEL CULTO" hidden="false" id="f4a6-189e-8da4-483a" targetId="ff88-04d0-68ff-b02b" primary="false" />
+        <categoryLink name="CULT AGENT" hidden="false" id="f4a6-189e-8da4-483a" targetId="ff88-04d0-68ff-b02b" primary="false" />
         <categoryLink name="Sanctus" hidden="false" id="20a0-7386-09b8-eb1b" targetId="54e5-cd67-9a1b-8f2b" primary="false" />
-        <categoryLink name="FRANCOTIRADOR SANCTUS" hidden="false" id="ac45-4449-be13-f9d4" targetId="85d2-6c48-5e21-8e0a" primary="false" />
+        <categoryLink name="SANCTUS SNIPER" hidden="false" id="ac45-4449-be13-f9d4" targetId="85d2-6c48-5e21-8e0a" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Puños" hidden="false" id="e600-19f2-cab0-ace9">
+        <selectionEntry type="upgrade" import="true" name="Fists" hidden="false" id="e600-19f2-cab0-ace9">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d175-cb27-61d1-2f8f-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d175-cb27-61d1-2f8f-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Puños" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="27ea-ed2c-2978-15da">
+            <profile name="⚔ Fists" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="27ea-ed2c-2978-15da">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -957,13 +879,13 @@ interrupción se cancela y esta regla no se ha usado.</characteristic>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Rifle francotirador Sanctus" hidden="false" id="bea4-fb2b-0f69-3a6a">
+        <selectionEntry type="upgrade" import="true" name="Sanctus sniper rifle" hidden="false" id="bea4-fb2b-0f69-3a6a">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="592c-8cd2-0ea2-305a-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="592c-8cd2-0ea2-305a-max" />
           </constraints>
           <profiles>
-            <profile name="⌖ Rifle francotirador Sanctus (móvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="26e5-852c-86ba-1bda">
+            <profile name="⌖ Sanctus sniper rifle (mobile)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="26e5-852c-86ba-1bda">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -971,12 +893,12 @@ interrupción se cancela y esta regla no se ha usado.</characteristic>
                 <characteristic name="WR" typeId="05b8-00a1-69af-14b6">-</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Rifle francotirador Sanctus (inmóvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7f2c-4410-243b-363f">
+            <profile name="⌖ Sanctus sniper rifle (stationary)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7f2c-4410-243b-363f">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 3, Pesada (solo Correr), Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 3, Heavy (Dash only), Silent</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -986,12 +908,12 @@ interrupción se cancela y esta regla no se ha usado.</characteristic>
             <infoLink name="Silent" id="9adb-7c59-0b32-2b9f" hidden="false" type="rule" targetId="1e3c-23c9-c6e2-9f62" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="APUNTAR A PUNTO DÉBIL" hidden="false" id="794d-5e72-f425-4f6d">
+        <selectionEntry type="upgrade" import="true" name="AIM FOR WEAK POINT" hidden="false" id="794d-5e72-f425-4f6d">
           <profiles>
-            <profile name="APUNTAR A PUNTO DÉBIL (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="b215-f53d-d408-5e3b">
+            <profile name="AIM FOR WEAK POINT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="b215-f53d-d408-5e3b">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Hasta el final de la activación de este agente, el perfil inmóvil de su rifle de francotirador de Sanctus tiene la regla de armas Letal 5+.
- Este agente no puede realizar esta acción si se encuentra en la zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Until the end of this operative's activation, the stationary profile of its Sanctus sniper rifle has the Lethal 5+ weapon rule.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1003,25 +925,16 @@ interrupción se cancela y esta regla no se ha usado.</characteristic>
             <infoLink name="Lethal x+" id="3b1f-f132-4390-2baa" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="FAMILIAR ESCRUTAALMAS" hidden="false" id="0fd1-7650-9318-7041">
+        <selectionEntry type="upgrade" import="true" name="SOULSIGHT FAMILIAR" hidden="false" id="0fd1-7650-9318-7041">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c1cc-faae-c541-51ba-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c1cc-faae-c541-51ba-max" />
           </constraints>
           <profiles>
-            <profile name="FAMILIAR ESCRUTAALMAS (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="2b1e-a763-b2e3-fca4">
+            <profile name="SOULSIGHT FAMILIAR (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="2b1e-a763-b2e3-fca4">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente enemigo visible para este agente. Hasta el 
-final de la batalla, o hasta que un agente amigo realice esta 
-acción de nuevo (lo que ocurra antes), ese agente enemigo 
-obtiene una de tus fichas de Escrutaalmas. Cuando este 
-agente dispara contra un agente enemigo que tenga una 
-de tus fichas de Escrutaalmas, todos los perfiles del rifle 
-de francotirador de Sanctus de este agente tienen la regla 
-de armas Saturación y ese agente enemigo no puede estar 
-ofuscado.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one enemy operative visible to this operative. Until the end of the battle, or until a friendly operative performs this action again (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is shooting an enemy operative that has one of your Soulsight tokens, all profiles of this operative's Sanctus sniper rifle have the Saturate weapon rule and that enemy operative cannot be obscured.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1031,9 +944,9 @@ la zona de control de un agente enemigo.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ZARPA SANCTUS" hidden="false" id="b52b-581a-314e-34fe">
+    <selectionEntry type="model" import="true" name="SANCTUS TALON" hidden="false" id="b52b-581a-314e-34fe">
       <profiles>
-        <profile name="ZARPA SANCTUS" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="041a-63d0-0d44-8295">
+        <profile name="SANCTUS TALON" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="041a-63d0-0d44-8295">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">3</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -1041,32 +954,15 @@ la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">9</characteristic>
           </characteristics>
         </profile>
-        <profile name="Sombra reptante" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9bd7-ccca-4589-19ab">
+        <profile name="Creeping Shadow" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="9bd7-ccca-4589-19ab">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente puede realizar una acción de 
-Cargar aún teniendo una orden de ocultarse. Siempre que 
-este agente realice la acción de Combatir, puede realizar 
-inmediatamente después una acción libre de Correr o 
-Retroceder (con la segunda, no puede mover más de 3"), 
-incluso si ha realizado una acción que le impide realizar esas 
-acciones.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can perform the Charge action while it has a Conceal order. Whenever this operative performs the Fight action, it can immediately afterwards perform a free Dash or Fall Back action (for the latter, it cannot move more than 3"), even if it has performed an action that prevents it from performing those actions.</characteristic>
           </characteristics>
         </profile>
-        <profile name="ASESINAR (2PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="8ba8-07f3-f900-df27">
+        <profile name="ASSASSINATE (2AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="8ba8-07f3-f900-df27">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente enemigo para el que este agente no sea 
-visible. Realiza una acción libre de Cargar con este agente, 
-pero que no exceda su atributo Movimiento (es decir, no 
-le sumes 2"), y debe terminar esa acción en la zona de 
-control de ese agente enemigo. A continuación, realiza 
-inmediatamente una acción libre de Combatir con este 
-agente contra ese agente enemigo. La primera vez que 
-golpees durante esa acción, puedes resolver inmediatamente 
-otro de tus éxitos como un golpe (antes que tu oponente).
- Este agente no puede realizar esta acción si está en la zona 
-de control de un agente enemigo, o si tiene una orden de 
-trabarse.
-s</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one enemy operative this operative isn't visible to. Perform a free Charge action with this operative, but it cannot exceed its Move stat (i.e. don't add 2"), and it must end that action within that enemy operative's control range. Then immediately perform a free Fight action with this operative against that enemy operative. The first time you strike during that action, you can immediately resolve another of your successes as a strike (before your opponent).
+This operative cannot perform this action while within control range of an enemy operative, or if it has an Engage order.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -1081,23 +977,23 @@ s</characteristic>
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Filosierpe" hidden="false" id="06dc-e3f2-14df-666d" targetId="6127-545f-c590-4ff6" primary="false" />
-        <categoryLink name="Cultos Genestealer" hidden="false" id="4bcd-f3cd-1835-d6f6" targetId="1b89-f288-fcb6-6f97" primary="false" />
-        <categoryLink name="Tiránidos" hidden="false" id="8265-c9c5-1323-2240" targetId="871e-8e59-202a-5530" primary="false" />
+        <categoryLink name="Wyrmblade" hidden="false" id="06dc-e3f2-14df-666d" targetId="6127-545f-c590-4ff6" primary="false" />
+        <categoryLink name="Genestealer Cults" hidden="false" id="4bcd-f3cd-1835-d6f6" targetId="1b89-f288-fcb6-6f97" primary="false" />
+        <categoryLink name="Tyranids" hidden="false" id="8265-c9c5-1323-2240" targetId="871e-8e59-202a-5530" primary="false" />
         <categoryLink name="Operative" hidden="false" id="1f50-0330-7810-d05b" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Sanctus" hidden="false" id="1777-5b62-84c7-a38a" targetId="54e5-cd67-9a1b-8f2b" primary="false" />
-        <categoryLink name="ZARPA SANCTUS" hidden="false" id="e3d4-5c6f-3053-f00a" targetId="7b78-5389-e63c-8e6b" primary="false" />
-        <categoryLink name="ACTIVO DEL CULTO" hidden="false" id="d6d7-92a6-0c94-9dec" targetId="ff88-04d0-68ff-b02b" primary="false" />
+        <categoryLink name="SANCTUS TALON" hidden="false" id="e3d4-5c6f-3053-f00a" targetId="7b78-5389-e63c-8e6b" primary="false" />
+        <categoryLink name="CULT AGENT" hidden="false" id="d6d7-92a6-0c94-9dec" targetId="ff88-04d0-68ff-b02b" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Biodaga de Sanctus" hidden="false" id="d46d-6d9d-86fb-5c84">
+        <selectionEntry type="upgrade" import="true" name="Sanctus bio-dagger" hidden="false" id="d46d-6d9d-86fb-5c84">
           <profiles>
-            <profile name=" ⚔ Biodaga de Sanctus" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4e5b-2d8a-38b1-0f7b">
+            <profile name=" ⚔ Sanctus bio-dagger" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4e5b-2d8a-38b1-0f7b">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/6</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Choque, Letal 4+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Shock, Lethal 4+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1110,23 +1006,16 @@ s</characteristic>
             <infoLink name="Shock" id="0150-bd26-76a0-0e6e" hidden="false" type="rule" targetId="c544-8d4c-4109-4eec" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="FAMILIAR ESCRUTAALMAS" hidden="false" id="426e-80db-8a82-85f3">
+        <selectionEntry type="upgrade" import="true" name="SOULSIGHT FAMILIAR" hidden="false" id="426e-80db-8a82-85f3">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="abe6-b0a4-b1f6-40f7-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="abe6-b0a4-b1f6-40f7-max" />
           </constraints>
           <profiles>
-            <profile name="FAMILIAR ESCRUTAALMAS (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="cbd1-f360-e256-3971">
+            <profile name="SOULSIGHT FAMILIAR (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="cbd1-f360-e256-3971">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Elige un agente enemigo visible para este agente. Hasta el 
-final de la batalla, o hasta que un agente amigo realice esta 
-acción de nuevo (lo que ocurra antes), ese agente enemigo 
-obtiene una de tus fichas de Escrutaalmas. Cuando este 
-agente combate o contraataca contra un agente enemigo 
-que tenga una de tus fichas de Escrutaalmas, su biodaga de 
-Sanctus tiene las reglas de armas Brutal y Equilibrada.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one enemy operative visible to this operative. Until the end of the battle, or until a friendly operative performs this action again (whichever comes first), that enemy operative gains one of your Soulsight tokens. Whenever this operative is fighting or retaliating against an enemy operative that has one of your Soulsight tokens, its Sanctus bio-dagger has the Brutal and Balanced weapon rules.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1139,22 +1028,22 @@ la zona de control de un agente enemigo.</characteristic>
     </selectionEntry>
   </selectionEntries>
   <categoryEntries>
-    <categoryEntry name="Filosierpe" id="6127-545f-c590-4ff6" hidden="false" />
-    <categoryEntry name="Cultos Genestealer" id="1b89-f288-fcb6-6f97" hidden="false" />
-    <categoryEntry name="Neófito" id="7d20-a2de-37b6-c61e" hidden="false" />
-    <categoryEntry name="Tiránidos" id="871e-8e59-202a-5530" hidden="false" />
-    <categoryEntry name="ACTIVO DEL CULTO" id="ff88-04d0-68ff-b02b" hidden="false" />
-    <categoryEntry name="KELERMORFO" id="99f5-952a-51b6-056e" hidden="false" />
+    <categoryEntry name="Wyrmblade" id="6127-545f-c590-4ff6" hidden="false" />
+    <categoryEntry name="Genestealer Cults" id="1b89-f288-fcb6-6f97" hidden="false" />
+    <categoryEntry name="Neophyte" id="7d20-a2de-37b6-c61e" hidden="false" />
+    <categoryEntry name="Tyranids" id="871e-8e59-202a-5530" hidden="false" />
+    <categoryEntry name="CULT AGENT" id="ff88-04d0-68ff-b02b" hidden="false" />
+    <categoryEntry name="KELERMORPH" id="99f5-952a-51b6-056e" hidden="false" />
     <categoryEntry name="LOCUS" id="d0fe-6071-6223-58ae" hidden="false" />
-    <categoryEntry name="Portador del icono" id="7b77-173b-41b1-f14c" hidden="false" />
+    <categoryEntry name="Icon Bearer" id="7b77-173b-41b1-f14c" hidden="false" />
     <categoryEntry name="Sanctus" id="54e5-cd67-9a1b-8f2b" hidden="false" />
-    <categoryEntry name="FRANCOTIRADOR SANCTUS" id="85d2-6c48-5e21-8e0a" hidden="false" />
-    <categoryEntry name="ZARPA SANCTUS" id="7b78-5389-e63c-8e6b" hidden="false" />
+    <categoryEntry name="SANCTUS SNIPER" id="85d2-6c48-5e21-8e0a" hidden="false" />
+    <categoryEntry name="SANCTUS TALON" id="7b78-5389-e63c-8e6b" hidden="false" />
   </categoryEntries>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Culata" hidden="false" id="4eae-d550-166e-e297">
+    <selectionEntry type="upgrade" import="true" name="Gun butt" hidden="false" id="4eae-d550-166e-e297">
       <profiles>
-        <profile name="⚔ Culata" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2540-436b-de6a-eec7">
+        <profile name="⚔ Gun butt" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="2540-436b-de6a-eec7">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -1164,9 +1053,9 @@ la zona de control de un agente enemigo.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Rifle automático" hidden="false" id="ec51-f820-acd0-5fdc">
+    <selectionEntry type="upgrade" import="true" name="Autogun" hidden="false" id="ec51-f820-acd0-5fdc">
       <profiles>
-        <profile name="⌖ Rifle automático" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="9d0b-f3e9-357b-7c12">
+        <profile name="⌖ Autogun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="9d0b-f3e9-357b-7c12">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -1183,14 +1072,14 @@ la zona de control de un agente enemigo.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Escopeta" hidden="false" id="70d3-b838-9307-68fb">
+    <selectionEntry type="upgrade" import="true" name="Shotgun" hidden="false" id="70d3-b838-9307-68fb">
       <profiles>
-        <profile name="⌖ Escopeta" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="337a-ded9-be97-25c6">
+        <profile name="⌖ Shotgun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="337a-ded9-be97-25c6">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6"</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6"</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="2+" field="8044-2517-4ef7-33de">
@@ -1206,40 +1095,37 @@ la zona de control de un agente enemigo.</characteristic>
   <entryLinks>
     <entryLink import="true" name="Equipment Reference" hidden="false" id="a0e7-06b2-9b88-8ca3" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
       <entryLinks>
-        <entryLink import="true" name="Equipo de facción" hidden="false" id="db41-609a-1e45-4539" type="selectionEntryGroup" targetId="f9a2-181d-6362-7615" />
+        <entryLink import="true" name="Faction Equipment" hidden="false" id="db41-609a-1e45-4539" type="selectionEntryGroup" targetId="f9a2-181d-6362-7615" />
       </entryLinks>
     </entryLink>
   </entryLinks>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Equipo de facción" id="f9a2-181d-6362-7615" hidden="false">
+    <selectionEntryGroup name="Faction Equipment" id="f9a2-181d-6362-7615" hidden="false">
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="CARGAS EXPLOSIVAS" hidden="false" id="6f81-53ca-897b-f8e8">
+        <selectionEntry type="upgrade" import="true" name="EXPLOSIVE CHARGES" hidden="false" id="6f81-53ca-897b-f8e8">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1ee8-87c1-1b89-3035" />
           </constraints>
           <profiles>
-            <profile name="CARGAS EXPLOSIVAS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="7ed4-6fd5-21a0-2077">
+            <profile name="EXPLOSIVE CHARGES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="7ed4-6fd5-21a0-2077">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">FILOSIERPE
-EQUIPO DE FACCIÓN
-CARGAS EXPLOSIVAS
-El equipo de minería se convierte en armamento letal en
-manos de los Filosierpe.
-Una vez por punto de inflexión, un
-agente NEÓFITO FILOSIERPE amigo puede usar
-la siguiente arma a distancia:
-NOMBRE ATAQ. IMP. DAÑO
-Carga explosiva 4 4+ 3/5
-REGLAS DE ARMAS
-Alcance 4", Área 1", Saturación</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">WYRMBLADE
+FACTION EQUIPMENT
+BLASTING CHARGES
+Mining equipment becomes lethal weaponry in the hands of the Wyrmblade.
+Once per turning point, a friendly WYRMBLADE NEOPHYTE operative can use the following ranged weapon:
+NAME ATK HIT DMG
+Blasting charge 4 4+ 3/5
+WEAPON RULES
+Range 4", Blast 1", Saturate</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Carga explosiva" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5b85-043f-2662-5ab2">
+            <profile name="⌖ Explosive charge" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5b85-043f-2662-5ab2">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 4", Área 1", Saturación</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 4", Blast 1", Saturate</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1249,27 +1135,23 @@ Alcance 4", Área 1", Saturación</characteristic>
             <infoLink name="Saturate" id="2928-6b98-6375-70fe" hidden="false" type="rule" targetId="3c10-2d52-d1ac-b0f6" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="CUCHILLOS DEL CULTO" hidden="false" id="a066-868c-bf23-a6a8">
+        <selectionEntry type="upgrade" import="true" name="CULT KNIVES" hidden="false" id="a066-868c-bf23-a6a8">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2ae9-1ba2-3da8-250c" />
           </constraints>
           <profiles>
-            <profile name="CUCHILLOS DEL CULTO" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="6f6f-4a8e-22d7-7a0f">
+            <profile name="CULT KNIVES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="6f6f-4a8e-22d7-7a0f">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">FILOSIERPE
-EQUIPO DE FACCIÓN
-CUCHILLOS DEL CULTO
-Los agentes del Culto llevan consigo muchos utensilios
-afilados. Algunos son meras herramientas, otros tienen
-un papel ritual, pero todos son igual de letales en sus
-manos.
-Los agentes NEÓFITO FILOSIERPE amigos
-tienen la siguiente arma de combate:
-NOMBRE ATAQ. IMP. DAÑO
-Cuchillo de culto 3 4+ 3/4</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">WYRMBLADE
+FACTION EQUIPMENT
+CULT KNIVES
+Cult operatives carry many bladed implements. Some are mere tools, others have a ritual role, but all are equally lethal in their hands.
+Friendly WYRMBLADE NEOPHYTE operatives have the following melee weapon:
+NAME ATK HIT DMG
+Cult knife 3 4+ 3/4</characteristic>
               </characteristics>
             </profile>
-            <profile name="⚔ Cuchillo de culto" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7518-3346-b6a7-297b">
+            <profile name="⚔ Cult knife" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7518-3346-b6a7-297b">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -1279,48 +1161,34 @@ Cuchillo de culto 3 4+ 3/4</characteristic>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="TRAMPAS EXPLOSIVAS" hidden="false" id="7fcf-872d-28a1-2f7b">
+        <selectionEntry type="upgrade" import="true" name="BOOBY TRAPS" hidden="false" id="7fcf-872d-28a1-2f7b">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="27e2-9644-0c27-6a92" />
           </constraints>
           <profiles>
-            <profile name="TRAMPAS EXPLOSIVAS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="b2c3-3eab-f934-ed23">
+            <profile name="BOOBY TRAPS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="b2c3-3eab-f934-ed23">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">FILOSIERPE
-EQUIPO DE FACCIÓN
-TRAMPAS EXPLOSIVAS
-Los agentes Filosierpe usan habitualmente bombas
-trampa y minas al ejecutar sus emboscadas.
-Este equipo te permite elegir dos minas (ver
-equipo universal). No puedes elegir además ese
-equipo de forma normal (es decir, para tener
-tres), y los agentes FILOSIERPE amigos ignoran
-sus efectos (no pueden activarlas ni sufrir daño
-causado por estas). Esto tiene preferencia sobre
-las reglas normales de las minas.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">WYRMBLADE
+FACTION EQUIPMENT
+BOOBY TRAPS
+Wyrmblade operatives commonly use booby traps and mines when executing their ambushes.
+This equipment allows you to select two mines (see universal equipment). You cannot also select that equipment as normal (i.e. to have three), and friendly WYRMBLADE operatives ignore their effects (they cannot set them off or suffer damage caused by them). This takes precedence over the normal mines rules.</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="REFLECTORES" hidden="false" id="2a09-b709-2834-f3f2">
+        <selectionEntry type="upgrade" import="true" name="SPOTLIGHTS" hidden="false" id="2a09-b709-2834-f3f2">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1b6a-81a5-c256-454b" />
           </constraints>
           <profiles>
-            <profile name="REFLECTORES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="31dd-4541-82fc-029c">
+            <profile name="SPOTLIGHTS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="31dd-4541-82fc-029c">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">FILOSIERPE
-EQUIPO DE FACCIÓN
-REFLECTORES
-Los Neófitos Filosierpe llevan lúmenes de minería y
-linternas, que emplean para escudriñar las sombras y
-hallar enemigos ocultos.
-Siempre que un agente FILOSIERPE amigo
-dispare, el blanco no puede estar ofuscado
-si está a 6" o menos de un agente NEÓFITO
-FILOSIERPE amigo, es visible para él, y ese
-agente amigo no está en la zona de control de
-agentes enemigos.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">WYRMBLADE
+FACTION EQUIPMENT
+SPOTLIGHTS
+Wyrmblade Neophytes carry mining lumens and lanterns, which they use to search the shadows and find hidden enemies.
+Whenever a friendly WYRMBLADE operative is shooting, the target cannot be obscured if it's within 6" of a friendly WYRMBLADE NEOPHYTE operative, visible to it, and that friendly operative isn't within control range of enemy operatives.</characteristic>
               </characteristics>
             </profile>
           </profiles>

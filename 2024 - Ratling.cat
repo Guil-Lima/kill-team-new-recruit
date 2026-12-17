@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="e482-b469-a757-5368" name="RATLING" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="11" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="e482-b469-a757-5368" name="RATLING" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="12" battleScribeVersion="2.03" type="catalogue">
   <forceEntries>
-    <forceEntry name="Comando de Ratlings" id="e64f-c6b9-3d26-4b7c" hidden="false">
+    <forceEntry name="Ratlings Kill Team" id="e64f-c6b9-3d26-4b7c" hidden="false">
       <categoryLinks>
         <categoryLink name="Leader" hidden="false" id="841b-9b6f-b268-d0d7" targetId="d999-8cad-8145-4efe">
           <constraints>
@@ -16,7 +16,7 @@
             <constraint type="max" value="10" field="selections" scope="force" shared="true" id="1e67-a898-0825-e238" />
           </constraints>
         </categoryLink>
-        <categoryLink name="Tres de" hidden="false" id="5668-e9ed-d531-80be" targetId="7bdf-b087-84cf-9c37">
+        <categoryLink name="Three of" hidden="false" id="5668-e9ed-d531-80be" targetId="7bdf-b087-84cf-9c37">
           <constraints>
             <constraint type="max" value="3" field="selections" scope="force" shared="true" id="f973-c1e3-7add-aeb5" />
           </constraints>
@@ -25,29 +25,17 @@
     </forceEntry>
   </forceEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Equipo de facción" id="98b5-379b-400f-3f1d" hidden="false">
+    <selectionEntryGroup name="Faction Equipment" id="98b5-379b-400f-3f1d" hidden="false">
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="RACIONES AFANADAS" hidden="false" id="47ae-8ef0-5d85-7246">
+        <selectionEntry type="upgrade" import="true" name="PILFERED RATIONS" hidden="false" id="47ae-8ef0-5d85-7246">
           <profiles>
-            <profile name="RACIONES AFANADAS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="3e4f-d2ff-91b1-0f56">
+            <profile name="PILFERED RATIONS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="3e4f-d2ff-91b1-0f56">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RÁTIDO
-EQUIPO DE FACCIÓN
-RACIONES AFANADAS
-Los Rátidos tienen merecida reputación de avariciosos.
-No hay cocina que esté a salvo de su afán de latrocinio.
-No es raro que un Rátido alimente el estruendo que
-hace su barriga con una ración de proteína antes de
-tirar a matar.
-Puedes usar esta regla una vez por punto de
-inflexión, cuando se active un agente RÁTIDO
-amigo (salvo CHUCHO DE BATALLA, TOROGRETE
-y OGRETE). Si lo haces, hasta el final de esa
-activación, mejora en 1 el atributo Impactar
-de su rifle (si lo tiene). Esto te permite aplicar
-el cambio al atributo Impactar durante una
-acción (que tiene prioridad por encima de las
-reglas básicas).</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RATLING
+FACTION EQUIPMENT
+PILFERED RATIONS
+Ratlings have a well-deserved reputation for greed. No kitchen is safe from their thieving zeal. It's not unusual for a Ratling to quiet the rumbling of its belly with a protein ration before taking a killing shot.
+You can use this rule once per turning point, when a friendly RATLING operative (excluding BATTLE MUTT, BULLGRYN and OGRYN) is activated. If you do, until the end of that activation, improve the Hit stat of its rifle (if it has one) by 1. This allows you to apply the change to the Hit stat during an action (which takes precedence over the core rules).</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -55,21 +43,18 @@ reglas básicas).</characteristic>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a27b-6e92-e2ce-5689" />
           </constraints>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="ARTÍCULOS ROBADOS" hidden="false" id="223b-ed9d-56a7-29a4">
+        <selectionEntry type="upgrade" import="true" name="STOLEN GOODS" hidden="false" id="223b-ed9d-56a7-29a4">
           <profiles>
-            <profile name="ARTÍCULOS ROBADOS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="08fa-aff4-862f-3cfe">
+            <profile name="STOLEN GOODS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="08fa-aff4-862f-3cfe">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RÁTIDO
-EQUIPO DE FACCIÓN
-ARTÍCULOS ROBADOS
-Los Rátidos son conocidos por sus dedos largos,
-capaces de apoderarse de información y equipo
-delante de las narices del enemigo.
-Al final del paso de elegir agentes, tira 1D3.
-Si el resultado es:
-• 1, pierdes 1PM.
-• 2, ganas 1PM.
-• 3, tu oponente pierde 1PM.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RATLING
+FACTION EQUIPMENT
+STOLEN GOODS
+Ratlings are known for their sticky fingers, capable of seizing information and equipment right under the enemy's nose.
+At the end of the Select Operatives step, roll one D3. If the result is:
+• 1, you lose 1CP.
+• 2, you gain 1CP.
+• 3, your opponent loses 1CP.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -77,22 +62,15 @@ Si el resultado es:
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1903-250c-ab2c-58b7" />
           </constraints>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="ARMADURA IMPROVISADA" hidden="false" id="e40b-74a2-7d69-6915">
+        <selectionEntry type="upgrade" import="true" name="IMPROVISED ARMOUR" hidden="false" id="e40b-74a2-7d69-6915">
           <profiles>
-            <profile name="ARMADURA IMPROVISADA" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="ab6a-56ed-3613-50eb">
+            <profile name="IMPROVISED ARMOUR" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="ab6a-56ed-3613-50eb">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RÁTIDO
-EQUIPO DE FACCIÓN
-ARMADURA IMPROVISADA
-El tamaño de los Ogretes es tal que muy pocas
-armaduras estándar se adaptan a sus voluminosos
-cuerpos. En su lugar, la mayoría se equipan con placas
-improvisadas forjadas a partir de gruesos blindajes y
-orugas arrancadas a vehículos destruidos.
-Siempre que un agente dispare a un TOROGRETE
-RÁTIDO amigo o agente OGRETE RÁTIDO
-amigo, los resultados de los dados de defensa
-de 5+ son éxitos críticos.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RATLING
+FACTION EQUIPMENT
+IMPROVISED ARMOUR
+Ogryns are so large that very little standard armour fits their bulky bodies. Instead, most are equipped with improvised plates forged from thick armour plating and tracks torn from destroyed vehicles.
+Whenever an operative is shooting a friendly RATLING BULLGRYN or friendly RATLING OGRYN operative, defence dice results of 5+ are critical successes.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -100,22 +78,15 @@ de 5+ son éxitos críticos.</characteristic>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9c1f-59cc-197e-e355" />
           </constraints>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="BALA DE LA SUERTE" hidden="false" id="e206-cfb5-b776-3f71">
+        <selectionEntry type="upgrade" import="true" name="LUCKY ROUND" hidden="false" id="e206-cfb5-b776-3f71">
           <profiles>
-            <profile name="BALA DE LA SUERTE" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="4d67-10a3-43ca-69a9">
+            <profile name="LUCKY ROUND" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="4d67-10a3-43ca-69a9">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RÁTIDO
-EQUIPO DE FACCIÓN
-BALA DE LA SUERTE
-Supersticiosos por naturaleza, muchos Rátidos se
-guardan una bala de la suerte con la que apuntar a
-un enemigo grandote o poderoso o realizar un disparo
-especialmente complejo.
-Una vez por punto de inflexión, cuando un agente
-RÁTIDO amigo dispare con un rifle y hayas tirado
-tus dados de ataque, puedes usar esta regla. Si
-lo haces, esa arma tiene la regla de arma Severa
-para esa secuencia.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">RATLING
+FACTION EQUIPMENT
+LUCKY ROUND
+Superstitious by nature, many Ratlings keep a lucky round with which to target a big or powerful enemy, or to make an especially difficult shot.
+Once per turning point, when a friendly RATLING operative is shooting with a rifle and you have rolled your attack dice, you can use this rule. If you do, that weapon has the Severe weapon rule for that sequence.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -132,55 +103,38 @@ para esa secuencia.</characteristic>
   <entryLinks>
     <entryLink import="true" name="Equipment Reference" hidden="false" id="c0b8-2e43-0033-3167" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
       <entryLinks>
-        <entryLink import="true" name="Equipo de facción" hidden="false" id="21d2-e94d-b4cd-0618" type="selectionEntryGroup" targetId="98b5-379b-400f-3f1d" />
+        <entryLink import="true" name="Faction Equipment" hidden="false" id="21d2-e94d-b4cd-0618" type="selectionEntryGroup" targetId="98b5-379b-400f-3f1d" />
       </entryLinks>
     </entryLink>
   </entryLinks>
   <categoryEntries>
-    <categoryEntry name="Tres de" id="7bdf-b087-84cf-9c37" hidden="false" />
+    <categoryEntry name="Three of" id="7bdf-b087-84cf-9c37" hidden="false" />
     <categoryEntry name="RATLING" id="d9e5-2c96-40b8-eb77" hidden="false" />
-    <categoryEntry name="CONSEGUIDOR RÁTIDO" id="95b4-ee49-457c-25f7" hidden="false" />
-    <categoryEntry name="CHUCHO DE BATALLA RÁTIDO" id="32c4-c96f-4773-9c01" hidden="false" />
-    <categoryEntry name="TOROGRETE" id="819d-fadf-beb4-ef8e" hidden="false" />
-    <categoryEntry name="PEZ GORDO RÁTIDO" id="7332-f467-e909-6a49" hidden="false" />
-    <categoryEntry name="DINAMITERO RÁTIDO" id="c832-be8b-1407-c65d" hidden="false" />
-    <categoryEntry name="PELLEJODURO RÁTIDO" id="409b-2ad5-8dc7-3025" hidden="false" />
-    <categoryEntry name="INCURSOR RÁTIDO" id="a1b9-6ca1-575e-2841" hidden="false" />
-    <categoryEntry name="SIGILOSO RÁTIDO" id="58b3-d930-a3c5-7270" hidden="false" />
-    <categoryEntry name="OGRETE" id="389a-c86c-0b82-affb" hidden="false" />
-    <categoryEntry name="FRANCOTIRADOR RÁTIDO" id="093f-0110-8d45-5298" hidden="false" />
-    <categoryEntry name="OJEADOR RÁTIDO" id="9b69-2615-2211-42b6" hidden="false" />
-    <categoryEntry name="FURRIEL RÁTIDO" id="b5c5-063f-9237-9f74" hidden="false" />
-    <categoryEntry name="VOCOLADRÓN RÁTIDO" id="0f2b-d43c-2d6c-4525" hidden="false" />
+    <categoryEntry name="RATLING FIXER" id="95b4-ee49-457c-25f7" hidden="false" />
+    <categoryEntry name="RATLING BATTLE MUTT" id="32c4-c96f-4773-9c01" hidden="false" />
+    <categoryEntry name="BULLGRYN" id="819d-fadf-beb4-ef8e" hidden="false" />
+    <categoryEntry name="RATLING BIG SHOT" id="7332-f467-e909-6a49" hidden="false" />
+    <categoryEntry name="RATLING BOMBAST" id="c832-be8b-1407-c65d" hidden="false" />
+    <categoryEntry name="RATLING HARDBIT" id="409b-2ad5-8dc7-3025" hidden="false" />
+    <categoryEntry name="RATLING RAIDER" id="a1b9-6ca1-575e-2841" hidden="false" />
+    <categoryEntry name="RATLING SNEAK" id="58b3-d930-a3c5-7270" hidden="false" />
+    <categoryEntry name="OGRYN" id="389a-c86c-0b82-affb" hidden="false" />
+    <categoryEntry name="RATLING SNIPER" id="093f-0110-8d45-5298" hidden="false" />
+    <categoryEntry name="RATLING SPOTTER" id="9b69-2615-2211-42b6" hidden="false" />
+    <categoryEntry name="RATLING QUARTERMASTER" id="b5c5-063f-9237-9f74" hidden="false" />
+    <categoryEntry name="RATLING VOX-GRIFTER" id="0f2b-d43c-2d6c-4525" hidden="false" />
   </categoryEntries>
   <rules>
-    <rule name="ESCABULLIRSE" id="8dd9-d689-3eb2-85d7" hidden="false">
-      <description>A pesar de su corta estatura, los Rátidos son de pies 
-rápidos y emplean su velocidad y agilidad para superar 
-y rehuir al enemigo.
-Tras la activación de cada agente enemigo, antes 
-de que se active el siguiente agente, un agente 
-RÁTIDO amigo (salvo OGRETE, SIGILOSO y 
-TOROGRETE) realizar una acción libre de Correr, 
-pero no puede terminar ese movimiento a 3" o 
-menos de un agente enemigo a menos que no 
-sea visible para ningún agente enemigo cuando 
-termine ese movimiento. 
-Cada agente amigo solo puede hacer esto una 
-vez por punto de inflexión, y no puede hacerlo 
-tras la activación final del punto de inflexión. No 
-puedes usar esta regla después de activaciones 
-enemigas consecutivas durante el mismo punto 
-de inflexión (es decir, después de usar esta 
-regla sáltate la siguiente oportunidad durante 
-ese punto de inflexión antes de poder usarla 
-de nuevo).</description>
+    <rule name="SCARPER" id="8dd9-d689-3eb2-85d7" hidden="false">
+      <description>Despite their short stature, Ratlings are quick on their feet and use their speed and agility to outpace and evade the enemy.
+After each enemy operative's activation, before the next operative is activated, one friendly RATLING operative (excluding OGRYN, SNEAK and BULLGRYN) can perform a free Dash action, but cannot end that move within 3" of an enemy operative unless it isn't visible to any enemy operatives when it ends that move.
+Each friendly operative can only do this once per turning point, and cannot do so after the final activation of the turning point. You cannot use this rule after consecutive enemy activations during the same turning point (i.e. after using this rule, skip the next opportunity during that turning point before you can use it again).</description>
     </rule>
   </rules>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="CONSEGUIDOR RÁTIDO" hidden="false" id="1d55-f75e-6051-be3c">
+    <selectionEntry type="model" import="true" name="RATLING FIXER" hidden="false" id="1d55-f75e-6051-be3c">
       <profiles>
-        <profile name="CONSEGUIDOR RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="942c-1728-ea03-1c51">
+        <profile name="RATLING FIXER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="942c-1728-ea03-1c51">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -188,23 +142,21 @@ de nuevo).</description>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">7</characteristic>
           </characteristics>
         </profile>
-        <profile name="Contactos Munitorum" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="03d4-c73e-e83d-8d32">
+        <profile name="Munitorum Contacts" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="03d4-c73e-e83d-8d32">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Puedes 
-seleccionar una opción de 
-equipo adicional.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">You can select one additional equipment option.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
         <categoryLink name="RATLING" hidden="false" id="c2f7-0c08-c7f6-bf9f" targetId="d9e5-2c96-40b8-eb77" primary="false" />
-        <categoryLink name="CONSEGUIDOR RÁTIDO" hidden="false" id="10cd-1831-9ee1-c79b" targetId="95b4-ee49-457c-25f7" primary="false" />
+        <categoryLink name="RATLING FIXER" hidden="false" id="10cd-1831-9ee1-c79b" targetId="95b4-ee49-457c-25f7" primary="false" />
         <categoryLink name="Leader" hidden="false" id="8e30-78ed-4a55-2feb" targetId="d999-8cad-8145-4efe" primary="true" />
         <categoryLink name="Astra Militarum" hidden="false" id="da0a-9b3e-cf7d-9db7" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="cce3-f719-df15-eef9" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Puños" hidden="false" id="ef91-7b23-179a-b554" type="selectionEntry" targetId="bf12-d037-f09d-940c">
+        <entryLink import="true" name="Fists" hidden="false" id="ef91-7b23-179a-b554" type="selectionEntry" targetId="bf12-d037-f09d-940c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2a8c-3dd1-e341-8146-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2a8c-3dd1-e341-8146-max" includeChildSelections="false" />
@@ -212,11 +164,11 @@ equipo adicional.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="2108-2b21-981a-82b6" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Ranged weapon" id="2108-2b21-981a-82b6" hidden="false" defaultSelectionEntryId="none">
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Rifle de francotirador" hidden="false" id="bde3-50ea-ad2a-8feb">
+            <selectionEntry type="upgrade" import="true" name="Sniper rifle" hidden="false" id="bde3-50ea-ad2a-8feb">
               <profiles>
-                <profile name="⌖ Rifle de francotirador (móvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="05d5-7586-0b50-b227">
+                <profile name="⌖ Sniper rifle (mobile)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="05d5-7586-0b50-b227">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -224,12 +176,12 @@ equipo adicional.</characteristic>
                     <characteristic name="WR" typeId="05b8-00a1-69af-14b6">-</characteristic>
                   </characteristics>
                 </profile>
-                <profile name="⌖ Rifle de francotirador (inmóvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c2db-9164-31dc-dca1">
+                <profile name="⌖ Sniper rifle (stationary)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c2db-9164-31dc-dca1">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 3, Pesada</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 3, Heavy</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -244,22 +196,20 @@ equipo adicional.</characteristic>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6fa6-95f9-5b06-28fc-max" includeChildSelections="false" />
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Rifle de batalla" hidden="false" id="b1f7-6356-983f-48db" type="selectionEntry" targetId="1e6a-a937-664d-b912" />
+            <entryLink import="true" name="Battle rifle" hidden="false" id="b1f7-6356-983f-48db" type="selectionEntry" targetId="1e6a-a937-664d-b912" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Designación de blanco" hidden="false" id="eb45-dcf7-8266-1107">
+        <selectionEntry type="upgrade" import="true" name="Target Designation" hidden="false" id="eb45-dcf7-8266-1107">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a789-11d3-2600-7d0e-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a789-11d3-2600-7d0e-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="Designación de blanco" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="8fe6-0b43-f17e-70a6">
+            <profile name="Target Designation" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="8fe6-0b43-f17e-70a6">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">GAMBITO ESTRATÉGICO. Selecciona un agente 
-enemigo. Hasta el final del punto de inflexión, cuando un agente RÁTIDO amigo 
-dispare a ese agente enemigo con un rifle, esa arma tiene la regla de arma Letal 5+.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">STRATEGY PLOY. Select one enemy operative. Until the end of the turning point, whenever a friendly RATLING operative is shooting that enemy operative with a rifle, that weapon has the Lethal 5+ weapon rule.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -269,9 +219,9 @@ dispare a ese agente enemigo con un rifle, esa arma tiene la regla de arma Letal
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="CHUCHO DE BATALLA RÁTIDO" hidden="false" id="9df5-1ab7-802b-66c9">
+    <selectionEntry type="model" import="true" name="RATLING BATTLE MUTT" hidden="false" id="9df5-1ab7-802b-66c9">
       <profiles>
-        <profile name="CHUCHO DE BATALLA RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="08a1-94a1-ece2-dc9e">
+        <profile name="RATLING BATTLE MUTT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="08a1-94a1-ece2-dc9e">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -279,27 +229,14 @@ dispare a ese agente enemigo con un rifle, esa arma tiene la regla de arma Letal
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">4</characteristic>
           </characteristics>
         </profile>
-        <profile name="Alerta temprana" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="007d-9e26-3ab8-4bd0">
+        <profile name="Early Warning" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="007d-9e26-3ab8-4bd0">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por punto de inflexión, después de que 
-un agente enemigo realice una acción en la que se mueva o se 
-despliegue, puedes interrumpir y usar esta regla. Si lo haces, cada 
-agente RÁTIDO amigo (salvo OGRETE y TOROGRETE) a 6" 
-o menos de este agente y a 2" o menos de ese agente enemigo 
-puede realizar una acción libre de Correr o una acción libre de 
-Retroceder, pero no puede moverse más de 3". En cualquier 
-caso, cada uno no puede terminar ese movimiento a 2" o menos 
-de un agente enemigo a menos que no sea visible para ninguno 
-de los agentes enemigos cuando termine ese movimiento (si esto 
-no es posible para un agente, no puede moverse).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, after an enemy operative performs an action in which it moves or is set up, you can interrupt and use this rule. If you do, each friendly RATLING operative (excluding OGRYN and BULLGRYN) within 6" of this operative and within 2" of that enemy operative can perform a free Dash action or a free Fall Back action, but cannot move more than 3". In either case, each cannot end that move within 2" of an enemy operative unless it isn't visible to any enemy operatives when it ends that move (if this isn't possible for an operative, it cannot move).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Bestia" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4ac7-3cf5-c812-f891">
+        <profile name="Beast" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4ac7-3cf5-c812-f891">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente no puede realizar ninguna acción que 
-no sea Carga, Correr, Retroceder, Combatir y 
-Reposicionarse. No puede usar armas que no figuren en su 
-tarjeta de datos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight and Reposition. It cannot use weapons that aren't on its datacard.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -308,16 +245,16 @@ tarjeta de datos.</characteristic>
         <categoryLink name="Operative" hidden="false" id="289b-b63c-c144-6d33" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="9c09-1895-f107-5853" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="02e8-54e8-66e5-01c5" targetId="6361-ec46-c5e5-cbe9" primary="false" />
-        <categoryLink name="CHUCHO DE BATALLA RÁTIDO" hidden="false" id="f933-ec64-a4e9-7720" targetId="32c4-c96f-4773-9c01" primary="false" />
+        <categoryLink name="RATLING BATTLE MUTT" hidden="false" id="f933-ec64-a4e9-7720" targetId="32c4-c96f-4773-9c01" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Mordisco" hidden="false" id="dbe3-624d-b107-f6c1">
+        <selectionEntry type="upgrade" import="true" name="Bite" hidden="false" id="dbe3-624d-b107-f6c1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="23c7-f129-c011-326e-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="23c7-f129-c011-326e-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⚔ Mordisco" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c508-0ec2-b43e-d2c9">
+            <profile name="⚔ Bite" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c508-0ec2-b43e-d2c9">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -332,17 +269,17 @@ tarjeta de datos.</characteristic>
         <constraint type="max" value="1" field="selections" scope="e64f-c6b9-3d26-4b7c" shared="true" id="67cc-f3bf-ceb9-0cc8" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="TOROGRETE" hidden="false" id="c30a-5176-c739-931f">
+    <selectionEntry type="model" import="true" name="BULLGRYN" hidden="false" id="c30a-5176-c739-931f">
       <categoryLinks>
         <categoryLink name="RATLING" hidden="false" id="1ce5-2df4-6c31-30f0" targetId="d9e5-2c96-40b8-eb77" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="38bc-a975-9ce5-3fbb" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="a782-a038-cd99-7c9f" targetId="6361-ec46-c5e5-cbe9" primary="false" />
-        <categoryLink name="TOROGRETE" hidden="false" id="b2bc-1641-e5c4-34ad" targetId="819d-fadf-beb4-ef8e" primary="false" />
-        <categoryLink name="Tres de" hidden="false" id="2fb4-95a2-cc39-dfd9" targetId="7bdf-b087-84cf-9c37" primary="false" />
+        <categoryLink name="BULLGRYN" hidden="false" id="b2bc-1641-e5c4-34ad" targetId="819d-fadf-beb4-ef8e" primary="false" />
+        <categoryLink name="Three of" hidden="false" id="2fb4-95a2-cc39-dfd9" targetId="7bdf-b087-84cf-9c37" primary="false" />
         <categoryLink name="Operative" hidden="false" id="08d4-c890-ab45-cda4" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <profiles>
-        <profile name="TOROGRETE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ef9b-bdcb-b0af-dcfb">
+        <profile name="BULLGRYN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ef9b-bdcb-b0af-dcfb">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -357,30 +294,27 @@ tarjeta de datos.</characteristic>
             </modifier>
           </modifiers>
         </profile>
-        <profile name="Escudo" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a240-5707-b2bd-831b">
+        <profile name="Shield" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a240-5707-b2bd-831b">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Si este agente tiene un pavés blindado, su atributo 
-Salvación es 3+; si tiene un escudo burdo, siempre que combata 
-o contraataque, puedes destinar cada uno de tus bloqueos a 
-bloquear dos éxitos no resueltos (en vez de uno).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">If this operative has a slabshield, its Save stat is 3+; if it has a brute shield, whenever it's fighting or retaliating, you can allocate each of your blocks to block two unresolved successes (instead of one).</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma principal" id="b9ef-c568-1a0d-1cd4" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Main weapon" id="b9ef-c568-1a0d-1cd4" hidden="false" defaultSelectionEntryId="none">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7a31-40f4-3219-1cb3-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7a31-40f4-3219-1cb3-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Guantelete granadero" hidden="false" id="2c55-3e0a-1383-9e12">
+            <selectionEntry type="upgrade" import="true" name="Grenadier gauntlet" hidden="false" id="2c55-3e0a-1383-9e12">
               <profiles>
-                <profile name="⌖ Guantelete granadero" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d3ac-0581-88ed-b87c">
+                <profile name="⌖ Grenadier gauntlet" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d3ac-0581-88ed-b87c">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 2"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 2"</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -388,14 +322,14 @@ bloquear dos éxitos no resueltos (en vez de uno).</characteristic>
                 <infoLink name="Blast x" id="40e6-0fd4-d985-8226" hidden="false" type="rule" targetId="0d74-0977-b481-bd13" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Maza de energía" hidden="false" id="6136-d2f6-78b4-bc4f">
+            <selectionEntry type="upgrade" import="true" name="Power maul" hidden="false" id="6136-d2f6-78b4-bc4f">
               <profiles>
-                <profile name="⚔ Maza de energía" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e641-5d6f-6d94-174c">
+                <profile name="⚔ Power maul" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e641-5d6f-6d94-174c">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Choque</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Shock</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -405,15 +339,15 @@ bloquear dos éxitos no resueltos (en vez de uno).</characteristic>
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-        <selectionEntryGroup name="Escudo" id="159a-34da-01a4-bbb1" hidden="false" defaultSelectionEntryId="none">
+        <selectionEntryGroup name="Shield" id="159a-34da-01a4-bbb1" hidden="false" defaultSelectionEntryId="none">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4571-10e7-b1c9-f84b-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4571-10e7-b1c9-f84b-max" includeChildSelections="false" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Escudo burdo" hidden="false" id="4857-3549-f5b0-f459">
+            <selectionEntry type="upgrade" import="true" name="Brute shield" hidden="false" id="4857-3549-f5b0-f459">
               <profiles>
-                <profile name="⚔ Escudo burdo" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4956-60d5-f2d7-9ae7">
+                <profile name="⚔ Brute shield" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4956-60d5-f2d7-9ae7">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -423,9 +357,9 @@ bloquear dos éxitos no resueltos (en vez de uno).</characteristic>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Pavés blindado" hidden="false" id="8eb2-19ee-49a3-47f1">
+            <selectionEntry type="upgrade" import="true" name="Slabshield" hidden="false" id="8eb2-19ee-49a3-47f1">
               <profiles>
-                <profile name="⚔ Pavés blindado" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d195-6f80-a7e7-75d6">
+                <profile name="⚔ Slabshield" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d195-6f80-a7e7-75d6">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -439,20 +373,20 @@ bloquear dos éxitos no resueltos (en vez de uno).</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <infoLinks>
-        <infoLink name="Bruto" id="0f6d-0893-a150-16e4" hidden="false" type="profile" targetId="4b1b-02d7-af20-887a" />
-        <infoLink name="Lento de entendederas" id="291d-7df8-18f1-0986" hidden="false" type="profile" targetId="80b1-56b1-9f9d-733a" />
+        <infoLink name="Brute" id="0f6d-0893-a150-16e4" hidden="false" type="profile" targetId="4b1b-02d7-af20-887a" />
+        <infoLink name="Dim-witted" id="291d-7df8-18f1-0986" hidden="false" type="profile" targetId="80b1-56b1-9f9d-733a" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="PEZ GORDO RÁTIDO" hidden="false" id="1360-c197-1c65-32db">
+    <selectionEntry type="model" import="true" name="RATLING BIG SHOT" hidden="false" id="1360-c197-1c65-32db">
       <categoryLinks>
         <categoryLink name="RATLING" hidden="false" id="c12e-44e3-e8b2-27b7" targetId="d9e5-2c96-40b8-eb77" primary="false" />
-        <categoryLink name="PEZ GORDO RÁTIDO" hidden="false" id="f31a-1fcb-abc1-22f8" targetId="7332-f467-e909-6a49" primary="false" />
+        <categoryLink name="RATLING BIG SHOT" hidden="false" id="f31a-1fcb-abc1-22f8" targetId="7332-f467-e909-6a49" primary="false" />
         <categoryLink name="Operative" hidden="false" id="b102-cd73-6729-e31e" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="5861-600f-de9c-4e06" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="9614-7902-2738-f8aa" targetId="6361-ec46-c5e5-cbe9" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="PEZ GORDO RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="23b9-6215-e656-3ba9">
+        <profile name="RATLING BIG SHOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="23b9-6215-e656-3ba9">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -462,22 +396,22 @@ bloquear dos éxitos no resueltos (en vez de uno).</characteristic>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Rifle frenatanques" hidden="false" id="9c6d-79bf-3006-0dbf">
+        <selectionEntry type="upgrade" import="true" name="Tankstopper rifle" hidden="false" id="9c6d-79bf-3006-0dbf">
           <profiles>
-            <profile name="⌖ Rifle frenatanques (móvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="907f-7c62-491b-1567">
+            <profile name="⌖ Tankstopper rifle (mobile)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="907f-7c62-491b-1567">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 1, Pesada (solo Correr), Penetración 1</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 1, Heavy (Dash only), Piercing 1</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Rifle frenatanques (inmóvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f1bd-3d78-6dd7-8ed2">
+            <profile name="⌖ Tankstopper rifle (stationary)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="f1bd-3d78-6dd7-8ed2">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/2</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 4, Pesada, Penetración 1, Severa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 4, Heavy, Piercing 1, Severe</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -494,7 +428,7 @@ bloquear dos éxitos no resueltos (en vez de uno).</characteristic>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink import="true" name="Puños" hidden="false" id="e7a4-999b-85fa-d4f4" type="selectionEntry" targetId="bf12-d037-f09d-940c">
+        <entryLink import="true" name="Fists" hidden="false" id="e7a4-999b-85fa-d4f4" type="selectionEntry" targetId="bf12-d037-f09d-940c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="63a5-6826-f27e-6222-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="63a5-6826-f27e-6222-max" includeChildSelections="false" />
@@ -505,9 +439,9 @@ bloquear dos éxitos no resueltos (en vez de uno).</characteristic>
         <constraint type="max" value="1" field="selections" scope="e64f-c6b9-3d26-4b7c" shared="true" id="888c-eeb6-e838-1824" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="DINAMITERO RÁTIDO" hidden="false" id="793c-2594-ef3b-fee5">
+    <selectionEntry type="model" import="true" name="RATLING BOMBAST" hidden="false" id="793c-2594-ef3b-fee5">
       <profiles>
-        <profile name="DINAMITERO RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="cfe5-f263-c2ff-5624">
+        <profile name="RATLING BOMBAST" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="cfe5-f263-c2ff-5624">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -515,43 +449,37 @@ bloquear dos éxitos no resueltos (en vez de uno).</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">6</characteristic>
           </characteristics>
         </profile>
-        <profile name="Cable trampa" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d69d-c443-3c78-da34">
+        <profile name="Tripwire" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d69d-c443-3c78-da34">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Al desplegar el equipo antes de la batalla, puedes desplegar hasta dos de tus marcadores de cable trampa completamente dentro de tu territorio y a más de 2" de otros marcadores, puntos de acceso y terreno Accesible. La primera vez que ese 
-marcador esté en la zona de control de un agente enemigo, la acción (si la hubiera) de ese agente termina, retira ese marcador y resta 
-1 a su atributo LPA hasta el final de su siguiente activación.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">When setting up equipment before the battle, you can set up to two of your Tripwire markers wholly within your territory and more than 2" from other markers, access points and Accessible terrain. The first time that marker is within an enemy operative's control range, that operative's action (if any) ends, remove that marker and subtract 1 from its APL stat until the end of its next activation.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Mina" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a056-4eac-ccff-5184">
+        <profile name="Mine" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a056-4eac-ccff-5184">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Las minas que selecciones del equipo universal infligen 
-2D3+3 de daño en su lugar, y los agentes RÁTIDO amigos 
-(salvo OGRETE y TOROGRETE) se ignoran a todos sus 
-efectos (es decir, no pueden activarlas ni recibir daño por ellas). 
-Esto tiene prioridad sobre las reglas normales de las minas.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Mines you select from universal equipment inflict 2D3+3 damage instead, and friendly RATLING operatives (excluding OGRYN and BULLGRYN) are ignored for all their effects (i.e. they cannot set them off or take damage from them). This takes precedence over the normal mine rules.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <categoryLinks>
         <categoryLink name="RATLING" hidden="false" id="8211-5288-c067-2169" targetId="d9e5-2c96-40b8-eb77" primary="false" />
         <categoryLink name="Operative" hidden="false" id="83fb-11e5-93b6-c6ae" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="DINAMITERO RÁTIDO" hidden="false" id="fb01-45da-1cc2-b5f2" targetId="c832-be8b-1407-c65d" primary="false" />
+        <categoryLink name="RATLING BOMBAST" hidden="false" id="fb01-45da-1cc2-b5f2" targetId="c832-be8b-1407-c65d" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="15a9-1bd5-b8ae-c56f" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="458d-6277-3a67-23ea" targetId="6361-ec46-c5e5-cbe9" primary="false" />
       </categoryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Arsenal explosivo" hidden="false" id="5302-de98-fed0-d090">
+        <selectionEntry type="upgrade" import="true" name="Explosive arsenal" hidden="false" id="5302-de98-fed0-d090">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8c63-7d6b-2f20-7fa9-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8c63-7d6b-2f20-7fa9-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Arsenal explosivo" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8dd8-3b36-9827-7f7c">
+            <profile name="⌖ Explosive arsenal" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8dd8-3b36-9827-7f7c">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 3", Área 1", Pesada (solo Reposicionarse), Limitada 1, Penetración 1, Saturación</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 3", Blast 1", Heavy (Reposition only), Limited 1, Piercing 1, Saturate</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -564,13 +492,13 @@ Esto tiene prioridad sobre las reglas normales de las minas.</characteristic>
             <infoLink name="Saturate" id="ec78-3edf-334e-27de" hidden="false" type="rule" targetId="3c10-2d52-d1ac-b0f6" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Brazo biónico" hidden="false" id="c8ee-81c4-f01d-9bc6">
+        <selectionEntry type="upgrade" import="true" name="Bionic arm" hidden="false" id="c8ee-81c4-f01d-9bc6">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="40de-3a46-b87d-064e-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="40de-3a46-b87d-064e-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Brazo biónico" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a44d-066e-8df8-4e35">
+            <profile name="⚔ Bionic arm" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="a44d-066e-8df8-4e35">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">5+</characteristic>
@@ -585,7 +513,7 @@ Esto tiene prioridad sobre las reglas normales de las minas.</characteristic>
         <constraint type="max" value="1" field="selections" scope="e64f-c6b9-3d26-4b7c" shared="true" id="6584-24e1-01ab-a5fa" />
       </constraints>
       <entryLinks>
-        <entryLink import="true" name="Rifle de francotirador" hidden="false" id="cc8d-a132-1245-da4a" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
+        <entryLink import="true" name="Sniper rifle" hidden="false" id="cc8d-a132-1245-da4a" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9531-bcba-4669-dd1a-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9531-bcba-4669-dd1a-max" includeChildSelections="false" />
@@ -593,9 +521,9 @@ Esto tiene prioridad sobre las reglas normales de las minas.</characteristic>
         </entryLink>
       </entryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="PELLEJODURO RÁTIDO" hidden="false" id="61c4-3db8-d3ab-c281">
+    <selectionEntry type="model" import="true" name="RATLING HARDBIT" hidden="false" id="61c4-3db8-d3ab-c281">
       <profiles>
-        <profile name="PELLEJODURO RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d539-d09a-e3be-451e">
+        <profile name="RATLING HARDBIT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d539-d09a-e3be-451e">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -603,23 +531,21 @@ Esto tiene prioridad sobre las reglas normales de las minas.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">6</characteristic>
           </characteristics>
         </profile>
-        <profile name="A la espera" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2d92-f5d8-0db6-ccf5">
+        <profile name="Lie in Wait" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="2d92-f5d8-0db6-ccf5">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que este agente contraataque mientras 
-haya terreno Ligero o Pesado en su zona de control, resuelve el 
-primer dado de ataque (es decir, defensor en vez de atacante).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is retaliating while Light or Heavy terrain is within its control range, you resolve the first attack dice (i.e. defender instead of attacker).</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Filoarma" hidden="false" id="26d9-e5b3-4197-8ca7">
+        <selectionEntry type="upgrade" import="true" name="Combat knife" hidden="false" id="26d9-e5b3-4197-8ca7">
           <profiles>
-            <profile name="⚔ Filoarma" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d9fd-1be1-3bee-80f3">
+            <profile name="⚔ Combat knife" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d9fd-1be1-3bee-80f3">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Equilibrada</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Balanced</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -631,15 +557,11 @@ primer dado de ataque (es decir, defensor en vez de atacante).</characteristic>
             <infoLink name="Balanced" id="5160-baf7-45f5-6063" hidden="false" type="rule" targetId="28f7-0d96-d1fc-f75b" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Cazador" hidden="false" id="5415-619b-6cfe-4999">
+        <selectionEntry type="upgrade" import="true" name="Hunter" hidden="false" id="5415-619b-6cfe-4999">
           <profiles>
-            <profile name="Cazador" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="6a50-2c51-0bfb-b825">
+            <profile name="Hunter" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="6a50-2c51-0bfb-b825">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente puede realizar la acción de Carga 
-mientras tenga una orden de Ocultarse. Si lo hace durante su 
-activación, hasta el final de esa activación suma 1 al atributo 
-Ataq. de su filoarma y esa arma de combate tiene la regla de 
-arma Brutal.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can perform the Charge action while it has a Conceal order. If it does so during its activation, until the end of that activation add 1 to the Atk stat of its combat knife and that melee weapon has the Brutal weapon rule.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -653,7 +575,7 @@ arma Brutal.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink import="true" name="Rifle de batalla" hidden="false" id="2fb7-bf56-74fb-7969" type="selectionEntry" targetId="1e6a-a937-664d-b912">
+        <entryLink import="true" name="Battle rifle" hidden="false" id="2fb7-bf56-74fb-7969" type="selectionEntry" targetId="1e6a-a937-664d-b912">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="03e6-9f71-6a63-8f47-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="03e6-9f71-6a63-8f47-max" includeChildSelections="false" />
@@ -665,22 +587,22 @@ arma Brutal.</characteristic>
         <categoryLink name="RATLING" hidden="false" id="9cc6-2266-86d8-8d84" targetId="d9e5-2c96-40b8-eb77" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="49da-5d2d-a08c-a0d1" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="4f1c-91af-3dd5-590c" targetId="6361-ec46-c5e5-cbe9" primary="false" />
-        <categoryLink name="PELLEJODURO RÁTIDO" hidden="false" id="9456-7758-0dd5-254b" targetId="409b-2ad5-8dc7-3025" primary="false" />
+        <categoryLink name="RATLING HARDBIT" hidden="false" id="9456-7758-0dd5-254b" targetId="409b-2ad5-8dc7-3025" primary="false" />
       </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="e64f-c6b9-3d26-4b7c" shared="true" id="a3fc-3fde-897c-f4de" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="INCURSOR RÁTIDO" hidden="false" id="f869-65aa-dfaf-ea12">
+    <selectionEntry type="model" import="true" name="RATLING RAIDER" hidden="false" id="f869-65aa-dfaf-ea12">
       <categoryLinks>
         <categoryLink name="RATLING" hidden="false" id="2fab-789f-5bb6-bb59" targetId="d9e5-2c96-40b8-eb77" primary="false" />
         <categoryLink name="Operative" hidden="false" id="c016-03ce-d7f5-3e10" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="ea83-4a9e-3702-1436" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="703e-c109-54df-371e" targetId="6361-ec46-c5e5-cbe9" primary="false" />
-        <categoryLink name="INCURSOR RÁTIDO" hidden="false" id="d7bb-b306-22a2-f5c6" targetId="a1b9-6ca1-575e-2841" primary="false" />
+        <categoryLink name="RATLING RAIDER" hidden="false" id="d7bb-b306-22a2-f5c6" targetId="a1b9-6ca1-575e-2841" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="INCURSOR RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="132f-bd84-7dc2-eae8">
+        <profile name="RATLING RAIDER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="132f-bd84-7dc2-eae8">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -688,35 +610,24 @@ arma Brutal.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">6</characteristic>
           </characteristics>
         </profile>
-        <profile name="HONDAZO (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="565c-b5b1-0d6c-2d9c">
+        <profile name="SLINGSHOT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="565c-b5b1-0d6c-2d9c">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Selecciona un punto en un elemento de terreno visible 
-para este agente, y a 6” o menos de él. Retira a este agente 
-de la zona de aniquilación y devuélvelo en una ubicación 
-donde pueda colocarse, completamente a 6” o menos 
-horizontalmente de ese punto, pero no en la zona de control 
-de un agente enemigo, y con ese punto visible para él.
- Esta acción se considera de Reposicionarse. Este agente 
-no puede realizar esta acción mientras esté en la zona de 
-control de un agente enemigo, o durante una activación en 
-la que haya realizado la acción de Carga, Retroceder o 
-Disparar (o viceversa).</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Select one point on a terrain feature visible to this operative and within 6" of it. Remove this operative from the killzone and set it back up in a location it can be placed, wholly within 6" horizontally of that point, but not within control range of an enemy operative, and with that point visible to it.
+ This action is treated as a Reposition action. This operative cannot perform this action while within control range of an enemy operative, or during an activation in which it performed the Charge, Fall Back or Shoot action (or vice versa).</characteristic>
           </characteristics>
         </profile>
-        <profile name="Gancho" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a13f-c9ea-f216-f2af">
+        <profile name="Grapnel" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a13f-c9ea-f216-f2af">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que este agente trepe, puedes tratar la 
-distancia vertical como 2" (independientemente de lo lejos que 
-el agente se mueva realmente en el eje vertical).
-HONDAZO
-A 6" O MENOS A 6" O MENOS</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is climbing, you can treat the vertical distance as 2" (regardless of how far the operative actually moves vertically).
+SLINGSHOT
+WITHIN 6" WITHIN 6"</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Daga" hidden="false" id="94f9-150d-c39b-5a37">
+        <selectionEntry type="upgrade" import="true" name="Dagger" hidden="false" id="94f9-150d-c39b-5a37">
           <profiles>
-            <profile name="⚔ Daga" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8b74-1509-c4f6-decd">
+            <profile name="⚔ Dagger" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="8b74-1509-c4f6-decd">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -732,7 +643,7 @@ A 6" O MENOS A 6" O MENOS</characteristic>
         </selectionEntry>
       </selectionEntries>
       <entryLinks>
-        <entryLink import="true" name="Rifle de francotirador con silenciador" hidden="false" id="d49b-0ce7-c312-13d2" type="selectionEntry" targetId="5750-4bb7-4ef0-d750">
+        <entryLink import="true" name="Silenced sniper rifle" hidden="false" id="d49b-0ce7-c312-13d2" type="selectionEntry" targetId="5750-4bb7-4ef0-d750">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fef3-12b5-488c-d657-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fef3-12b5-488c-d657-max" includeChildSelections="false" />
@@ -743,16 +654,16 @@ A 6" O MENOS A 6" O MENOS</characteristic>
         <constraint type="max" value="1" field="selections" scope="e64f-c6b9-3d26-4b7c" shared="true" id="8744-3a5b-96d3-c143" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="SIGILOSO RÁTIDO" hidden="false" id="2fb4-17af-1f91-0a56">
+    <selectionEntry type="model" import="true" name="RATLING SNEAK" hidden="false" id="2fb4-17af-1f91-0a56">
       <categoryLinks>
         <categoryLink name="RATLING" hidden="false" id="7713-21d7-5d7b-3710" targetId="d9e5-2c96-40b8-eb77" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="4ee7-40ab-43ba-605a" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="6b94-371f-7f15-bd7f" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="Operative" hidden="false" id="e7e4-64d2-5f67-fba8" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="SIGILOSO RÁTIDO" hidden="false" id="524e-b331-bfc4-7b14" targetId="58b3-d930-a3c5-7270" primary="false" />
+        <categoryLink name="RATLING SNEAK" hidden="false" id="524e-b331-bfc4-7b14" targetId="58b3-d930-a3c5-7270" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="SIGILOSO RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="2e8f-66a7-e729-11b2">
+        <profile name="RATLING SNEAK" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="2e8f-66a7-e729-11b2">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -760,24 +671,20 @@ A 6" O MENOS A 6" O MENOS</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">6</characteristic>
           </characteristics>
         </profile>
-        <profile name="Escapar" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3321-f22b-68f6-c89f">
+        <profile name="Escape" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="3321-f22b-68f6-c89f">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por punto de inflexión, después de que un 
-agente enemigo realice una acción, puedes interrumpir esa 
-activación (o reacción) y realizar una acción libre de Correr con 
-este agente. Ten en cuenta que este agente no puede usar la 
-regla de facción Escabullirse (en su lugar tiene esta regla).</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, after an enemy operative performs an action, you can interrupt that activation (or counteraction) and perform a free Dash action with this operative. Note that this operative cannot use the Scarper faction rule (it has this rule instead).</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Rifle de francotirador con silenciador" hidden="false" id="cfbd-494d-478a-5ebe" type="selectionEntry" targetId="5750-4bb7-4ef0-d750">
+        <entryLink import="true" name="Silenced sniper rifle" hidden="false" id="cfbd-494d-478a-5ebe" type="selectionEntry" targetId="5750-4bb7-4ef0-d750">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0c04-daf4-fc02-00bd-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0c04-daf4-fc02-00bd-max" includeChildSelections="false" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Puños" hidden="false" id="6d49-c9a9-4e82-5888" type="selectionEntry" targetId="bf12-d037-f09d-940c">
+        <entryLink import="true" name="Fists" hidden="false" id="6d49-c9a9-4e82-5888" type="selectionEntry" targetId="bf12-d037-f09d-940c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2eef-6d03-87fe-6790-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2eef-6d03-87fe-6790-max" includeChildSelections="false" />
@@ -788,19 +695,16 @@ regla de facción Escabullirse (en su lugar tiene esta regla).</characteristic>
         <constraint type="max" value="1" field="selections" scope="e64f-c6b9-3d26-4b7c" shared="true" id="0d93-8a25-a9fe-848f" />
       </constraints>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="ÓPTICA" hidden="false" id="3f46-dc1c-1534-28a7">
+        <selectionEntry type="upgrade" import="true" name="OPTICS" hidden="false" id="3f46-dc1c-1534-28a7">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8ce0-400c-940c-3583-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8ce0-400c-940c-3583-max" />
           </constraints>
           <profiles>
-            <profile name="ÓPTICA (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="c0c0-5208-b70d-e608">
+            <profile name="OPTICS (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="c0c0-5208-b70d-e608">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Cuando este agente dispare, los agentes enemigos no pueden 
-estar ofuscados y el perfil inmóvil del rifle de francotirador de 
-este agente tiene la regla de arma Letal 5+.
- Este agente no puede realizar esta acción mientras esté en la 
-zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Whenever this operative is shooting, enemy operatives cannot be obscured and the stationary profile of this operative's sniper rifle has the Lethal 5+ weapon rule.
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -810,17 +714,17 @@ zona de control de un agente enemigo.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="OGRETE" hidden="false" id="4321-c089-f210-4f34">
+    <selectionEntry type="model" import="true" name="OGRYN" hidden="false" id="4321-c089-f210-4f34">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="913f-d16b-f1dc-8d19" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="RATLING" hidden="false" id="0dfe-ceaf-1ef7-b6fb" targetId="d9e5-2c96-40b8-eb77" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="17f1-81a2-beac-409a" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="53f8-c08b-1347-a3b5" targetId="6361-ec46-c5e5-cbe9" primary="false" />
-        <categoryLink name="OGRETE" hidden="false" id="fe30-d4e8-101e-f133" targetId="389a-c86c-0b82-affb" primary="false" />
-        <categoryLink name="Tres de" hidden="false" id="ad7a-d846-0ef2-a9d0" targetId="7bdf-b087-84cf-9c37" primary="false" />
+        <categoryLink name="OGRYN" hidden="false" id="fe30-d4e8-101e-f133" targetId="389a-c86c-0b82-affb" primary="false" />
+        <categoryLink name="Three of" hidden="false" id="ad7a-d846-0ef2-a9d0" targetId="7bdf-b087-84cf-9c37" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="OGRETE" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="f0c7-641c-a4f2-ed8f">
+        <profile name="OGRYN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="f0c7-641c-a4f2-ed8f">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -828,27 +732,25 @@ zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">16</characteristic>
           </characteristics>
         </profile>
-        <profile name="Carga de bayoneta" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="904a-f12c-0949-eabb">
+        <profile name="Bayonet Charge" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="904a-f12c-0949-eabb">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando este agente termine de moverse 
-durante la acción de Carga, puedes infligir 1D3+1 de daño a un 
-agente enemigo situado en su zona de control.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative finishes moving during the Charge action, you can inflict D3+1 damage on one enemy operative within its control range.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Destripador" hidden="false" id="829e-3d13-0211-b7ad">
+        <selectionEntry type="upgrade" import="true" name="Ripper" hidden="false" id="829e-3d13-0211-b7ad">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6731-7149-c69e-f65c-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6731-7149-c69e-f65c-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="⌖ Destripador" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="603b-5c9c-b16f-dc62">
+            <profile name="⌖ Ripper" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="603b-5c9c-b16f-dc62">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Castigadora</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Punishing</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -857,9 +759,9 @@ agente enemigo situado en su zona de control.</characteristic>
             <infoLink name="Punishing" id="4a2c-10a0-9a74-2753" hidden="false" type="rule" targetId="4805-d37d-3ff2-5c9e" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Bayoneta" hidden="false" id="03c0-7500-871d-06a0">
+        <selectionEntry type="upgrade" import="true" name="Bayonet" hidden="false" id="03c0-7500-871d-06a0">
           <profiles>
-            <profile name="⚔ Bayoneta" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e177-11f9-be20-91b8">
+            <profile name="⚔ Bayonet" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="e177-11f9-be20-91b8">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -875,26 +777,26 @@ agente enemigo situado en su zona de control.</characteristic>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
-        <infoLink name="Lento de entendederas" id="ada2-0f1a-e0c0-5dbd" hidden="false" type="profile" targetId="80b1-56b1-9f9d-733a" />
-        <infoLink name="Bruto" id="5c4a-9599-2e37-b7bd" hidden="false" type="profile" targetId="4b1b-02d7-af20-887a" />
+        <infoLink name="Dim-witted" id="ada2-0f1a-e0c0-5dbd" hidden="false" type="profile" targetId="80b1-56b1-9f9d-733a" />
+        <infoLink name="Brute" id="5c4a-9599-2e37-b7bd" hidden="false" type="profile" targetId="4b1b-02d7-af20-887a" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="FRANCOTIRADOR RÁTIDO" hidden="false" id="af07-231b-61e5-6865">
+    <selectionEntry type="model" import="true" name="RATLING SNIPER" hidden="false" id="af07-231b-61e5-6865">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="6851-b5d2-c9b3-b502" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="FRANCOTIRADOR RÁTIDO" hidden="false" id="de26-da28-827e-f9cf" targetId="093f-0110-8d45-5298" primary="false" />
+        <categoryLink name="RATLING SNIPER" hidden="false" id="de26-da28-827e-f9cf" targetId="093f-0110-8d45-5298" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="068d-8107-7ea0-99b5" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="14e3-a4bb-36e3-dff3" targetId="6361-ec46-c5e5-cbe9" primary="false" />
         <categoryLink name="RATLING" hidden="false" id="dce5-261f-67d6-b34b" targetId="d9e5-2c96-40b8-eb77" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Rifle de francotirador" hidden="false" id="70d5-c598-0aaa-0b4d" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
+        <entryLink import="true" name="Sniper rifle" hidden="false" id="70d5-c598-0aaa-0b4d" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="acb8-e41e-4912-57d8-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="acb8-e41e-4912-57d8-max" includeChildSelections="false" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Puños" hidden="false" id="87f1-8ee8-264d-e630" type="selectionEntry" targetId="bf12-d037-f09d-940c">
+        <entryLink import="true" name="Fists" hidden="false" id="87f1-8ee8-264d-e630" type="selectionEntry" targetId="bf12-d037-f09d-940c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="37d6-a760-9e68-aed1-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="37d6-a760-9e68-aed1-max" includeChildSelections="false" />
@@ -902,7 +804,7 @@ agente enemigo situado en su zona de control.</characteristic>
         </entryLink>
       </entryLinks>
       <profiles>
-        <profile name="FRANCOTIRADOR RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6c6e-96eb-e1e3-769c">
+        <profile name="RATLING SNIPER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6c6e-96eb-e1e3-769c">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -912,16 +814,16 @@ agente enemigo situado en su zona de control.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="OJEADOR RÁTIDO" hidden="false" id="7548-0075-36b9-54d2">
+    <selectionEntry type="model" import="true" name="RATLING SPOTTER" hidden="false" id="7548-0075-36b9-54d2">
       <categoryLinks>
         <categoryLink name="RATLING" hidden="false" id="8812-0389-7460-2522" targetId="d9e5-2c96-40b8-eb77" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="bd4f-7b50-94fd-38b6" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="1581-0a13-6e4f-3896" targetId="6361-ec46-c5e5-cbe9" primary="false" />
-        <categoryLink name="OJEADOR RÁTIDO" hidden="false" id="982d-863b-ea33-c948" targetId="9b69-2615-2211-42b6" primary="false" />
+        <categoryLink name="RATLING SPOTTER" hidden="false" id="982d-863b-ea33-c948" targetId="9b69-2615-2211-42b6" primary="false" />
         <categoryLink name="Operative" hidden="false" id="7899-a82c-3a23-6a9f" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <profiles>
-        <profile name="OJEADOR RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="bf1a-26f0-b5af-581c">
+        <profile name="RATLING SPOTTER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="bf1a-26f0-b5af-581c">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -931,13 +833,13 @@ agente enemigo situado en su zona de control.</characteristic>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Rifle de francotirador" hidden="false" id="cc60-1a57-6743-a17e" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
+        <entryLink import="true" name="Sniper rifle" hidden="false" id="cc60-1a57-6743-a17e" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e349-92bd-3a55-9ec2-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e349-92bd-3a55-9ec2-max" includeChildSelections="false" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Puños" hidden="false" id="4f75-5262-e4d0-87f6" type="selectionEntry" targetId="bf12-d037-f09d-940c">
+        <entryLink import="true" name="Fists" hidden="false" id="4f75-5262-e4d0-87f6" type="selectionEntry" targetId="bf12-d037-f09d-940c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9c8f-7fa8-57bb-b798-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9c8f-7fa8-57bb-b798-max" includeChildSelections="false" />
@@ -945,19 +847,18 @@ agente enemigo situado en su zona de control.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="AVISTAR" hidden="false" id="2048-24c5-4ad3-d59d">
+        <selectionEntry type="upgrade" import="true" name="SPOT" hidden="false" id="2048-24c5-4ad3-d59d">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="40ea-b300-5bca-86a9-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="40ea-b300-5bca-86a9-max" includeChildSelections="false" />
           </constraints>
           <profiles>
-            <profile name="AVISTAR (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="5f5f-8889-9d3e-0de6">
+            <profile name="SPOT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="5f5f-8889-9d3e-0de6">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">APOYO. Selecciona un agente enemigo visible para este agente. Hasta el final del punto de inflexión, siempre que un agente 
-RÁTIDO amigo a 3" o menos de este agente dispare a ese agente enemigo, puedes usar este efecto. Si lo haces:
-• Las armas a distancia de ese agente amigo tienen la regla de arma Buscadora (Ligero).
-• Ese agente enemigo no está ofuscado.
- Este agente no puede realizar esta acción mientras esté en la zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">SUPPORT. Select one enemy operative visible to this operative. Until the end of the turning point, whenever a friendly RATLING operative within 3" of this operative is shooting that enemy operative, you can use this effect. If you do:
+• That friendly operative's ranged weapons have the Seek Light weapon rule.
+• That enemy operative isn't obscured.
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -970,22 +871,22 @@ RÁTIDO amigo a 3" o menos de este agente dispare a ese agente enemigo, puedes u
         <constraint type="max" value="1" field="selections" scope="e64f-c6b9-3d26-4b7c" shared="true" id="e8af-3639-5a70-106a" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="FURRIEL RÁTIDO" hidden="false" id="0fe9-dcb1-ef41-4422">
+    <selectionEntry type="model" import="true" name="RATLING QUARTERMASTER" hidden="false" id="0fe9-dcb1-ef41-4422">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="b91d-bf1a-dd2c-7d48" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="RATLING" hidden="false" id="2a8c-6ec1-ad0e-b5eb" targetId="d9e5-2c96-40b8-eb77" primary="false" />
         <categoryLink name="Imperium" hidden="false" id="593e-2d49-3a47-398e" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="b12a-11b1-c142-6f01" targetId="6361-ec46-c5e5-cbe9" primary="false" />
-        <categoryLink name="FURRIEL RÁTIDO" hidden="false" id="776b-86ac-25be-10e1" targetId="b5c5-063f-9237-9f74" primary="false" />
+        <categoryLink name="RATLING QUARTERMASTER" hidden="false" id="776b-86ac-25be-10e1" targetId="b5c5-063f-9237-9f74" primary="false" />
       </categoryLinks>
       <entryLinks>
-        <entryLink import="true" name="Rifle de francotirador" hidden="false" id="8a32-6cf9-8b87-9d76" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
+        <entryLink import="true" name="Sniper rifle" hidden="false" id="8a32-6cf9-8b87-9d76" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f353-27c2-6ea1-bd78-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f353-27c2-6ea1-bd78-max" includeChildSelections="false" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Puños" hidden="false" id="bf71-9db7-7761-375a" type="selectionEntry" targetId="bf12-d037-f09d-940c">
+        <entryLink import="true" name="Fists" hidden="false" id="bf71-9db7-7761-375a" type="selectionEntry" targetId="bf12-d037-f09d-940c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d163-9faf-6bce-5f36-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d163-9faf-6bce-5f36-max" includeChildSelections="false" />
@@ -993,7 +894,7 @@ RÁTIDO amigo a 3" o menos de este agente dispare a ese agente enemigo, puedes u
         </entryLink>
       </entryLinks>
       <profiles>
-        <profile name="FURRIEL RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="21db-b61d-4a7e-afb6">
+        <profile name="RATLING QUARTERMASTER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="21db-b61d-4a7e-afb6">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -1001,18 +902,14 @@ RÁTIDO amigo a 3" o menos de este agente dispare a ese agente enemigo, puedes u
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">6</characteristic>
           </characteristics>
         </profile>
-        <profile name="Dedos largos" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="f526-680c-4150-b2a1">
+        <profile name="Sticky Fingers" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="f526-680c-4150-b2a1">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez durante cada una de sus activaciones, 
-este agente puede realizar la acción de Colocar marcador, 
-Recoger marcador o una acción de misión por 1 PA menos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once during each of its activations, this operative can perform the Place Marker, Pick Up Marker or a mission action for 1 less AP.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Bien abastecido" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="c8a3-bb68-cba9-c57a">
+        <profile name="Well Supplied" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="c8a3-bb68-cba9-c57a">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Si seleccionas Depósito de munición del 
-equipo universal, puedes situar una ficha de Depósito de 
-munición adicional.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">If you select Ammo Cache from universal equipment, you can set up one additional Ammo Cache token.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -1020,16 +917,16 @@ munición adicional.</characteristic>
         <constraint type="max" value="1" field="selections" scope="e64f-c6b9-3d26-4b7c" shared="true" id="20f6-b1ea-c755-8ffe" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="VOCOLADRÓN RÁTIDO" hidden="false" id="e88e-747b-5bea-9577">
+    <selectionEntry type="model" import="true" name="RATLING VOX-GRIFTER" hidden="false" id="e88e-747b-5bea-9577">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="8973-9335-1f3b-4485" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Imperium" hidden="false" id="585e-3ac5-568e-57d0" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
         <categoryLink name="Astra Militarum" hidden="false" id="6190-9a9d-ceaf-2858" targetId="6361-ec46-c5e5-cbe9" primary="false" />
-        <categoryLink name="VOCOLADRÓN RÁTIDO" hidden="false" id="1a7e-68b8-2035-f053" targetId="0f2b-d43c-2d6c-4525" primary="false" />
+        <categoryLink name="RATLING VOX-GRIFTER" hidden="false" id="1a7e-68b8-2035-f053" targetId="0f2b-d43c-2d6c-4525" primary="false" />
         <categoryLink name="RATLING" hidden="false" id="4d74-ce4b-a44e-7f18" targetId="d9e5-2c96-40b8-eb77" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="VOCOLADRÓN RÁTIDO" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="9d30-2283-c288-bd45">
+        <profile name="RATLING VOX-GRIFTER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="9d30-2283-c288-bd45">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">5"</characteristic>
@@ -1037,24 +934,21 @@ munición adicional.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">6</characteristic>
           </characteristics>
         </profile>
-        <profile name="INTERCEPTAR COMUNICACIONES (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="b1ed-2aa8-1f7c-745c">
+        <profile name="INTERCEPT COMMS (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="b1ed-2aa8-1f7c-745c">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">APOYO. Selecciona otro agente RÁTIDO amigo visible 
-y a 6" o menos de este agente. Hasta el final de su próxima 
-activación, suma 1 al atributo LPA de ese agente.
- Este agente no puede realizar esta acción mientras esté en la 
-zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">SUPPORT. Select one other friendly RATLING operative visible to and within 6" of this operative. Until the end of its next activation, add 1 to that operative's APL stat.
+ This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Puños" hidden="false" id="10b2-a0ff-4bff-17eb" type="selectionEntry" targetId="bf12-d037-f09d-940c">
+        <entryLink import="true" name="Fists" hidden="false" id="10b2-a0ff-4bff-17eb" type="selectionEntry" targetId="bf12-d037-f09d-940c">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f56c-047c-5f99-58b9-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f56c-047c-5f99-58b9-max" includeChildSelections="false" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Rifle de francotirador" hidden="false" id="a432-b534-146d-11c7" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
+        <entryLink import="true" name="Sniper rifle" hidden="false" id="a432-b534-146d-11c7" type="selectionEntry" targetId="b700-9c0e-f746-b3e1">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ed70-ea6d-6a3a-f99e-min" includeChildSelections="false" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ed70-ea6d-6a3a-f99e-max" includeChildSelections="false" />
@@ -1067,9 +961,9 @@ zona de control de un agente enemigo.</characteristic>
     </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Puños" hidden="false" id="bf12-d037-f09d-940c">
+    <selectionEntry type="upgrade" import="true" name="Fists" hidden="false" id="bf12-d037-f09d-940c">
       <profiles>
-        <profile name="⚔ Puños" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c505-ce48-3f3c-1a1f">
+        <profile name="⚔ Fists" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c505-ce48-3f3c-1a1f">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">5+</characteristic>
@@ -1079,9 +973,9 @@ zona de control de un agente enemigo.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Rifle de batalla" hidden="false" id="1e6a-a937-664d-b912">
+    <selectionEntry type="upgrade" import="true" name="Battle rifle" hidden="false" id="1e6a-a937-664d-b912">
       <profiles>
-        <profile name="⌖ Rifle de batalla" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="04a2-dc6f-f4c8-6259">
+        <profile name="⌖ Battle rifle" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="04a2-dc6f-f4c8-6259">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -1098,22 +992,22 @@ zona de control de un agente enemigo.</characteristic>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Rifle de francotirador con silenciador" hidden="false" id="5750-4bb7-4ef0-d750">
+    <selectionEntry type="upgrade" import="true" name="Silenced sniper rifle" hidden="false" id="5750-4bb7-4ef0-d750">
       <profiles>
-        <profile name="⌖ Rifle de francotirador (móvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6706-3fa1-f1bd-6eb6">
+        <profile name="⌖ Sniper rifle (mobile)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6706-3fa1-f1bd-6eb6">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Silenciosa</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Silent</characteristic>
           </characteristics>
         </profile>
-        <profile name="⌖ Rifle de francotirador (inmóvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="41bc-5506-2df0-2cd7">
+        <profile name="⌖ Sniper rifle (stationary)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="41bc-5506-2df0-2cd7">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 2, Pesada, Silenciosa</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 2, Heavy, Silent</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -1123,9 +1017,9 @@ zona de control de un agente enemigo.</characteristic>
         <infoLink name="Heavy" id="9155-2df3-bbfc-1882" hidden="false" type="rule" targetId="816e-44a2-6be4-6a9a" />
       </infoLinks>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Rifle de francotirador" hidden="false" id="b700-9c0e-f746-b3e1">
+    <selectionEntry type="upgrade" import="true" name="Sniper rifle" hidden="false" id="b700-9c0e-f746-b3e1">
       <profiles>
-        <profile name="⌖ Rifle de francotirador (móvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ace6-161d-c128-9f27">
+        <profile name="⌖ Sniper rifle (mobile)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="ace6-161d-c128-9f27">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -1140,12 +1034,12 @@ zona de control de un agente enemigo.</characteristic>
             </modifier>
           </modifiers>
         </profile>
-        <profile name="⌖ Rifle de francotirador (inmóvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="1b99-eb5d-b923-01ff">
+        <profile name="⌖ Sniper rifle (stationary)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="1b99-eb5d-b923-01ff">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 3, Pesada</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 3, Heavy</characteristic>
           </characteristics>
           <modifiers>
             <modifier type="set" value="2+" field="8044-2517-4ef7-33de">
@@ -1163,20 +1057,14 @@ zona de control de un agente enemigo.</characteristic>
     </selectionEntry>
   </sharedSelectionEntries>
   <sharedProfiles>
-    <profile name="Lento de entendederas" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="80b1-56b1-9f9d-733a">
+    <profile name="Dim-witted" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="80b1-56b1-9f9d-733a">
       <characteristics>
-        <characteristic name="Ability" typeId="3467-0678-083e-eb50">Debes gastar 1 PA adicional para que 
-este agente realice las acciones Recoger marcador y de 
-misión (salvo Operar portillo).</characteristic>
+        <characteristic name="Ability" typeId="3467-0678-083e-eb50">You must spend 1 additional AP for this operative to perform the Pick Up Marker and mission actions (excluding Operate Hatch).</characteristic>
       </characteristics>
     </profile>
-    <profile name="Bruto" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4b1b-02d7-af20-887a">
+    <profile name="Brute" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="4b1b-02d7-af20-887a">
       <characteristics>
-        <characteristic name="Ability" typeId="3467-0678-083e-eb50">Cuando tu oponente elija un blanco válido, si este agente 
-tiene una orden de Ocultarse, no puede usar terreno Ligero 
-como cobertura. Si bien esto puede permitir que este agente se 
-convierta en blanco (suponiendo que sea visible), no elimina su 
-salvación de cobertura (si la tiene).</characteristic>
+        <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever your opponent is selecting a valid target, if this operative has a Conceal order, it cannot use Light terrain for cover. While this can allow this operative to be targeted (assuming it's visible), it doesn't remove its cover save (if any).</characteristic>
       </characteristics>
     </profile>
   </sharedProfiles>

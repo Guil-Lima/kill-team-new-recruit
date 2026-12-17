@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="1846-3fbb-36f1-6e36" name="Bandaestirpe Acechante" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="8" battleScribeVersion="2.03" type="catalogue">
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="1846-3fbb-36f1-6e36" name="Farstalker Kinband" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="10" revision="9" battleScribeVersion="2.03" type="catalogue">
   <forceEntries>
-    <forceEntry name="Comando Bandaestirpe Acechante" id="b7d5-def4-9f07-444f" hidden="false">
+    <forceEntry name="Farstalker Kinband Kill Team" id="b7d5-def4-9f07-444f" hidden="false">
       <categoryLinks>
         <categoryLink name="Leader" hidden="false" id="efdc-d2c9-e117-670a" targetId="d999-8cad-8145-4efe" />
         <categoryLink name="Operative" hidden="false" id="ec36-e843-2d7b-f1f9" targetId="cf83-4496-b58e-ac82">
@@ -16,31 +16,21 @@
     </forceEntry>
   </forceEntries>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Equipo de facción" id="a7ea-69e1-e32e-d753" hidden="false">
+    <selectionEntryGroup name="Faction Equipment" id="a7ea-69e1-e32e-d753" hidden="false">
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="BALA PERFORANTE" hidden="false" id="175a-331e-686d-0282">
+        <selectionEntry type="upgrade" import="true" name="PIERCING SHOT" hidden="false" id="175a-331e-686d-0282">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d383-a50e-b5d1-a463" />
           </constraints>
           <profiles>
-            <profile name="BALA PERFORANTE" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="6572-d8ff-55f1-aa5b">
+            <profile name="PIERCING SHOT" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="6572-d8ff-55f1-aa5b">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">BANDAESTIRPE ACECHANTE
-EQUIPO DE FACCIÓN
-BALA PERFORANTE
-Los Kroot emplean varios tipos de munición
-especializada. Las balas con una punta hecha de
-aleaciones endurecidas pueden atravesar cobertura
-y blindaje.
-Una vez por punto de inflexión, cuando un agente
-BANDAESTIRPE ACECHANTE amigo realice
-una acción de Disparar y elijas un rifle Kroot, un
-trabuco Kroot o el perfil concentrado de unas
-pistolas Kroot dobles, puedes usar esta regla. Si
-lo haces, hasta el final de esa acción dicha arma
-tiene la regla de armas Penetración 1.
-No puedes usar la Bala perforante y la Bala de
-toxinas durante la misma acción.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">FARSTALKER KINBAND
+FACTION EQUIPMENT
+PIERCING SHOT
+The Kroot employ various types of specialised ammunition. Rounds with a tip made of hardened alloys can punch through cover and armour.
+Once per turning point, when a friendly FARSTALKER KINBAND operative performs a Shoot action and you select a Kroot rifle, a Kroot scattergun or the focused profile of dual Kroot pistols, you can use this rule. If you do, until the end of that action that weapon has the Piercing 1 weapon rule.
+You cannot use Piercing Shot and Toxin Shot during the same action.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -48,78 +38,51 @@ toxinas durante la misma acción.</characteristic>
             <infoLink name="Piercing x" id="e9e0-ec54-fba9-1897" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="TROFEO" hidden="false" id="f531-0e6c-a6e4-46c3">
+        <selectionEntry type="upgrade" import="true" name="TROPHY" hidden="false" id="f531-0e6c-a6e4-46c3">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="60fd-9630-c4ab-efce" />
           </constraints>
           <profiles>
-            <profile name="TROFEO" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="e887-00fd-9c99-e1de">
+            <profile name="TROPHY" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="e887-00fd-9c99-e1de">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">BANDAESTIRPE ACECHANTE
-EQUIPO DE FACCIÓN
-TROFEO
-Los Acechantes Kroot buscan acabar con los
-adversarios más poderosos. Persiguen agresivamente
-a cualquier enemigo que consideren digno y arrancan
-trofeos de su cadáver.
-Una vez por batalla, durante la activación de un
-agente BANDAESTIRPE ACECHANTE amigo
-(salvo MASTÍN DE GUERRA), antes o después de
-que realice una acción, si no se encuentra en la
-zona de control de agentes enemigos, puedes
-usar esta regla. Si lo haces, suma 1 al atributo
-LPA de ese agente hasta el final de su activación.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">FARSTALKER KINBAND
+FACTION EQUIPMENT
+TROPHY
+Kroot Farstalkers seek to slay the mightiest adversaries. They aggressively hunt down any enemy they deem worthy and tear trophies from its corpse.
+Once per battle, during a friendly FARSTALKER KINBAND operative's activation (excluding HOUND), before or after it performs an action, if it isn't within control range of enemy operatives, you can use this rule. If you do, add 1 to that operative's APL stat until the end of its activation.</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="CARNE" hidden="false" id="b60a-29ba-320e-30f6">
+        <selectionEntry type="upgrade" import="true" name="FLESH" hidden="false" id="b60a-29ba-320e-30f6">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="148d-d1e3-d015-c78c" />
           </constraints>
           <profiles>
-            <profile name="CARNE" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="7b6b-dc2a-f1dc-4dcf">
+            <profile name="FLESH" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="7b6b-dc2a-f1dc-4dcf">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">BANDAESTIRPE ACECHANTE
-EQUIPO DE FACCIÓN
-CARNE
-La fisiología Kroot es bastante más robusta de lo que
-sugiere su esbelto cuerpo. Ingerir carne cruda no hace
-más que potenciar su capacidad regenerativa.
-Una vez por punto de inflexión, cuando un
-agente BANDAESTIRPE ACECHANTE amigo
-(salvo MASTÍN DE GUERRA) sea activado, si no
-se encuentra en la zona de control de agentes
-enemigos, puedes usar esta regla. Si lo haces,
-ese agente amigo recupera hasta 1D3+1
-heridas perdidas.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">FARSTALKER KINBAND
+FACTION EQUIPMENT
+FLESH
+Kroot physiology is considerably more robust than their slender bodies suggest. Ingesting raw flesh only enhances their regenerative capacity.
+Once per turning point, when a friendly FARSTALKER KINBAND operative (excluding HOUND) is activated, if it isn't within control range of enemy operatives, you can use this rule. If you do, that friendly operative regains up to D3+1 lost wounds.</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="BALA DE TOXINAS" hidden="false" id="98bd-1346-2175-5dd3">
+        <selectionEntry type="upgrade" import="true" name="TOXIN SHOT" hidden="false" id="98bd-1346-2175-5dd3">
           <constraints>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="96a2-bbfd-b6c1-38b5" />
           </constraints>
           <profiles>
-            <profile name="BALA DE TOXINAS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="3f86-aba4-e4f9-acb7">
+            <profile name="TOXIN SHOT" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="3f86-aba4-e4f9-acb7">
               <characteristics>
-                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">BANDAESTIRPE ACECHANTE
-EQUIPO DE FACCIÓN
-BALA DE TOXINAS
-Las balas de toxinas Kroot contienen reservas de veneno
-extraído de fauna alienígena diversa y altamente letal.
-Una vez por punto de inflexión, cuando un agente
-BANDAESTIRPE ACECHANTE amigo realice
-una acción de Disparar y elijas un rifle Kroot, un
-trabuco Kroot o el perfil concentrado de unas
-pistolas Kroot dobles, puedes usar esta regla,
-puedes usar esta regla. Si lo haces, hasta el final
-de esa acción dicha arma tiene las reglas de
-armas Letal 5+ y Aturdidora, pero resta 1 a sus
-dos atributos de Daño.
-No puedes usar la Bala perforante y la Bala de
-toxinas durante la misma acción.</characteristic>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">FARSTALKER KINBAND
+FACTION EQUIPMENT
+TOXIN SHOT
+Kroot toxin rounds contain reservoirs of venom extracted from diverse and highly lethal alien fauna.
+Once per turning point, when a friendly FARSTALKER KINBAND operative performs a Shoot action and you select a Kroot rifle, a Kroot scattergun or the focused profile of dual Kroot pistols, you can use this rule. If you do, until the end of that action that weapon has the Lethal 5+ and Stun weapon rules, but subtract 1 from both of its Dmg stats.
+You cannot use Piercing Shot and Toxin Shot during the same action.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -132,9 +95,9 @@ toxinas durante la misma acción.</characteristic>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <selectionEntries>
-    <selectionEntry type="model" import="true" name="NEGOCIAMUERTES KROOT" hidden="false" id="f753-c4df-4138-6559">
+    <selectionEntry type="model" import="true" name="KROOT KILL-BROKER" hidden="false" id="f753-c4df-4138-6559">
       <profiles>
-        <profile name="NEGOCIAMUERTES KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="f418-729f-3bac-2a23">
+        <profile name="KROOT KILL-BROKER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="f418-729f-3bac-2a23">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -144,18 +107,18 @@ toxinas durante la misma acción.</characteristic>
         </profile>
       </profiles>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="ebad-b372-7eb5-12b7" hidden="false">
+        <selectionEntryGroup name="Ranged weapon" id="ebad-b372-7eb5-12b7" hidden="false">
           <entryLinks>
-            <entryLink import="true" name="Rifle Kroot" hidden="false" id="503d-9299-5f26-4bfb" type="selectionEntry" targetId="f58d-96f9-0a12-8d00" />
+            <entryLink import="true" name="Kroot rifle" hidden="false" id="503d-9299-5f26-4bfb" type="selectionEntry" targetId="f58d-96f9-0a12-8d00" />
           </entryLinks>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="59a2-f427-057e-f84a-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="59a2-f427-057e-f84a-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Arma de inducción" hidden="false" id="c064-588c-d310-c325">
+            <selectionEntry type="upgrade" import="true" name="Pulse weapon" hidden="false" id="c064-588c-d310-c325">
               <profiles>
-                <profile name="⌖ Arma de inducción" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="23c7-5fc2-6b51-bf22">
+                <profile name="⌖ Pulse weapon" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="23c7-5fc2-6b51-bf22">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -169,9 +132,9 @@ toxinas durante la misma acción.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Filo ritual" hidden="false" id="6526-fb53-8d7c-adb5">
+        <selectionEntry type="upgrade" import="true" name="Ritual blade" hidden="false" id="6526-fb53-8d7c-adb5">
           <profiles>
-            <profile name="⚔ Filo ritual" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c4dd-5379-db1a-8029">
+            <profile name="⚔ Ritual blade" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c4dd-5379-db1a-8029">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -185,19 +148,11 @@ toxinas durante la misma acción.</characteristic>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8051-ce94-660d-0860-max" />
           </constraints>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Ordenar la muerte" hidden="false" id="e17f-9183-ed2a-374d">
+        <selectionEntry type="upgrade" import="true" name="Order the Kill" hidden="false" id="e17f-9183-ed2a-374d">
           <profiles>
-            <profile name="Ordenar la muerte" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0a7d-6724-7c91-9003">
+            <profile name="Order the Kill" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="0a7d-6724-7c91-9003">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">GAMBITO ESTRATÉGICO si este agente está 
-en la zona de aniquilación. Elige un agente enemigo para que sea tu 
-presa marcada durante ese punto de inflexión. Siempre que un agente 
-BANDAESTIRPE ACECHANTE amigo dispare, combata o 
-contraataque contra tu presa marcada, las armas de ese agente 
-amigo tienen la regla de armas Equilibrada. Si tu presa marcada 
-resulta incapacitada, puedes elegir un nuevo agente enemigo para 
-que sea tu presa marcada durante ese punto de inflexión (y puedes 
-hacer esto varias veces durante dicho punto de inflexión).</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">STRATEGY PLOY if this operative is in the killzone. Select one enemy operative to be your marked prey for that turning point. Whenever a friendly FARSTALKER KINBAND operative is shooting, fighting or retaliating against your marked prey, that friendly operative's weapons have the Balanced weapon rule. If your marked prey is incapacitated, you can select a new enemy operative to be your marked prey for that turning point (and you can do this multiple times during that turning point).</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -209,20 +164,15 @@ hacer esto varias veces durante dicho punto de inflexión).</characteristic>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3600-d35b-47e4-59fa-max" />
           </constraints>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Chillido de victoria" hidden="false" id="da86-dd38-4cf9-4092">
+        <selectionEntry type="upgrade" import="true" name="Victory Shriek" hidden="false" id="da86-dd38-4cf9-4092">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f8b0-cfab-6c08-660f-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f8b0-cfab-6c08-660f-max" />
           </constraints>
           <profiles>
-            <profile name="Chillido de victoria" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="1571-3748-835c-cc6f">
+            <profile name="Victory Shriek" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="1571-3748-835c-cc6f">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que tu presa marcada quede 
-incapacitada, puedes elegir un agente BANDAESTIRPE 
-ACECHANTE amigo a 6" o menos de este agente. Hasta el 
-final de la batalla, las armas de ese agente tienen la regla de armas 
-Equilibrada. Cada agente amigo solo puede ser elegido para esta 
-regla una vez por batalla.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever your marked prey is incapacitated, you can select one friendly FARSTALKER KINBAND operative within 6" of this operative. Until the end of the battle, that operative's weapons have the Balanced weapon rule. Each friendly operative can only be selected for this rule once per battle.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -242,23 +192,23 @@ regla una vez por batalla.</characteristic>
         </modifier>
       </modifiers>
       <categoryLinks>
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="e10d-92db-1d6c-fad5" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="e10d-92db-1d6c-fad5" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="Leader" hidden="false" id="1f44-4433-4de0-0d70" targetId="d999-8cad-8145-4efe" primary="true" />
         <categoryLink name="T'au Empire" hidden="false" id="4b8e-5b6e-5780-caf9" targetId="20d3-6a95-40e4-de61" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="3240-065d-4741-82e1" targetId="2370-e24e-8acd-2701" primary="false" />
-        <categoryLink name="NEGOCIAMUERTES KROOT" hidden="false" id="1733-c0e0-2e88-1090" targetId="3513-58e1-128a-94f9" primary="false" />
+        <categoryLink name="KROOT KILL-BROKER" hidden="false" id="1733-c0e0-2e88-1090" targetId="3513-58e1-128a-94f9" primary="false" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="CAZAARQUERO KROOT" hidden="false" id="f36e-f5f3-ebd5-d194">
+    <selectionEntry type="model" import="true" name="KROOT BOW-HUNTER" hidden="false" id="f36e-f5f3-ebd5-d194">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="d637-3f81-4280-89ab" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="22be-53eb-c510-6273" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="22be-53eb-c510-6273" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="7bf4-ef7a-dcd9-d151" targetId="2370-e24e-8acd-2701" primary="false" />
         <categoryLink name="T'au Empire" hidden="false" id="2c59-abb6-6218-0e56" targetId="20d3-6a95-40e4-de61" primary="false" />
-        <categoryLink name="CAZAARQUERO KROOT" hidden="false" id="0cc5-81e7-e4d1-8310" targetId="1b40-d08b-b9c6-03e8" primary="false" />
+        <categoryLink name="KROOT BOW-HUNTER" hidden="false" id="0cc5-81e7-e4d1-8310" targetId="1b40-d08b-b9c6-03e8" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="CAZAARQUERO KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6318-b914-5316-419e">
+        <profile name="KROOT BOW-HUNTER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6318-b914-5316-419e">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -268,7 +218,7 @@ regla una vez por batalla.</characteristic>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Arma de filo" hidden="false" id="2857-7efe-c8e7-3411" type="selectionEntry" targetId="9c42-815e-d021-0c45">
+        <entryLink import="true" name="Blade" hidden="false" id="2857-7efe-c8e7-3411" type="selectionEntry" targetId="9c42-815e-d021-0c45">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a5dd-ad9a-e834-9c89-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a5dd-ad9a-e834-9c89-max" />
@@ -276,34 +226,34 @@ regla una vez por batalla.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Arco acelerador" hidden="false" id="faf6-6640-e0c0-a515">
+        <selectionEntry type="upgrade" import="true" name="Accelerator bow" hidden="false" id="faf6-6640-e0c0-a515">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b6d5-18a1-ed93-dee5-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b6d5-18a1-ed93-dee5-max" />
           </constraints>
           <profiles>
-            <profile name="⌖ Arco acelerador (flecha detonante)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="750d-bc29-45b6-c93c">
+            <profile name="⌖ Accelerator bow (explosive arrow)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="750d-bc29-45b6-c93c">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Penetración 1</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Arco acelerador (flecha planeadora)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c2bf-0c98-14c5-bbd7">
+            <profile name="⌖ Accelerator bow (glide arrow)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c2bf-0c98-14c5-bbd7">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Silenciosa</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Silent</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Arco acelerador (flecha voltaica)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="740c-4170-0c28-bb1d">
+            <profile name="⌖ Accelerator bow (voltaic arrow)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="740c-4170-0c28-bb1d">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Área 1"</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Blast 1"</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -313,16 +263,12 @@ regla una vez por batalla.</characteristic>
             <infoLink name="Blast x" id="2b6a-3b3a-4d23-918f" hidden="false" type="rule" targetId="0d74-0977-b481-bd13" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="ENERGIZAR" hidden="false" id="de5d-2471-92c4-c2cb">
+        <selectionEntry type="upgrade" import="true" name="ENERGISE" hidden="false" id="de5d-2471-92c4-c2cb">
           <profiles>
-            <profile name="ENERGIZAR (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="0df0-4b66-c0d4-8c32">
+            <profile name="ENERGISE (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="0df0-4b66-c0d4-8c32">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Hasta el final del punto de inflexión o hasta que este agente 
-haya disparado con su arco acelerador (lo que ocurra antes), 
-todos los perfiles de su arco acelerador tienen la regla de 
-armas Letal 5+.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Until the end of the turning point or until this operative has shot with its accelerator bow (whichever comes first), all profiles of its accelerator bow have the Lethal 5+ weapon rule.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -346,16 +292,16 @@ la zona de control de un agente enemigo.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="SANGREFRÍA KROOT" hidden="false" id="a448-c1c8-dee5-7c71">
+    <selectionEntry type="model" import="true" name="KROOT COLD-BLOOD" hidden="false" id="a448-c1c8-dee5-7c71">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="ccc8-657e-06d1-56c0" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="T'au Empire" hidden="false" id="3868-e549-11b0-4153" targetId="20d3-6a95-40e4-de61" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="0b0c-c2ea-3968-6d1d" targetId="2370-e24e-8acd-2701" primary="false" />
-        <categoryLink name="SANGREFRÍA KROOT" hidden="false" id="b5d0-4ab7-7e25-a7e4" targetId="30ae-6496-04cf-f2a5" primary="false" />
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="f485-96da-12c6-01fe" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="KROOT COLD-BLOOD" hidden="false" id="b5d0-4ab7-7e25-a7e4" targetId="30ae-6496-04cf-f2a5" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="f485-96da-12c6-01fe" targetId="bb27-50ee-1ccc-1d80" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="SANGREFRÍA KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0d16-13d5-e24d-cfd9">
+        <profile name="KROOT COLD-BLOOD" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0d16-13d5-e24d-cfd9">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -363,11 +309,9 @@ la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">9</characteristic>
           </characteristics>
         </profile>
-        <profile name="Robusto" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ca10-731b-2b4f-4031">
+        <profile name="Sturdy" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="ca10-731b-2b4f-4031">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que un dado de ataque vaya a infligir Daño 
-crítico a este agente, puedes decidir que ese dado inflija Daño 
-normal en su lugar.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an attack dice would inflict critical Dmg on this operative, you can choose for that attack dice to inflict normal Dmg instead.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -382,13 +326,13 @@ normal en su lugar.</characteristic>
         </modifier>
       </modifiers>
       <entryLinks>
-        <entryLink import="true" name="Rifle Kroot" hidden="false" id="1281-45f1-613d-fd63" type="selectionEntry" targetId="f58d-96f9-0a12-8d00">
+        <entryLink import="true" name="Kroot rifle" hidden="false" id="1281-45f1-613d-fd63" type="selectionEntry" targetId="f58d-96f9-0a12-8d00">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6653-d638-9a06-d66d-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6653-d638-9a06-d66d-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Arma de filo" hidden="false" id="a41f-00e7-f77c-e72c" type="selectionEntry" targetId="9c42-815e-d021-0c45">
+        <entryLink import="true" name="Blade" hidden="false" id="a41f-00e7-f77c-e72c" type="selectionEntry" targetId="9c42-815e-d021-0c45">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1a27-8c3b-779a-d1cc-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1a27-8c3b-779a-d1cc-max" />
@@ -396,19 +340,15 @@ normal en su lugar.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Sangre fría" hidden="false" id="cf68-2c43-0762-b618">
+        <selectionEntry type="upgrade" import="true" name="Cold-blooded" hidden="false" id="cf68-2c43-0762-b618">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="8c0f-0ceb-e20f-6527-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8c0f-0ceb-e20f-6527-max" />
           </constraints>
           <profiles>
-            <profile name="Sangre fría" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="e75e-c684-72f9-ca06">
+            <profile name="Cold-blooded" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="e75e-c684-72f9-ca06">
               <characteristics>
-                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que este agente dispara, combate o 
-contraataca contra un agente enemigo herido, las armas de este 
-agente tienen la regla de armas Letal 5+; si ese agente enemigo 
-está además lesionado, las armas de este agente también tienen 
-la regla de armas Desgarradora.</characteristic>
+                <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is shooting, fighting or retaliating against a wounded enemy operative, this operative's weapons have the Lethal 5+ weapon rule; if that enemy operative is also injured, this operative's weapons also have the Rending weapon rule.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -419,16 +359,16 @@ la regla de armas Desgarradora.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="CORTAPIELES KROOT" hidden="false" id="9ef6-6de8-0e18-83ee">
+    <selectionEntry type="model" import="true" name="KROOT CUT-SKIN" hidden="false" id="9ef6-6de8-0e18-83ee">
       <categoryLinks>
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="b888-9884-7008-7217" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="b888-9884-7008-7217" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="Operative" hidden="false" id="9f7c-1c48-d0eb-2d5d" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="Kroot" hidden="false" id="c3a5-0f1f-d46e-e7f3" targetId="2370-e24e-8acd-2701" primary="false" />
         <categoryLink name="T'au Empire" hidden="false" id="b5b4-1ad4-0775-b4de" targetId="20d3-6a95-40e4-de61" primary="false" />
-        <categoryLink name="CORTAPIELES KROOT" hidden="false" id="acea-1bed-17d9-a6f3" targetId="f90f-8381-0522-fbba" primary="false" />
+        <categoryLink name="KROOT CUT-SKIN" hidden="false" id="acea-1bed-17d9-a6f3" targetId="f90f-8381-0522-fbba" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="CORTAPIELES KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="eef0-fb54-57ab-4597">
+        <profile name="KROOT CUT-SKIN" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="eef0-fb54-57ab-4597">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -436,39 +376,30 @@ la regla de armas Desgarradora.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Duelista feroz" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b2f9-3320-eaa3-5eb3">
+        <profile name="Ferocious Duellist" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="b2f9-3320-eaa3-5eb3">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que este agente combata o 
-contraataque, por cada dado de ataque que tu oponente 
-descarte como fallo inflige 1 daño al agente enemigo en 
-esa secuencia.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever this operative is fighting or retaliating, for each attack dice your opponent discards as a fail, inflict 1 damage on the enemy operative in that sequence.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Asalto salvaje" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="eab7-a71b-4437-b722">
+        <profile name="Savage Assault" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="eab7-a71b-4437-b722">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">La primera vez que este agente realice una acción 
-de Combatir durante cada una de sus activaciones, si ni él ni 
-el agente enemigo resultan incapacitados en esa secuencia, este 
-agente puede realizar inmediatamente a continuación una acción 
-libre de Combatir, pero solo puede combatir contra ese agente 
-enemigo (y solo si sigue siendo válido para combatir contra él). 
-Esto tiene preferencia sobre las restricciones de acciones.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">The first time this operative performs a Fight action during each of its activations, if neither it nor the enemy operative is incapacitated in that sequence, this operative can immediately perform a free Fight action afterwards, but it can only fight against that enemy operative (and only if it's still valid to fight against). This takes precedence over action restrictions.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Filos de Cortapieles" hidden="false" id="93ec-5df5-0161-dc58">
+        <selectionEntry type="upgrade" import="true" name="Cut-skin's blades" hidden="false" id="93ec-5df5-0161-dc58">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="38c3-8933-9627-812b-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="38c3-8933-9627-812b-max" />
           </constraints>
           <profiles>
-            <profile name="⚔ Filos de Cortapieles" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7156-f9f4-4411-89c7">
+            <profile name="⚔ Cut-skin's blades" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="7156-f9f4-4411-89c7">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Incesante, Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Ceaseless, Lethal 5+</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -489,16 +420,16 @@ Esto tiene preferencia sobre las restricciones de acciones.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="TIRADOR PESADO KROOT" hidden="false" id="a80e-56cb-efd8-e6fe">
+    <selectionEntry type="model" import="true" name="KROOT HEAVY GUNNER" hidden="false" id="a80e-56cb-efd8-e6fe">
       <categoryLinks>
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="1cfc-58a5-8dd1-5ccd" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="1cfc-58a5-8dd1-5ccd" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="Operative" hidden="false" id="d983-17a1-87b1-423c" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="T'au Empire" hidden="false" id="e18b-5ce6-f41f-082e" targetId="20d3-6a95-40e4-de61" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="7fa0-c443-f45c-d2e3" targetId="2370-e24e-8acd-2701" primary="false" />
         <categoryLink name="Heavy Gunner" hidden="false" id="7976-6e55-f3fd-50f2" targetId="73b9-55cd-a334-d65c" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="TIRADOR PESADO KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="855e-bcf8-a960-d4de">
+        <profile name="KROOT HEAVY GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="855e-bcf8-a960-d4de">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -518,7 +449,7 @@ Esto tiene preferencia sobre las restricciones de acciones.</characteristic>
         </modifier>
       </modifiers>
       <entryLinks>
-        <entryLink import="true" name="Arma de filo" hidden="false" id="b051-fe3e-9e83-1a91" type="selectionEntry" targetId="9c42-815e-d021-0c45">
+        <entryLink import="true" name="Blade" hidden="false" id="b051-fe3e-9e83-1a91" type="selectionEntry" targetId="9c42-815e-d021-0c45">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1b6f-376b-f45e-462d-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1b6f-376b-f45e-462d-max" />
@@ -526,20 +457,20 @@ Esto tiene preferencia sobre las restricciones de acciones.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="3b67-768c-db97-08e8" hidden="false">
+        <selectionEntryGroup name="Ranged weapon" id="3b67-768c-db97-08e8" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="c133-03ea-3a82-887b-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c133-03ea-3a82-887b-max" />
           </constraints>
           <selectionEntries>
-            <selectionEntry type="upgrade" import="true" name="Desollador dvorgita" hidden="false" id="916e-231c-f49e-362e">
+            <selectionEntry type="upgrade" import="true" name="Dvorgite skinner" hidden="false" id="916e-231c-f49e-362e">
               <profiles>
-                <profile name="⌖ Desollador dvorgita" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d380-7dc9-b47a-45f5">
+                <profile name="⌖ Dvorgite skinner" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d380-7dc9-b47a-45f5">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6", Penetración 2, Pesada (solo Reposicionarse), Ráfaga 2"</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6", Piercing 2, Heavy (Reposition only), Torrent 2"</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -550,14 +481,14 @@ Esto tiene preferencia sobre las restricciones de acciones.</characteristic>
                 <infoLink name="Torrent x" id="388e-7f02-e9a4-a0f7" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
               </infoLinks>
             </selectionEntry>
-            <selectionEntry type="upgrade" import="true" name="Triballesta londaxi" hidden="false" id="ccfc-7fc8-46c5-5fa3">
+            <selectionEntry type="upgrade" import="true" name="Londaxi tribalest" hidden="false" id="ccfc-7fc8-46c5-5fa3">
               <profiles>
-                <profile name="⌖ Triballesta londaxi" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d772-2e2b-1c78-6e39">
+                <profile name="⌖ Londaxi tribalest" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d772-2e2b-1c78-6e39">
                   <characteristics>
                     <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
                     <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
                     <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
-                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora, Penetración 1, Pesada (solo Reposicionarse)</characteristic>
+                    <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending, Piercing 1, Heavy (Reposition only)</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
@@ -571,16 +502,16 @@ Esto tiene preferencia sobre las restricciones de acciones.</characteristic>
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="MASTÍN DE GUERRA KROOT" hidden="false" id="369b-21f1-db19-e2f2">
+    <selectionEntry type="model" import="true" name="KROOT HOUND" hidden="false" id="369b-21f1-db19-e2f2">
       <categoryLinks>
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="145c-d6d8-8327-d705" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="145c-d6d8-8327-d705" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="T'au Empire" hidden="false" id="ae85-ca2d-9ca6-ea2f" targetId="20d3-6a95-40e4-de61" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="bf92-84a6-86ac-2ddc" targetId="2370-e24e-8acd-2701" primary="false" />
-        <categoryLink name="MASTÍN DE GUERRA KROOT" hidden="false" id="8821-ee84-6a21-ce43" targetId="9c58-1366-2998-c06e" primary="false" />
+        <categoryLink name="KROOT HOUND" hidden="false" id="8821-ee84-6a21-ce43" targetId="9c58-1366-2998-c06e" primary="false" />
         <categoryLink name="Operative" hidden="false" id="5647-190c-6341-036e" targetId="cf83-4496-b58e-ac82" primary="true" />
       </categoryLinks>
       <profiles>
-        <profile name="MASTÍN DE GUERRA KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="099a-8736-7194-e9a6">
+        <profile name="KROOT HOUND" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="099a-8736-7194-e9a6">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">8"</characteristic>
@@ -588,49 +519,31 @@ Esto tiene preferencia sobre las restricciones de acciones.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">7</characteristic>
           </characteristics>
         </profile>
-        <profile name="Bestia" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="26bb-de2e-a81d-0a52">
+        <profile name="Beast" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="26bb-de2e-a81d-0a52">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente no puede realizar ninguna acción que no sea Cargar, 
-Correr, Retroceder, Combatir, Traer, Ponerse en guardia, 
-Reposicionarse, Recoger marcador y Colocar marcador. No puede 
-usar ninguna arma que no figure en su tarjeta de datos.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative cannot perform any actions other than Charge, Dash, Fall Back, Fight, Fetch, Guard, Reposition, Pick Up Marker and Place Marker. It cannot use any weapons that aren't on its datacard.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Malhumorado" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="adca-607e-af49-a43a">
+        <profile name="Bad-tempered" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="adca-607e-af49-a43a">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Siempre que un agente enemigo realiza la acción de 
-Combatir, si este agente es un agente válido contra el que combatir, puedes 
-obligarle a elegir a este agente para combatir contra él. Siempre que un agente 
-enemigo termina la acción de Cargar en la zona de control de otro agente 
-BANDAESTIRPE ACECHANTE amigo a 3" o menos de este agente, 
-si este agente se encuentra fuera de la zona de control de todos los agentes 
-enemigos, puede realizar inmediatamente una acción libre de Cargar, pero 
-debe terminar dicho movimiento en la zona de control de ese agente enemigo.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Whenever an enemy operative performs the Fight action, if this operative is a valid operative to fight against, you can force it to select this operative to fight against. Whenever an enemy operative ends the Charge action within control range of another friendly FARSTALKER KINBAND operative within 3" of this operative, if this operative is outside the control range of all enemy operatives, it can immediately perform a free Charge action, but must end that move within that enemy operative's control range.</characteristic>
           </characteristics>
         </profile>
-        <profile name="TRAER (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="e4c1-da1b-43cf-0c06">
+        <profile name="FETCH (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="e4c1-da1b-43cf-0c06">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Realiza una acción libre de Correr o 
-Reposicionarse con este agente. Durante 
-ese movimiento, puede realizar una acción 
-libre de Recoger marcador o Colocar 
-marcador (puedes determinar el control 
-durante esa acción para ello), y tras hacer tal 
-cosa puede usar la distancia de movimiento 
-que le quedase de la acción de Correr 
-o Reposicionarse.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Perform a free Dash or Reposition action with this operative. During that move, it can perform a free Pick Up Marker or Place Marker action (you can determine control during that action for this), and after doing so it can use any remaining move distance it had from the Dash or Reposition action.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Colmillos destripadores" hidden="false" id="7281-9954-7fe4-1bf5">
+        <selectionEntry type="upgrade" import="true" name="Ripping fangs" hidden="false" id="7281-9954-7fe4-1bf5">
           <profiles>
-            <profile name="⚔ Colmillos destripadores" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="14d1-bb37-23c1-5310">
+            <profile name="⚔ Ripping fangs" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="14d1-bb37-23c1-5310">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -654,16 +567,16 @@ o Reposicionarse.</characteristic>
         </modifier>
       </modifiers>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="LARGAVISTA KROOT" hidden="false" id="4612-943d-ba79-3595">
+    <selectionEntry type="model" import="true" name="KROOT LONG-SIGHT" hidden="false" id="4612-943d-ba79-3595">
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="28c8-a55e-73e1-7ffa" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="c0e6-f13f-d456-114c" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="c0e6-f13f-d456-114c" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="8417-0fcc-2f39-ede9" targetId="2370-e24e-8acd-2701" primary="false" />
         <categoryLink name="T'au Empire" hidden="false" id="3f17-9980-56e6-7a27" targetId="20d3-6a95-40e4-de61" primary="false" />
-        <categoryLink name="LARGA VISTA" hidden="false" id="2df6-f816-7910-ca1e" targetId="dabb-dbd6-da6d-1077" primary="false" />
+        <categoryLink name="LONG SIGHT" hidden="false" id="2df6-f816-7910-ca1e" targetId="dabb-dbd6-da6d-1077" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="LARGAVISTA KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="5b9a-c27f-9b59-3777">
+        <profile name="KROOT LONG-SIGHT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="5b9a-c27f-9b59-3777">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -683,7 +596,7 @@ o Reposicionarse.</characteristic>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="17e0-355c-9aae-3d00" includeChildSelections="false" />
       </constraints>
       <entryLinks>
-        <entryLink import="true" name="Arma de filo" hidden="false" id="7853-c6fc-bf25-1a60" type="selectionEntry" targetId="9c42-815e-d021-0c45">
+        <entryLink import="true" name="Blade" hidden="false" id="7853-c6fc-bf25-1a60" type="selectionEntry" targetId="9c42-815e-d021-0c45">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cfcc-b7c8-68a2-f7ff-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cfcc-b7c8-68a2-f7ff-max" />
@@ -691,17 +604,17 @@ o Reposicionarse.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Rifle de caza Kroot" hidden="false" id="569b-ad33-7bc8-fd0d">
+        <selectionEntry type="upgrade" import="true" name="Kroot hunting rifle" hidden="false" id="569b-ad33-7bc8-fd0d">
           <profiles>
-            <profile name="⌖ Rifle de caza Kroot (oculto)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="dc5a-14f7-1b7e-fd8a">
+            <profile name="⌖ Kroot hunting rifle (concealed)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="dc5a-14f7-1b7e-fd8a">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 3, Pesada, Silenciosa, Posición oculta*</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 3, Heavy, Silent, Concealed Position*</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Rifle de caza Kroot (móvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d881-d849-d6f7-4ea6">
+            <profile name="⌖ Kroot hunting rifle (mobile)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d881-d849-d6f7-4ea6">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -709,12 +622,12 @@ o Reposicionarse.</characteristic>
                 <characteristic name="WR" typeId="05b8-00a1-69af-14b6">-</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Rifle de caza Kroot (inmóvil)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0254-c5d6-4c4d-9433">
+            <profile name="⌖ Kroot hunting rifle (stationary)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="0254-c5d6-4c4d-9433">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastadora 3, Pesada</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Devastating 3, Heavy</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -728,28 +641,23 @@ o Reposicionarse.</characteristic>
             <infoLink name="Silent" id="4db2-ac28-9a75-9bca" hidden="false" type="rule" targetId="1e3c-23c9-c6e2-9f62" />
           </infoLinks>
           <rules>
-            <rule name="*Posición oculta" id="9090-b071-fd8c-8376" hidden="false">
-              <description>Este agente solo puede usar esta arma la 
-primera vez que realice una acción de Disparar durante 
-la batalla.</description>
+            <rule name="*Concealed Position" id="9090-b071-fd8c-8376" hidden="false">
+              <description>This operative can only use this weapon the first time it performs a Shoot action during the battle.</description>
             </rule>
           </rules>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="LARGA VISTA" hidden="false" id="0c84-7508-dcab-9825">
+        <selectionEntry type="upgrade" import="true" name="LONG SIGHT" hidden="false" id="0c84-7508-dcab-9825">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9b1c-6108-2413-dba2-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9b1c-6108-2413-dba2-max" />
           </constraints>
           <profiles>
-            <profile name="LARGA VISTA (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="2b8f-25ee-4e98-625e">
+            <profile name="LONG SIGHT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="2b8f-25ee-4e98-625e">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Hasta el inicio de la siguiente activación de este agente:
-• Los perfiles oculto e inmóvil de su rifle de caza Kroot tienen la 
-regla de armas Letal 5+.
-• Cuando dispare con su rifle de caza Kroot, los agentes 
-enemigos no pueden quedar ofuscados.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Until the start of this operative's next activation:
+• The concealed and stationary profiles of its Kroot hunting rifle have the Lethal 5+ weapon rule.
+• Whenever it is shooting with its Kroot hunting rifle, enemy operatives cannot be obscured.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -759,16 +667,16 @@ la zona de control de un agente enemigo.</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="PISTOLERO KROOT" hidden="false" id="ddd7-ee44-409f-2788">
+    <selectionEntry type="model" import="true" name="KROOT PISTOLIER" hidden="false" id="ddd7-ee44-409f-2788">
       <categoryLinks>
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="9920-9e81-e9a2-49b5" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="9920-9e81-e9a2-49b5" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="Operative" hidden="false" id="3ac2-940e-94ce-6b9e" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="T'au Empire" hidden="false" id="4c81-9a0f-c6c9-1492" targetId="20d3-6a95-40e4-de61" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="d52f-23c2-9390-b33d" targetId="2370-e24e-8acd-2701" primary="false" />
-        <categoryLink name="PISTOLERO KROOT" hidden="false" id="756d-7751-af97-aaf5" targetId="b42e-594c-ccdf-cbfe" primary="false" />
+        <categoryLink name="KROOT PISTOLIER" hidden="false" id="756d-7751-af97-aaf5" targetId="b42e-594c-ccdf-cbfe" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="PISTOLERO KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="23bd-d611-05cc-9c11">
+        <profile name="KROOT PISTOLIER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="23bd-d611-05cc-9c11">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -776,15 +684,9 @@ la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Desenfundado rápido" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="47ac-4a08-08ae-090b">
+        <profile name="Quick Draw" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="47ac-4a08-08ae-090b">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por punto de inflexión, cuando un agente enemigo 
-realice la acción de Disparar y este agente sea elegido como el blanco válido (o si 
-sería un blanco secundario de la regla de armas Área), en caso de que este agente se 
-encuentre apostado puedes interrumpir dicha acción para usar esta regla. Si lo haces, 
-este agente puede realizar inmediatamente una acción libre de Disparar con sus 
-pistolas Kroot dobles (concentradas) contra ese agente enemigo (puedes cambiar su 
-orden a trabarse para ello), pero ese agente enemigo debe ser un blanco válido.
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, when an enemy operative performs the Shoot action and this operative is selected as the valid target (or would be a secondary target of the Blast weapon rule), if this operative is ready you can interrupt that action to use this rule. If you do, this operative can immediately perform a free Shoot action with its dual Kroot pistols (focused) against that enemy operative (you can change its order to Engage to do so), but that enemy operative must be a valid target.
 *</characteristic>
           </characteristics>
         </profile>
@@ -800,7 +702,7 @@ orden a trabarse para ello), pero ese agente enemigo debe ser un blanco válido.
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="ca54-e1ee-2f83-d0ee" includeChildSelections="false" />
       </constraints>
       <entryLinks>
-        <entryLink import="true" name="Arma de filo" hidden="false" id="91ff-d079-b48b-a911" type="selectionEntry" targetId="9c42-815e-d021-0c45">
+        <entryLink import="true" name="Blade" hidden="false" id="91ff-d079-b48b-a911" type="selectionEntry" targetId="9c42-815e-d021-0c45">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5672-8f84-bab9-3a05-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5672-8f84-bab9-3a05-max" />
@@ -808,26 +710,26 @@ orden a trabarse para ello), pero ese agente enemigo debe ser un blanco válido.
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Pistolas Kroot dobles" hidden="false" id="022c-8985-966f-eb8a">
+        <selectionEntry type="upgrade" import="true" name="Dual Kroot pistols" hidden="false" id="022c-8985-966f-eb8a">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4cf4-2532-db56-ca02-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4cf4-2532-db56-ca02-max" />
           </constraints>
           <profiles>
-            <profile name="⌖ Pistolas Kroot dobles (concentradas)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6f69-d8e4-aa5f-123f">
+            <profile name="⌖ Dual Kroot pistols (focused)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="6f69-d8e4-aa5f-123f">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Incesante, Letal 5+</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Ceaseless, Lethal 5+</characteristic>
               </characteristics>
             </profile>
-            <profile name="⌖ Pistolas Kroot dobles (salva)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="fd8f-4fe3-f3a9-96b6">
+            <profile name="⌖ Dual Kroot pistols (volley)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="fd8f-4fe3-f3a9-96b6">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 8", Salva*</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Volley*</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -837,28 +739,23 @@ orden a trabarse para ello), pero ese agente enemigo debe ser un blanco válido.
             <infoLink name="Lethal x+" id="0d38-b46d-27b7-3d69" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
           </infoLinks>
           <rules>
-            <rule name="*Salva" id="35a3-de4c-1746-65c9" hidden="false">
-              <description>Elige hasta dos blancos válidos 
-diferentes que no estén en la zona de 
-control de agentes amigos. Dispara con 
-esta arma contra ambos, en el orden 
-que elijas (tira por cada secuencia 
-por separado).</description>
+            <rule name="*Volley" id="35a3-de4c-1746-65c9" hidden="false">
+              <description>Select up to two different valid targets that aren't within control range of friendly operatives. Shoot with this weapon against both of them, in the order you choose (roll each sequence separately).</description>
             </rule>
           </rules>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="ACECHADOR KROOT" hidden="false" id="6933-c66d-b238-261c">
+    <selectionEntry type="model" import="true" name="KROOT STALKER" hidden="false" id="6933-c66d-b238-261c">
       <categoryLinks>
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="2c4b-c1de-4d7c-a458" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="2c4b-c1de-4d7c-a458" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="Operative" hidden="false" id="52c5-a653-61ba-502b" targetId="cf83-4496-b58e-ac82" primary="true" />
         <categoryLink name="T'au Empire" hidden="false" id="907a-076f-f042-07ca" targetId="20d3-6a95-40e4-de61" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="efb9-47db-d6c9-b976" targetId="2370-e24e-8acd-2701" primary="false" />
-        <categoryLink name="Acechador" hidden="false" id="3a52-19aa-c82a-f57a" targetId="cf47-8e72-c37b-02d3" primary="false" />
+        <categoryLink name="Stalker" hidden="false" id="3a52-19aa-c82a-f57a" targetId="cf47-8e72-c37b-02d3" primary="false" />
       </categoryLinks>
       <profiles>
-        <profile name="ACECHADOR KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0d34-b60f-c13e-1276">
+        <profile name="KROOT STALKER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="0d34-b60f-c13e-1276">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -866,43 +763,30 @@ por separado).</description>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Acechador" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a223-2dfc-452a-4e40">
+        <profile name="Stalker" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="a223-2dfc-452a-4e40">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Este agente 
-puede realizar una acción de 
-Cargar aún teniendo una 
-orden de ocultarse.
-ATAQUE FURTIVO 2PA
- Realiza una acción libre de Cargar con este agente, pero que no exceda su atributo 
-Movimiento (es decir, no le sumes 2"). A continuación, realiza inmediatamente una acción 
-libre de Combatir con este agente. La primera vez que golpees durante esa acción, puedes 
-resolver inmediatamente otro de tus éxitos como un golpe (antes que tu oponente).
- Este agente no puede realizar esta acción si se encuentra en la zona de control de un agente 
-enemigo, si tiene una orden de trabarse, o si no se encuentra a 1" o menos de terreno Ligero 
-o Pesado.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">This operative can perform the Charge action while it has a Conceal order.
+SNEAK ATTACK 2AP
+Perform a free Charge action with this operative, but don't exceed its Move stat (i.e. don't add 2"). Then immediately perform a free Fight action with this operative. The first time you strike during that action, you can immediately resolve another of your successes as a strike (before your opponent).
+This operative cannot perform this action while within control range of an enemy operative, if it has an Engage order, or if it isn't within 1" of Light or Heavy terrain.</characteristic>
           </characteristics>
         </profile>
-        <profile name="ATAQUE FURTIVO (2PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="f324-ee10-7c5d-056b">
+        <profile name="SNEAK ATTACK (2AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="f324-ee10-7c5d-056b">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Realiza una acción libre de Cargar con este agente, pero que no exceda su atributo 
-Movimiento (es decir, no le sumes 2"). A continuación, realiza inmediatamente una acción 
-libre de Combatir con este agente. La primera vez que golpees durante esa acción, puedes 
-resolver inmediatamente otro de tus éxitos como un golpe (antes que tu oponente).
- Este agente no puede realizar esta acción si se encuentra en la zona de control de un agente 
-enemigo, si tiene una orden de trabarse, o si no se encuentra a 1" o menos de terreno Ligero 
-o Pesado.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Perform a free Charge action with this operative, but don't exceed its Move stat (i.e. don't add 2"). Then immediately perform a free Fight action with this operative. The first time you strike during that action, you can immediately resolve another of your successes as a strike (before your opponent).
+This operative cannot perform this action while within control range of an enemy operative, if it has an Engage order, or if it isn't within 1" of Light or Heavy terrain.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Trabuco Kroot" hidden="false" id="63f3-b642-2cf9-01b6">
+        <selectionEntry type="upgrade" import="true" name="Kroot scattergun" hidden="false" id="63f3-b642-2cf9-01b6">
           <profiles>
-            <profile name="⌖ Trabuco Kroot" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4c0d-5664-80de-01ed">
+            <profile name="⌖ Kroot scattergun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="4c0d-5664-80de-01ed">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6"</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6"</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -914,14 +798,14 @@ o Pesado.</characteristic>
             <infoLink name="Range x" id="1b37-4ec5-589f-e892" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Filo de Acechador" hidden="false" id="f56e-61a4-9cfc-a795">
+        <selectionEntry type="upgrade" import="true" name="Stalker's blade" hidden="false" id="f56e-61a4-9cfc-a795">
           <profiles>
-            <profile name="⚔ Filo de Acechador" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c6da-25b1-f692-3500">
+            <profile name="⚔ Stalker's blade" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="c6da-25b1-f692-3500">
               <characteristics>
                 <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
                 <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
                 <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
-                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Desgarradora, Equilibrada</characteristic>
+                <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Rending, Balanced</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -946,9 +830,9 @@ o Pesado.</characteristic>
         <constraint type="max" value="-1" field="selections" scope="force" shared="true" id="937a-f343-af99-5676" includeChildSelections="false" />
       </constraints>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="RASTREADOR KROOT" hidden="false" id="61a9-b22b-7f5a-59f6">
+    <selectionEntry type="model" import="true" name="KROOT TRACKER" hidden="false" id="61a9-b22b-7f5a-59f6">
       <profiles>
-        <profile name="RASTREADOR KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6467-8a9a-7bca-737d">
+        <profile name="KROOT TRACKER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="6467-8a9a-7bca-737d">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -956,14 +840,10 @@ o Pesado.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="OJOS EN LAS ALTURAS (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="5636-0788-ab9f-ccb8">
+        <profile name="EYES ON HIGH (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="5636-0788-ab9f-ccb8">
           <characteristics>
-            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">APOYO. Elige un agente BANDAESTIRPE ACECHANTE
- amigo distinto, a 6" o menos de este agente y visible para 
-él. Hasta el final de la siguiente activación de ese agente, 
-suma 1 a su atributo LPA.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+            <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">SUPPORT. Select one other friendly FARSTALKER KINBAND operative within 6" of this operative and visible to it. Until the end of that operative's next activation, add 1 to its APL stat.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -978,13 +858,13 @@ la zona de control de un agente enemigo.</characteristic>
         </modifier>
       </modifiers>
       <entryLinks>
-        <entryLink import="true" name="Rifle Kroot" hidden="false" id="26e8-c109-5322-9137" type="selectionEntry" targetId="f58d-96f9-0a12-8d00">
+        <entryLink import="true" name="Kroot rifle" hidden="false" id="26e8-c109-5322-9137" type="selectionEntry" targetId="f58d-96f9-0a12-8d00">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fb2e-1f74-64bb-0374-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fb2e-1f74-64bb-0374-max" />
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Arma de filo" hidden="false" id="0374-133d-ba35-21b2" type="selectionEntry" targetId="9c42-815e-d021-0c45">
+        <entryLink import="true" name="Blade" hidden="false" id="0374-133d-ba35-21b2" type="selectionEntry" targetId="9c42-815e-d021-0c45">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ee74-e8d3-6bf3-59ea-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ee74-e8d3-6bf3-59ea-max" />
@@ -992,27 +872,17 @@ la zona de control de un agente enemigo.</characteristic>
         </entryLink>
       </entryLinks>
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="MARCADO PARA LA CAZA" hidden="false" id="4c0f-5838-f3cf-6822">
+        <selectionEntry type="upgrade" import="true" name="MARKED FOR THE HUNT" hidden="false" id="4c0f-5838-f3cf-6822">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="7097-df5c-d16e-e46c-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7097-df5c-d16e-e46c-max" />
           </constraints>
           <profiles>
-            <profile name="MARCADO PARA LA CAZA (1PA)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4bb1-7518-8f7e-75e9">
+            <profile name="MARKED FOR THE HUNT (1AP)" typeId="8f2a-d3d6-1a0c-7fa3" typeName="Unique Actions" hidden="false" id="4bb1-7518-8f7e-75e9">
               <characteristics>
-                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Retira tu marcador de Pech’ra de la zona de aniquilación (si 
-lo hay). A continuación coloca tu marcador de Pech’ra visible 
-para este agente, o en terreno Aventajado de un elemento 
-de terreno que sea visible para este agente. Siempre que un 
-agente BANDAESTIRPE ACECHANTE amigo dispare 
-contra un agente enemigo que tenga ese marcador en su 
-zona de control, las armas a distancia de ese agente amigo 
-tienen la regla de armas Buscadora (ligera).
- Al inicio de la siguiente activación de este agente, o si es 
-retirado de la zona de aniquilación (lo que ocurra antes), 
-retira tu marcador de Pech’ra de la zona de aniquilación.
- Este agente no puede realizar esta acción si se encuentra en 
-la zona de control de un agente enemigo.</characteristic>
+                <characteristic name="Unique Action" typeId="ba93-e32d-f1ac-e188">Remove your Pech'ra marker from the killzone (if any). Then place your Pech'ra marker visible to this operative, or on Vantage terrain of a terrain feature that's visible to this operative. Whenever a friendly FARSTALKER KINBAND operative is shooting an enemy operative that has that marker within its control range, that friendly operative's ranged weapons have the Seek Light weapon rule.
+At the start of this operative's next activation, or if it's removed from the killzone (whichever comes first), remove your Pech'ra marker from the killzone.
+This operative cannot perform this action while within control range of an enemy operative.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -1023,15 +893,15 @@ la zona de control de un agente enemigo.</characteristic>
       </selectionEntries>
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="daa7-2b81-fc69-9ed7" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="3dfc-62bc-92c3-2ded" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="3dfc-62bc-92c3-2ded" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="T'au Empire" hidden="false" id="b7f7-ab6c-95a4-2332" targetId="20d3-6a95-40e4-de61" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="066c-67df-f761-deac" targetId="2370-e24e-8acd-2701" primary="false" />
-        <categoryLink name="RASTREADOR KROOT" hidden="false" id="4b6f-3a42-4ad8-f295" targetId="4ed3-87e9-897a-a9d0" primary="false" />
+        <categoryLink name="KROOT TRACKER" hidden="false" id="4b6f-3a42-4ad8-f295" targetId="4ed3-87e9-897a-a9d0" primary="false" />
       </categoryLinks>
     </selectionEntry>
-    <selectionEntry type="model" import="true" name="COMBATIENTE KROOT" hidden="false" id="032a-c865-9473-f59f">
+    <selectionEntry type="model" import="true" name="KROOT WARRIOR" hidden="false" id="032a-c865-9473-f59f">
       <entryLinks>
-        <entryLink import="true" name="Arma de filo" hidden="false" id="2487-0ac5-2fa5-b335" type="selectionEntry" targetId="9c42-815e-d021-0c45">
+        <entryLink import="true" name="Blade" hidden="false" id="2487-0ac5-2fa5-b335" type="selectionEntry" targetId="9c42-815e-d021-0c45">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="845d-15ac-c555-995d-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="845d-15ac-c555-995d-max" />
@@ -1039,7 +909,7 @@ la zona de control de un agente enemigo.</characteristic>
         </entryLink>
       </entryLinks>
       <profiles>
-        <profile name="COMBATIENTE KROOT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ef2b-8dd6-1250-275d">
+        <profile name="KROOT WARRIOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="ef2b-8dd6-1250-275d">
           <characteristics>
             <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
             <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
@@ -1047,31 +917,27 @@ la zona de control de un agente enemigo.</characteristic>
             <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">8</characteristic>
           </characteristics>
         </profile>
-        <profile name="Listo para cualquier cosa" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d107-58c0-8b12-5a6d">
+        <profile name="Ready for Anything" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d107-58c0-8b12-5a6d">
           <characteristics>
-            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Una vez por punto de inflexión, 
-durante la activación de un agente COMBATIENTE amigo, 
-puedes usar las reglas Carne, Bala perforante o Bala de toxinas 
-(ver equipo de facción) para ese agente. Hacer eso no cuenta 
-para su límite de una vez por punto de inflexión.</characteristic>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, during a friendly WARRIOR operative's activation, you can use the Flesh, Piercing Shot or Toxin Shot rules (see faction equipment) for that operative. Doing so doesn't count towards their once per turning point limit.</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <selectionEntryGroups>
-        <selectionEntryGroup name="Arma a distancia" id="93be-979b-7a52-886a" hidden="false">
+        <selectionEntryGroup name="Ranged weapon" id="93be-979b-7a52-886a" hidden="false">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ee8a-f3f5-f18f-9009-min" />
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ee8a-f3f5-f18f-9009-max" />
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Trabuco Kroot" hidden="false" id="24a4-40fa-c284-e960" type="selectionEntry" targetId="57b1-b252-1ed4-e007" />
-            <entryLink import="true" name="Rifle Kroot" hidden="false" id="80ee-bf07-a3b1-055c" type="selectionEntry" targetId="f58d-96f9-0a12-8d00" />
+            <entryLink import="true" name="Kroot scattergun" hidden="false" id="24a4-40fa-c284-e960" type="selectionEntry" targetId="57b1-b252-1ed4-e007" />
+            <entryLink import="true" name="Kroot rifle" hidden="false" id="80ee-bf07-a3b1-055c" type="selectionEntry" targetId="f58d-96f9-0a12-8d00" />
           </entryLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
       <categoryLinks>
         <categoryLink name="Operative" hidden="false" id="3d51-3461-c851-6f32" targetId="cf83-4496-b58e-ac82" primary="true" />
-        <categoryLink name="Bandaestirpe Acechante" hidden="false" id="f478-0b7e-0e7e-77bb" targetId="bb27-50ee-1ccc-1d80" primary="false" />
+        <categoryLink name="Farstalker Kinband" hidden="false" id="f478-0b7e-0e7e-77bb" targetId="bb27-50ee-1ccc-1d80" primary="false" />
         <categoryLink name="T'au Empire" hidden="false" id="d63b-78b7-f2eb-c9df" targetId="20d3-6a95-40e4-de61" primary="false" />
         <categoryLink name="Kroot" hidden="false" id="5dd0-ccd0-a430-f01f" targetId="2370-e24e-8acd-2701" primary="false" />
         <categoryLink name="Warrior" hidden="false" id="ea30-80a7-0ea2-b479" targetId="2b69-f2aa-bd5c-70b2" primary="false" />
@@ -1081,35 +947,21 @@ para su límite de una vez por punto de inflexión.</characteristic>
   <entryLinks>
     <entryLink import="true" name="Equipment Reference" hidden="false" id="c024-607c-c6fa-a96b" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
       <entryLinks>
-        <entryLink import="true" name="Equipo de facción" hidden="false" id="7bc7-28ba-307a-1436" type="selectionEntryGroup" targetId="a7ea-69e1-e32e-d753" />
+        <entryLink import="true" name="Faction Equipment" hidden="false" id="7bc7-28ba-307a-1436" type="selectionEntryGroup" targetId="a7ea-69e1-e32e-d753" />
       </entryLinks>
     </entryLink>
   </entryLinks>
   <rules>
-    <rule name="ACECHANTE" id="b566-44ae-7465-7f3c" hidden="false">
-      <description>Las Bandaestirpes Acechantes se mueven y pelean 
-de forma instintiva, reaccionando con una rapidez 
-inhumana a los cambios en las condiciones de la batalla.
-En el paso de Preparación de cada fase de 
-estrategia, puedes cambiar la orden de hasta tres 
-agentes BANDAESTIRPE ACECHANTE amigos 
-que se encuentren en la zona de control de 
-agentes enemigos.
- 
-Cuando sea tu turno de reaccionar, en su 
-lugar puedes cambiar el orden de un agente 
-BANDAESTIRPE ACECHANTE amigo que no 
-se encuentre en la zona de control de agentes 
-enemigos. Esto sigue contando como tu reacción 
-(de modo que tras ello la activación pasa a tu 
-oponente), pero no cuenta como la reacción de 
-ese agente amigo para este punto de inflexión.</description>
+    <rule name="FARSTALKER" id="b566-44ae-7465-7f3c" hidden="false">
+      <description>Farstalker Kinbands move and fight instinctively, reacting with inhuman speed to changing battlefield conditions.
+In the Ready step of each Strategy phase, you can change the order of up to three friendly FARSTALKER KINBAND operatives that are within control range of enemy operatives.
+When it's your turn to counteract, you can instead change the order of one friendly FARSTALKER KINBAND operative that isn't within control range of enemy operatives. This still counts as your counteraction (so afterwards activation passes to your opponent), but it doesn't count as that friendly operative's counteraction for this turning point.</description>
     </rule>
   </rules>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="Arma de filo" hidden="false" id="9c42-815e-d021-0c45">
+    <selectionEntry type="upgrade" import="true" name="Blade" hidden="false" id="9c42-815e-d021-0c45">
       <profiles>
-        <profile name="⚔ Arma de filo" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5f15-04f3-3d91-495d">
+        <profile name="⚔ Blade" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="5f15-04f3-3d91-495d">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">3</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
@@ -1119,9 +971,9 @@ ese agente amigo para este punto de inflexión.</description>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Rifle Kroot" hidden="false" id="f58d-96f9-0a12-8d00">
+    <selectionEntry type="upgrade" import="true" name="Kroot rifle" hidden="false" id="f58d-96f9-0a12-8d00">
       <profiles>
-        <profile name="⌖ Rifle Kroot" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3674-fac8-61b8-5305">
+        <profile name="⌖ Kroot rifle" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="3674-fac8-61b8-5305">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">4+</characteristic>
@@ -1143,14 +995,14 @@ ese agente amigo para este punto de inflexión.</description>
         </profile>
       </profiles>
     </selectionEntry>
-    <selectionEntry type="upgrade" import="true" name="Trabuco Kroot" hidden="false" id="57b1-b252-1ed4-e007">
+    <selectionEntry type="upgrade" import="true" name="Kroot scattergun" hidden="false" id="57b1-b252-1ed4-e007">
       <profiles>
-        <profile name="⌖ Trabuco Kroot" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b335-92a9-fabe-0361">
+        <profile name="⌖ Kroot scattergun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="b335-92a9-fabe-0361">
           <characteristics>
             <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
             <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
             <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
-            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Alcance 6"</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6"</characteristic>
           </characteristics>
         </profile>
       </profiles>
@@ -1160,17 +1012,17 @@ ese agente amigo para este punto de inflexión.</description>
     </selectionEntry>
   </sharedSelectionEntries>
   <categoryEntries>
-    <categoryEntry name="NEGOCIAMUERTES KROOT" id="3513-58e1-128a-94f9" hidden="false" />
-    <categoryEntry name="SANGREFRÍA KROOT" id="30ae-6496-04cf-f2a5" hidden="false" />
-    <categoryEntry name="Bandaestirpe Acechante" id="bb27-50ee-1ccc-1d80" hidden="false" />
+    <categoryEntry name="KROOT KILL-BROKER" id="3513-58e1-128a-94f9" hidden="false" />
+    <categoryEntry name="KROOT COLD-BLOOD" id="30ae-6496-04cf-f2a5" hidden="false" />
+    <categoryEntry name="Farstalker Kinband" id="bb27-50ee-1ccc-1d80" hidden="false" />
     <categoryEntry name="Kroot" id="2370-e24e-8acd-2701" hidden="false" />
-    <categoryEntry name="CAZAARQUERO KROOT" id="1b40-d08b-b9c6-03e8" hidden="false" />
-    <categoryEntry name="CORTAPIELES KROOT" id="f90f-8381-0522-fbba" hidden="false" />
-    <categoryEntry name="MASTÍN DE GUERRA KROOT" id="9c58-1366-2998-c06e" hidden="false" />
-    <categoryEntry name="LARGA VISTA" id="dabb-dbd6-da6d-1077" hidden="false" />
-    <categoryEntry name="PISTOLERO KROOT" id="b42e-594c-ccdf-cbfe" hidden="false" />
-    <categoryEntry name="Acechador" id="cf47-8e72-c37b-02d3" hidden="false" />
-    <categoryEntry name="RASTREADOR KROOT" id="4ed3-87e9-897a-a9d0" hidden="false" />
+    <categoryEntry name="KROOT BOW-HUNTER" id="1b40-d08b-b9c6-03e8" hidden="false" />
+    <categoryEntry name="KROOT CUT-SKIN" id="f90f-8381-0522-fbba" hidden="false" />
+    <categoryEntry name="KROOT HOUND" id="9c58-1366-2998-c06e" hidden="false" />
+    <categoryEntry name="LONG SIGHT" id="dabb-dbd6-da6d-1077" hidden="false" />
+    <categoryEntry name="KROOT PISTOLIER" id="b42e-594c-ccdf-cbfe" hidden="false" />
+    <categoryEntry name="Stalker" id="cf47-8e72-c37b-02d3" hidden="false" />
+    <categoryEntry name="KROOT TRACKER" id="4ed3-87e9-897a-a9d0" hidden="false" />
   </categoryEntries>
   <comment>Update 1.2</comment>
 </catalogue>
