@@ -1,0 +1,552 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="d39a-bc70-4c11-0001" name="Legion of the Damned" gameSystemId="c521-ad27-44df-f959" gameSystemRevision="11" revision="1" battleScribeVersion="2.03" type="catalogue">
+  <forceEntries>
+    <forceEntry name="Legion of the Damned Kill Team" id="d39a-bc70-4c11-0002" hidden="false">
+      <categoryLinks>
+        <categoryLink name="Configuration" hidden="false" id="d39a-bc70-4c11-0003" targetId="874b-0390-e5e2-1daa" />
+        <categoryLink name="Reference" hidden="false" id="d39a-bc70-4c11-0004" targetId="b318-a8d7-2d38-99a3" />
+        <categoryLink name="Leader" hidden="false" id="d39a-bc70-4c11-0005" targetId="d999-8cad-8145-4efe">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="force" shared="true" id="d39a-bc70-4c11-0006" includeChildSelections="true" />
+            <constraint type="max" value="1" field="selections" scope="force" shared="true" id="d39a-bc70-4c11-0007" includeChildSelections="true" />
+          </constraints>
+        </categoryLink>
+        <categoryLink name="Operative" hidden="false" id="d39a-bc70-4c11-0008" targetId="cf83-4496-b58e-ac82">
+          <constraints>
+            <constraint type="min" value="7" field="selections" scope="force" shared="true" id="d39a-bc70-4c11-0009" includeChildSelections="true" />
+            <constraint type="max" value="7" field="selections" scope="force" shared="true" id="d39a-bc70-4c11-000A" includeChildSelections="true" />
+          </constraints>
+        </categoryLink>
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <rules>
+    <rule name="ARRIVE IN TIME OF NEED" id="d39a-bc70-4c11-0012" hidden="false">
+      <description>Once per battle, at the start of a Firefight phase, set up one friendly SPECTRAL operative that has not yet entered the killzone. Place it wholly within 3" of your drop zone and more than 6" from every enemy operative. It can be activated as normal this phase.</description>
+    </rule>
+    <rule name="PYROMORTIS" id="d39a-bc70-4c11-0013" hidden="false">
+      <description>Once per turning point, when a friendly LEGION OF THE DAMNED operative shoots, choose a Pyromortis level from 1 to 4. Until the end of that action, the weapon's Torrent value becomes that level. If the weapon has no Torrent rule, give it Torrent at that level instead.</description>
+    </rule>
+    <rule name="DAMNATION BOLTS" id="d39a-bc70-4c11-0014" hidden="false">
+      <description>Once per turning point, when a friendly operative shoots with a bolt pistol or boltgun, that weapon gains Saturate and Lethal 5+ for the action.</description>
+    </rule>
+    <rule name="BURNING MALICE" id="d39a-bc70-4c11-0015" hidden="false">
+      <description>Once per turning point, when a friendly operative shoots with a weapon that has Torrent, add 1" to that weapon's Torrent value for the action.</description>
+    </rule>
+    <rule name="UNDYING REVENANTS" id="d39a-bc70-4c11-0016" hidden="false">
+      <description>Once per battle, when a friendly operative would be incapacitated, roll one D6. On a 4+, it remains in the killzone with 1 wound remaining instead.</description>
+    </rule>
+    <rule name="SUPERNATURAL MIGHT" id="d39a-bc70-4c11-0017" hidden="false">
+      <description>Once per turning point, when a friendly operative fights or retaliates, add 1 to the Atk stat of its melee weapon for that sequence.</description>
+    </rule>
+    <rule name="STRIKE FEAR" id="d39a-bc70-4c11-0018" hidden="false">
+      <description>Once per turning point, when a friendly operative incapacitates an enemy, select another enemy operative within 6" of it. Subtract 1 from that enemy's APL until the end of its next activation.</description>
+    </rule>
+    <rule name="ETERNAL MARTYRS" id="d39a-bc70-4c11-0019" hidden="false">
+      <description>Once per battle, when a friendly operative is incapacitated, select another friendly operative within 6" of it. That operative can immediately perform a free Dash action.</description>
+    </rule>
+    <rule name="SPECTRAL FORMS" id="d39a-bc70-4c11-001A" hidden="false">
+      <description>Once per turning point, when an enemy operative shoots a friendly SPECTRAL operative, ignore the Piercing weapon rule for that sequence.</description>
+    </rule>
+    <rule name="THE EMPEROR'S WRATH" id="d39a-bc70-4c11-001B" hidden="false">
+      <description>Once per turning point, when a friendly operative shoots, add 1 to the Atk stat of its ranged weapon for that sequence.</description>
+    </rule>
+  </rules>
+  <sharedSelectionEntries>
+    <selectionEntry type="upgrade" import="true" name="Bolt pistol" hidden="false" id="d39a-bc70-4c11-004A">
+      <profiles>
+        <profile name="⌖ Bolt pistol" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-004B">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8"</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Range x" id="d39a-bc70-4c11-004C" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Boltgun" hidden="false" id="d39a-bc70-4c11-004D">
+      <profiles>
+        <profile name="⌖ Boltgun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-004E">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Spectral weapons" hidden="false" id="d39a-bc70-4c11-004F">
+      <profiles>
+        <profile name="⚔ Spectral weapons" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-0050">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/4</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Brutal</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Brutal" id="d39a-bc70-4c11-0051" hidden="false" type="rule" targetId="5151-5449-ca81-70ed" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Chainsword" hidden="false" id="d39a-bc70-4c11-0052">
+      <profiles>
+        <profile name="⚔ Chainsword" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-0053">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">-</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Blazing blade" hidden="false" id="d39a-bc70-4c11-0054">
+      <profiles>
+        <profile name="⚔ Blazing blade" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-0055">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Lethal 5+</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Lethal x+" id="d39a-bc70-4c11-0056" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Plasma pistol" hidden="false" id="d39a-bc70-4c11-0057">
+      <profiles>
+        <profile name="⌖ Plasma pistol (standard)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-0058">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/5</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Piercing 1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="⌖ Plasma pistol (supercharge)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-0059">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/5</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Hot, Lethal 5+, Piercing 1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Range x" id="d39a-bc70-4c11-005A" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
+        <infoLink name="Piercing x" id="d39a-bc70-4c11-005B" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
+        <infoLink name="Hot" id="d39a-bc70-4c11-005C" hidden="false" type="rule" targetId="ec63-40e6-6282-8420" />
+        <infoLink name="Lethal x+" id="d39a-bc70-4c11-005D" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Meltagun" hidden="false" id="d39a-bc70-4c11-005E">
+      <profiles>
+        <profile name="⌖ Meltagun" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-005F">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">6/3</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 6", Devastating 4, Piercing 2</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Range x" id="d39a-bc70-4c11-0060" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
+        <infoLink name="Devastating x" id="d39a-bc70-4c11-0061" hidden="false" type="rule" targetId="a8ba-6e3a-76b3-f05c" />
+        <infoLink name="Piercing x" id="d39a-bc70-4c11-0062" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Plasma gun" hidden="false" id="d39a-bc70-4c11-0063">
+      <profiles>
+        <profile name="⌖ Plasma gun (standard)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-0064">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">4/6</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Piercing 1</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="⌖ Plasma gun (supercharge)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-0065">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">3+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">5/6</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Hot, Lethal 5+, Piercing 1</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Piercing x" id="d39a-bc70-4c11-0066" hidden="false" type="rule" targetId="4c07-2cb3-1417-cbb7" />
+        <infoLink name="Hot" id="d39a-bc70-4c11-0067" hidden="false" type="rule" targetId="ec63-40e6-6282-8420" />
+        <infoLink name="Lethal x+" id="d39a-bc70-4c11-0068" hidden="false" type="rule" targetId="8b97-e3e3-2857-817a" />
+      </infoLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Heavy flamer" hidden="false" id="d39a-bc70-4c11-0069">
+      <profiles>
+        <profile name="⌖ Heavy flamer (standard)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-006A">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">5</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 8", Heavy (Reposition only), Saturate, Torrent 2"</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="⌖ Heavy flamer (deluge)" typeId="f25f-4b13-b724-d5a8" typeName="Weapons" hidden="false" id="d39a-bc70-4c11-006B">
+          <characteristics>
+            <characteristic name="ATK" typeId="6056-b741-7cf3-5b43">4</characteristic>
+            <characteristic name="HIT" typeId="8044-2517-4ef7-33de">2+</characteristic>
+            <characteristic name="DMG" typeId="dd3e-ef09-5d1a-37b4">3/3</characteristic>
+            <characteristic name="WR" typeId="05b8-00a1-69af-14b6">Range 4", Heavy (Reposition only), Saturate, Seek Light, Torrent 0"</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Range x" id="d39a-bc70-4c11-006C" hidden="false" type="rule" targetId="a528-829e-8268-c005" />
+        <infoLink name="Heavy" id="d39a-bc70-4c11-006D" hidden="false" type="rule" targetId="816e-44a2-6be4-6a9a" />
+        <infoLink name="Saturate" id="d39a-bc70-4c11-006E" hidden="false" type="rule" targetId="3c10-2d52-d1ac-b0f6" />
+        <infoLink name="Torrent x" id="d39a-bc70-4c11-006F" hidden="false" type="rule" targetId="ad45-b4bb-1345-e4f9" />
+        <infoLink name="Seek" id="d39a-bc70-4c11-0070" hidden="false" type="rule" targetId="a33d-4e90-5794-6e20" />
+      </infoLinks>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <selectionEntries>
+    <selectionEntry type="model" import="true" name="LEGION OF THE DAMNED SERGEANT" hidden="false" id="d39a-bc70-4c11-001C">
+      <categoryLinks>
+        <categoryLink name="LEGION OF THE DAMNED" hidden="false" id="d39a-bc70-4c11-002C" targetId="d39a-bc70-4c11-000B" primary="false" />
+        <categoryLink name="Leader" hidden="false" id="d39a-bc70-4c11-002D" targetId="d999-8cad-8145-4efe" primary="true" />
+        <categoryLink name="LEADER" hidden="false" id="d39a-bc70-4c11-002E" targetId="d39a-bc70-4c11-000C" primary="false" />
+        <categoryLink name="SERGEANT" hidden="false" id="d39a-bc70-4c11-002F" targetId="d39a-bc70-4c11-000D" primary="false" />
+        <categoryLink name="Imperium" hidden="false" id="d39a-bc70-4c11-0030" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
+        <categoryLink name="Adeptus Astartes" hidden="false" id="d39a-bc70-4c11-0031" targetId="ad17-a237-65f9-a559" primary="false" />
+      </categoryLinks>
+      <profiles>
+        <profile name="LEGION OF THE DAMNED SERGEANT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d39a-bc70-4c11-0021">
+          <characteristics>
+            <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
+            <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
+            <characteristic name="Save" typeId="3241-5548-12d6-f103">3+</characteristic>
+            <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">13</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Grasp of Reality" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d39a-bc70-4c11-0022">
+          <characteristics>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, when this operative is activated, select one other friendly LEGION OF THE DAMNED operative visible to and within 6" of it. That operative can immediately perform a free Dash action.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Iron Halo" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d39a-bc70-4c11-0023">
+          <characteristics>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, when an attack dice inflicts damage on this operative, reduce that damage by 1.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Loadout" id="d39a-bc70-4c11-0071" hidden="false">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0072" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0073" />
+          </constraints>
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="Bolt pistol and blazing blade" hidden="false" id="d39a-bc70-4c11-0074">
+              <entryLinks>
+                <entryLink import="true" name="Bolt pistol" hidden="false" id="d39a-bc70-4c11-0075" type="selectionEntry" targetId="d39a-bc70-4c11-004A">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0077" />
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0078" />
+                  </constraints>
+                </entryLink>
+                <entryLink import="true" name="Blazing blade" hidden="false" id="d39a-bc70-4c11-0076" type="selectionEntry" targetId="d39a-bc70-4c11-0054">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0079" />
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-007A" />
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Plasma pistol and chainsword" hidden="false" id="d39a-bc70-4c11-007B">
+              <entryLinks>
+                <entryLink import="true" name="Plasma pistol" hidden="false" id="d39a-bc70-4c11-007C" type="selectionEntry" targetId="d39a-bc70-4c11-0057">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-007E" />
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-007F" />
+                  </constraints>
+                </entryLink>
+                <entryLink import="true" name="Chainsword" hidden="false" id="d39a-bc70-4c11-007D" type="selectionEntry" targetId="d39a-bc70-4c11-0052">
+                  <constraints>
+                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0080" />
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0081" />
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="LEGION OF THE DAMNED ANCIENT" hidden="false" id="d39a-bc70-4c11-001D">
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="force" shared="true" id="d39a-bc70-4c11-0047" includeChildSelections="true" />
+      </constraints>
+      <categoryLinks>
+        <categoryLink name="LEGION OF THE DAMNED" hidden="false" id="d39a-bc70-4c11-0032" targetId="d39a-bc70-4c11-000B" primary="false" />
+        <categoryLink name="Operative" hidden="false" id="d39a-bc70-4c11-0033" targetId="cf83-4496-b58e-ac82" primary="true" />
+        <categoryLink name="Imperium" hidden="false" id="d39a-bc70-4c11-0034" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
+        <categoryLink name="Adeptus Astartes" hidden="false" id="d39a-bc70-4c11-0035" targetId="ad17-a237-65f9-a559" primary="false" />
+        <categoryLink name="ANCIENT" hidden="false" id="d39a-bc70-4c11-0036" targetId="d39a-bc70-4c11-000E" primary="false" />
+      </categoryLinks>
+      <profiles>
+        <profile name="LEGION OF THE DAMNED ANCIENT" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d39a-bc70-4c11-0024">
+          <characteristics>
+            <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
+            <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
+            <characteristic name="Save" typeId="3241-5548-12d6-f103">3+</characteristic>
+            <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">12</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Vexilla Mortis" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d39a-bc70-4c11-0025">
+          <characteristics>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Friendly LEGION OF THE DAMNED operatives within 3" of this operative count as having 1 additional APL when determining control of a marker.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Icon Bearer" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d39a-bc70-4c11-0026">
+          <characteristics>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, when a friendly operative within 6" of this operative is shooting, fighting or retaliating and you roll two or more fails, you can discard one fail to retain another as a normal success.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Boltgun" hidden="false" id="d39a-bc70-4c11-0082" type="selectionEntry" targetId="d39a-bc70-4c11-004D">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0084" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0085" />
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Spectral weapons" hidden="false" id="d39a-bc70-4c11-0083" type="selectionEntry" targetId="d39a-bc70-4c11-004F">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0086" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0087" />
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="LEGION OF THE DAMNED GUNNER" hidden="false" id="d39a-bc70-4c11-001E">
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="force" shared="true" id="d39a-bc70-4c11-0048" includeChildSelections="true" />
+      </constraints>
+      <categoryLinks>
+        <categoryLink name="LEGION OF THE DAMNED" hidden="false" id="d39a-bc70-4c11-0037" targetId="d39a-bc70-4c11-000B" primary="false" />
+        <categoryLink name="Operative" hidden="false" id="d39a-bc70-4c11-0038" targetId="cf83-4496-b58e-ac82" primary="true" />
+        <categoryLink name="Imperium" hidden="false" id="d39a-bc70-4c11-0039" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
+        <categoryLink name="Adeptus Astartes" hidden="false" id="d39a-bc70-4c11-003A" targetId="ad17-a237-65f9-a559" primary="false" />
+        <categoryLink name="Gunner" hidden="false" id="d39a-bc70-4c11-003B" targetId="3033-7558-d28f-53cf" primary="false" />
+        <categoryLink name="GUNNER" hidden="false" id="d39a-bc70-4c11-003C" targetId="d39a-bc70-4c11-000F" primary="false" />
+      </categoryLinks>
+      <profiles>
+        <profile name="LEGION OF THE DAMNED GUNNER" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d39a-bc70-4c11-0027">
+          <characteristics>
+            <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
+            <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
+            <characteristic name="Save" typeId="3241-5548-12d6-f103">3+</characteristic>
+            <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">12</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Bolt pistol" hidden="false" id="d39a-bc70-4c11-0088" type="selectionEntry" targetId="d39a-bc70-4c11-004A">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-008C" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-008D" />
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Spectral weapons" hidden="false" id="d39a-bc70-4c11-0089" type="selectionEntry" targetId="d39a-bc70-4c11-004F">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-008E" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-008F" />
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Heavy weapon" id="d39a-bc70-4c11-008A" hidden="false">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-008B" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0090" />
+          </constraints>
+          <entryLinks>
+            <entryLink import="true" name="Meltagun" hidden="false" id="d39a-bc70-4c11-0091" type="selectionEntry" targetId="d39a-bc70-4c11-005E" />
+            <entryLink import="true" name="Plasma gun" hidden="false" id="d39a-bc70-4c11-0092" type="selectionEntry" targetId="d39a-bc70-4c11-0063" />
+          </entryLinks>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="LEGION OF THE DAMNED INCINERATOR" hidden="false" id="d39a-bc70-4c11-001F">
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="force" shared="true" id="d39a-bc70-4c11-0049" includeChildSelections="true" />
+      </constraints>
+      <categoryLinks>
+        <categoryLink name="LEGION OF THE DAMNED" hidden="false" id="d39a-bc70-4c11-003D" targetId="d39a-bc70-4c11-000B" primary="false" />
+        <categoryLink name="Operative" hidden="false" id="d39a-bc70-4c11-003E" targetId="cf83-4496-b58e-ac82" primary="true" />
+        <categoryLink name="Imperium" hidden="false" id="d39a-bc70-4c11-003F" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
+        <categoryLink name="Adeptus Astartes" hidden="false" id="d39a-bc70-4c11-0040" targetId="ad17-a237-65f9-a559" primary="false" />
+        <categoryLink name="INCINERATOR" hidden="false" id="d39a-bc70-4c11-0041" targetId="d39a-bc70-4c11-0010" primary="false" />
+      </categoryLinks>
+      <profiles>
+        <profile name="LEGION OF THE DAMNED INCINERATOR" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d39a-bc70-4c11-0028">
+          <characteristics>
+            <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
+            <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
+            <characteristic name="Save" typeId="3241-5548-12d6-f103">3+</characteristic>
+            <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">12</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Burning Vanguard" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d39a-bc70-4c11-0029">
+          <characteristics>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per turning point, after this operative performs a Reposition action, it can perform a free Shoot action with its heavy flamer.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Heavy flamer" hidden="false" id="d39a-bc70-4c11-0093" type="selectionEntry" targetId="d39a-bc70-4c11-0069">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0095" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0096" />
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Spectral weapons" hidden="false" id="d39a-bc70-4c11-0094" type="selectionEntry" targetId="d39a-bc70-4c11-004F">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0097" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-0098" />
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="LEGION OF THE DAMNED SPECTRAL" hidden="false" id="d39a-bc70-4c11-0020">
+      <categoryLinks>
+        <categoryLink name="LEGION OF THE DAMNED" hidden="false" id="d39a-bc70-4c11-0042" targetId="d39a-bc70-4c11-000B" primary="false" />
+        <categoryLink name="Operative" hidden="false" id="d39a-bc70-4c11-0043" targetId="cf83-4496-b58e-ac82" primary="true" />
+        <categoryLink name="Imperium" hidden="false" id="d39a-bc70-4c11-0044" targetId="45a7-2d2f-ecfb-1d13" primary="false" />
+        <categoryLink name="Adeptus Astartes" hidden="false" id="d39a-bc70-4c11-0045" targetId="ad17-a237-65f9-a559" primary="false" />
+        <categoryLink name="SPECTRAL" hidden="false" id="d39a-bc70-4c11-0046" targetId="d39a-bc70-4c11-0011" primary="false" />
+      </categoryLinks>
+      <profiles>
+        <profile name="LEGION OF THE DAMNED SPECTRAL" typeId="5156-3fb9-39ce-7bdb" typeName="Operative" hidden="false" id="d39a-bc70-4c11-002A">
+          <characteristics>
+            <characteristic name="APL" typeId="bc83-42aa-b7c1-f0b1">2</characteristic>
+            <characteristic name="Move" typeId="c996-ffb3-e0b4-ecfa">6"</characteristic>
+            <characteristic name="Save" typeId="3241-5548-12d6-f103">3+</characteristic>
+            <characteristic name="Wounds" typeId="74f9-f91c-b8fd-89d9">12</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Flaming Vengeance" typeId="f887-5881-0e6d-755c" typeName="Abilities" hidden="false" id="d39a-bc70-4c11-002B">
+          <characteristics>
+            <characteristic name="Ability" typeId="3467-0678-083e-eb50">Once per battle, when this operative is incapacitated, before it is removed from the killzone, select one enemy operative visible to it. Inflict D3 damage on that enemy.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Boltgun" hidden="false" id="d39a-bc70-4c11-0099" type="selectionEntry" targetId="d39a-bc70-4c11-004D">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-009B" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-009C" />
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Spectral weapons" hidden="false" id="d39a-bc70-4c11-009A" type="selectionEntry" targetId="d39a-bc70-4c11-004F">
+          <constraints>
+            <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-009D" />
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-009E" />
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Faction Equipment" id="d39a-bc70-4c11-009F" defaultSelectionEntryId="none" hidden="false">
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="GHEIST SHELLS" hidden="false" id="d39a-bc70-4c11-00A0">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-00A4" />
+          </constraints>
+          <profiles>
+            <profile name="GHEIST SHELLS" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="d39a-bc70-4c11-00A8">
+              <characteristics>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGION OF THE DAMNED
+FACTION EQUIPMENT
+GHEIST SHELLS
+Once per turning point, when a friendly operative shoots with a bolt pistol or boltgun, that weapon gains Saturate and 1" Devastating 1 until the end of the action.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="IMPERIAL TAROT SCRYER" hidden="false" id="d39a-bc70-4c11-00A1">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-00A5" />
+          </constraints>
+          <profiles>
+            <profile name="IMPERIAL TAROT SCRYER" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="d39a-bc70-4c11-00A9">
+              <characteristics>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGION OF THE DAMNED
+FACTION EQUIPMENT
+IMPERIAL TAROT SCRYER
+In the Ready step of each Strategy phase, roll 3D6. If at least two results match, gain 1CP. This can grant no more than 2CP in a battle. If all three results match, or this rule has already granted 2CP, it cannot be used again.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="SEALS OF EXECRATION" hidden="false" id="d39a-bc70-4c11-00A2">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-00A6" />
+          </constraints>
+          <profiles>
+            <profile name="SEALS OF EXECRATION" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="d39a-bc70-4c11-00AA">
+              <characteristics>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGION OF THE DAMNED
+FACTION EQUIPMENT
+SEALS OF EXECRATION
+Once per turning point, when a friendly operative shoots, fights or retaliates and you roll at least two fails, discard one of those fails to retain another as a normal success.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="GHOSTLY FLAMES" hidden="false" id="d39a-bc70-4c11-00A3">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d39a-bc70-4c11-00A7" />
+          </constraints>
+          <profiles>
+            <profile name="GHOSTLY FLAMES" typeId="0d20-7175-9ecb-8bde" typeName="Equipment" hidden="false" id="d39a-bc70-4c11-00AB">
+              <characteristics>
+                <characteristic name="Equipment" typeId="0e12-ef21-83f3-9fc6">LEGION OF THE DAMNED
+FACTION EQUIPMENT
+GHOSTLY FLAMES
+Once per turning point, when an enemy operative ends a Charge action with a friendly LEGION OF THE DAMNED operative within its control range, inflict D3 damage on that enemy operative.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+  <categoryEntries>
+    <categoryEntry name="LEGION OF THE DAMNED" id="d39a-bc70-4c11-000B" hidden="false" />
+    <categoryEntry name="LEADER" id="d39a-bc70-4c11-000C" hidden="false" />
+    <categoryEntry name="SERGEANT" id="d39a-bc70-4c11-000D" hidden="false" />
+    <categoryEntry name="ANCIENT" id="d39a-bc70-4c11-000E" hidden="false" />
+    <categoryEntry name="GUNNER" id="d39a-bc70-4c11-000F" hidden="false" />
+    <categoryEntry name="INCINERATOR" id="d39a-bc70-4c11-0010" hidden="false" />
+    <categoryEntry name="SPECTRAL" id="d39a-bc70-4c11-0011" hidden="false" />
+  </categoryEntries>
+  <entryLinks>
+    <entryLink import="true" name="Equipment Reference" hidden="false" id="d39a-bc70-4c11-00AC" type="selectionEntry" targetId="e004-a0c4-8a03-0b8b">
+      <entryLinks>
+        <entryLink import="true" name="Faction Equipment" hidden="false" id="d39a-bc70-4c11-00AD" type="selectionEntryGroup" targetId="d39a-bc70-4c11-009F" />
+      </entryLinks>
+    </entryLink>
+  </entryLinks>
+  <comment>Original community-created homebrew catalogue; rule summaries are not official rules text.</comment>
+</catalogue>
